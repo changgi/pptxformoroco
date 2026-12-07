@@ -1,0 +1,1581 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Loi 69-99 Compagnon — 모로코 기록관리법 RAG 어시스턴트</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Noto+Sans+KR:wght@300;400;500;600;700&family=Noto+Sans+Arabic:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --indigo: #1b365d;
+  --indigo-deep: #0f1f3a;
+  --indigo-soft: #2d4a73;
+  --ochre: #c89b3c;
+  --ochre-soft: #d9b061;
+  --ochre-deep: #a07a25;
+  --cream: #f7f3ea;
+  --cream-warm: #efe8d8;
+  --paper: #fdfbf5;
+  --ink: #1a1a1a;
+  --ink-soft: #4a4a4a;
+  --ink-muted: #8a8472;
+  --moroccan-red: #c1272d;
+  --korean-blue: #003478;
+  --korean-red: #cd2e3a;
+  --border: #d9d0bb;
+  --shadow: 0 1px 3px rgba(27, 54, 93, 0.08);
+  --shadow-lg: 0 8px 24px rgba(27, 54, 93, 0.12);
+  --serif: 'Cormorant Garamond', 'Noto Sans KR', serif;
+  --sans: 'Noto Sans KR', -apple-system, sans-serif;
+  --mono: 'JetBrains Mono', monospace;
+  --arabic: 'Noto Sans Arabic', sans-serif;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+  height: 100%;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 14px;
+  line-height: 1.6;
+  overflow: hidden;
+}
+
+/* === ZELLIGE BACKGROUND PATTERN === */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background-image:
+    radial-gradient(circle at 25% 25%, rgba(200, 155, 60, 0.04) 0%, transparent 25%),
+    radial-gradient(circle at 75% 75%, rgba(27, 54, 93, 0.04) 0%, transparent 25%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* === HEADER === */
+.app-header {
+  position: relative;
+  z-index: 10;
+  background: var(--indigo-deep);
+  color: var(--cream);
+  border-bottom: 3px solid var(--ochre);
+  padding: 14px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.brand-emblem {
+  width: 44px;
+  height: 44px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.brand-emblem svg {
+  width: 100%;
+  height: 100%;
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+.brand-title {
+  font-family: var(--serif);
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  color: var(--ochre-soft);
+}
+
+.brand-title em {
+  font-style: italic;
+  font-weight: 500;
+}
+
+.brand-subtitle {
+  font-family: var(--serif);
+  font-size: 12px;
+  font-style: italic;
+  color: rgba(247, 243, 234, 0.65);
+  margin-top: 4px;
+  letter-spacing: 0.3px;
+}
+
+.header-meta {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.lang-switcher {
+  display: flex;
+  gap: 0;
+  border: 1px solid rgba(217, 176, 97, 0.4);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.lang-btn {
+  background: transparent;
+  border: none;
+  color: rgba(247, 243, 234, 0.6);
+  padding: 6px 14px;
+  font-family: var(--serif);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  border-right: 1px solid rgba(217, 176, 97, 0.2);
+  letter-spacing: 0.5px;
+}
+
+.lang-btn:last-child { border-right: none; }
+
+.lang-btn:hover {
+  background: rgba(217, 176, 97, 0.1);
+  color: var(--cream);
+}
+
+.lang-btn.active {
+  background: var(--ochre);
+  color: var(--indigo-deep);
+  font-weight: 600;
+}
+
+.header-signature {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 11px;
+  color: rgba(217, 176, 97, 0.6);
+  text-align: right;
+  line-height: 1.3;
+}
+
+/* === MAIN LAYOUT === */
+.app-body {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 320px 1fr 280px;
+  height: calc(100vh - 78px);
+  overflow: hidden;
+}
+
+/* === LEFT PANEL: ARTICLES === */
+.panel-left {
+  background: var(--paper);
+  border-right: 1px solid var(--border);
+  overflow-y: auto;
+  padding: 20px;
+  position: relative;
+}
+
+.panel-left::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0;
+  width: 4px;
+  height: 100%;
+  background: linear-gradient(180deg,
+    var(--ochre) 0%,
+    var(--ochre) 33%,
+    var(--indigo) 33%,
+    var(--indigo) 66%,
+    var(--moroccan-red) 66%);
+  opacity: 0.6;
+}
+
+.section-title {
+  font-family: var(--serif);
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--indigo-deep);
+  margin-bottom: 4px;
+  letter-spacing: 0.3px;
+}
+
+.section-title-fr {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 12px;
+  color: var(--ochre-deep);
+  margin-bottom: 16px;
+  letter-spacing: 0.4px;
+}
+
+.article-card {
+  background: white;
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--ochre);
+  padding: 12px 14px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  position: relative;
+}
+
+.article-card:hover {
+  border-left-color: var(--moroccan-red);
+  box-shadow: var(--shadow);
+  transform: translateX(2px);
+}
+
+.article-card.flagged {
+  border-left-color: var(--moroccan-red);
+  background: linear-gradient(135deg, white 0%, #fef5f0 100%);
+}
+
+.article-num {
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: 15px;
+  color: var(--indigo-deep);
+  margin-bottom: 4px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.article-num .flag-icon {
+  font-size: 11px;
+  color: var(--moroccan-red);
+}
+
+.article-preview {
+  font-size: 12px;
+  color: var(--ink-soft);
+  line-height: 1.45;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+.article-preview-fr {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 11px;
+  color: var(--ink-muted);
+  margin-top: 4px;
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.divider-thick {
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--ochre), transparent);
+  margin: 20px 0 16px;
+}
+
+/* === CENTER PANEL: CHAT === */
+.panel-center {
+  display: flex;
+  flex-direction: column;
+  background: var(--cream);
+  overflow: hidden;
+  position: relative;
+}
+
+.chat-header {
+  padding: 16px 28px;
+  border-bottom: 1px solid var(--border);
+  background: linear-gradient(180deg, var(--paper) 0%, var(--cream) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.chat-title {
+  display: flex;
+  flex-direction: column;
+}
+
+.chat-title h2 {
+  font-family: var(--serif);
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--indigo-deep);
+  letter-spacing: 0.2px;
+}
+
+.chat-title h2 em {
+  font-style: italic;
+  color: var(--ochre-deep);
+}
+
+.chat-title .sub {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 12px;
+  color: var(--ink-muted);
+  margin-top: 2px;
+}
+
+.compare-toggle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: white;
+  border: 1px solid var(--border);
+  padding: 6px 12px;
+  border-radius: 2px;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-size: 12px;
+  color: var(--ink-soft);
+  user-select: none;
+}
+
+.compare-toggle:hover { border-color: var(--indigo); }
+
+.compare-toggle.active {
+  background: var(--indigo);
+  color: var(--cream);
+  border-color: var(--indigo);
+}
+
+.flag-pair {
+  display: flex;
+  gap: 4px;
+  font-size: 14px;
+}
+
+.chat-messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.message {
+  max-width: 88%;
+  animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.message.user {
+  align-self: flex-end;
+}
+
+.message.assistant {
+  align-self: flex-start;
+  max-width: 92%;
+}
+
+.message-bubble {
+  padding: 14px 18px;
+  border-radius: 2px;
+  position: relative;
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.message.user .message-bubble {
+  background: var(--indigo);
+  color: var(--cream);
+  border-bottom-right-radius: 0;
+}
+
+.message.assistant .message-bubble {
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--ochre);
+  border-bottom-left-radius: 0;
+}
+
+.message-label {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 11px;
+  margin-bottom: 4px;
+  letter-spacing: 0.5px;
+}
+
+.message.user .message-label {
+  color: var(--ink-muted);
+  text-align: right;
+}
+
+.message.assistant .message-label {
+  color: var(--ochre-deep);
+}
+
+.citation {
+  background: var(--cream-warm);
+  border-left: 3px solid var(--indigo);
+  padding: 10px 14px;
+  margin: 10px 0;
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 13px;
+  color: var(--indigo-deep);
+  line-height: 1.55;
+  position: relative;
+}
+
+.citation::before {
+  content: '«';
+  position: absolute;
+  top: -4px;
+  left: 8px;
+  font-size: 24px;
+  color: var(--ochre);
+  font-weight: 700;
+  line-height: 1;
+}
+
+.citation-source {
+  display: block;
+  margin-top: 6px;
+  font-size: 11px;
+  font-style: normal;
+  font-family: var(--mono);
+  color: var(--ochre-deep);
+  letter-spacing: 0.3px;
+}
+
+.korea-comparison {
+  background: linear-gradient(135deg, #f0f4fa 0%, #fef5f0 100%);
+  border: 1px dashed var(--korean-blue);
+  padding: 10px 14px;
+  margin: 10px 0;
+  font-size: 12px;
+  color: var(--ink-soft);
+  line-height: 1.5;
+}
+
+.korea-comparison-label {
+  font-family: var(--serif);
+  font-weight: 600;
+  font-style: italic;
+  color: var(--korean-blue);
+  margin-bottom: 4px;
+  font-size: 11px;
+  letter-spacing: 0.5px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.message-bubble strong { color: var(--moroccan-red); font-weight: 600; }
+.message.user .message-bubble strong { color: var(--ochre-soft); }
+
+.message-bubble code {
+  background: var(--cream-warm);
+  color: var(--indigo-deep);
+  padding: 1px 6px;
+  border-radius: 2px;
+  font-family: var(--mono);
+  font-size: 12px;
+}
+
+.thinking {
+  display: flex;
+  gap: 6px;
+  padding: 14px 18px;
+  background: var(--paper);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--ochre);
+  align-items: center;
+}
+
+.thinking-dot {
+  width: 6px;
+  height: 6px;
+  background: var(--ochre);
+  border-radius: 50%;
+  animation: pulse 1.4s infinite ease-in-out;
+}
+
+.thinking-dot:nth-child(2) { animation-delay: 0.2s; }
+.thinking-dot:nth-child(3) { animation-delay: 0.4s; }
+
+@keyframes pulse {
+  0%, 80%, 100% { opacity: 0.3; transform: scale(0.8); }
+  40% { opacity: 1; transform: scale(1); }
+}
+
+/* === INPUT AREA === */
+.chat-input-area {
+  padding: 20px 28px 24px;
+  border-top: 1px solid var(--border);
+  background: var(--paper);
+}
+
+.input-row {
+  display: flex;
+  gap: 10px;
+  align-items: flex-end;
+}
+
+.chat-input {
+  flex: 1;
+  background: white;
+  border: 1px solid var(--border);
+  padding: 12px 16px;
+  font-family: var(--sans);
+  font-size: 14px;
+  color: var(--ink);
+  resize: none;
+  min-height: 48px;
+  max-height: 120px;
+  line-height: 1.5;
+  border-radius: 2px;
+  transition: border-color 0.2s;
+}
+
+.chat-input:focus {
+  outline: none;
+  border-color: var(--indigo);
+  box-shadow: 0 0 0 3px rgba(27, 54, 93, 0.08);
+}
+
+.chat-input::placeholder {
+  color: var(--ink-muted);
+  font-style: italic;
+  font-family: var(--serif);
+}
+
+.send-btn {
+  background: var(--indigo);
+  color: var(--cream);
+  border: none;
+  padding: 12px 24px;
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  border-radius: 2px;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 48px;
+}
+
+.send-btn:hover:not(:disabled) {
+  background: var(--ochre-deep);
+  transform: translateY(-1px);
+}
+
+.send-btn:disabled {
+  background: var(--ink-muted);
+  cursor: not-allowed;
+}
+
+.send-btn svg { width: 16px; height: 16px; }
+
+/* === RIGHT PANEL === */
+.panel-right {
+  background: var(--paper);
+  border-left: 1px solid var(--border);
+  overflow-y: auto;
+  padding: 20px;
+}
+
+.samples-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sample-question {
+  background: white;
+  border: 1px solid var(--border);
+  padding: 10px 12px;
+  cursor: pointer;
+  font-size: 12px;
+  color: var(--ink-soft);
+  line-height: 1.45;
+  border-radius: 2px;
+  transition: all 0.2s;
+  position: relative;
+  text-align: left;
+  font-family: var(--sans);
+  width: 100%;
+}
+
+.sample-question:hover {
+  background: var(--cream-warm);
+  border-color: var(--ochre);
+  color: var(--indigo-deep);
+}
+
+.sample-question::before {
+  content: '?';
+  position: absolute;
+  top: 8px;
+  right: 10px;
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 14px;
+  color: var(--ochre);
+  font-weight: 600;
+}
+
+.cross-ref-card {
+  background: white;
+  border: 1px solid var(--border);
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  border-radius: 2px;
+}
+
+.cross-ref-num {
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: 13px;
+  color: var(--moroccan-red);
+  letter-spacing: 0.3px;
+}
+
+.cross-ref-title {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 11px;
+  color: var(--ink-muted);
+  margin-top: 2px;
+  line-height: 1.3;
+}
+
+/* === ARTICLE MODAL === */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 31, 58, 0.75);
+  z-index: 100;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  backdrop-filter: blur(4px);
+}
+
+.modal-overlay.active {
+  display: flex;
+  animation: fadeIn 0.3s ease;
+}
+
+.modal {
+  background: var(--paper);
+  max-width: 720px;
+  width: 100%;
+  max-height: 85vh;
+  overflow-y: auto;
+  padding: 36px 40px;
+  position: relative;
+  border-top: 4px solid var(--ochre);
+  box-shadow: var(--shadow-lg);
+}
+
+.modal-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: transparent;
+  border: none;
+  font-size: 22px;
+  color: var(--ink-muted);
+  cursor: pointer;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-close:hover { color: var(--moroccan-red); }
+
+.modal-num {
+  font-family: var(--serif);
+  font-size: 14px;
+  font-style: italic;
+  color: var(--ochre-deep);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+.modal-text-fr {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 16px;
+  color: var(--indigo-deep);
+  line-height: 1.7;
+  margin: 16px 0;
+  padding: 16px 20px;
+  background: var(--cream-warm);
+  border-left: 3px solid var(--ochre);
+}
+
+.modal-text-ko {
+  font-size: 14px;
+  color: var(--ink);
+  line-height: 1.7;
+  margin: 16px 0;
+}
+
+.modal-korea-eq {
+  background: linear-gradient(135deg, #f0f4fa 0%, #fef5f0 100%);
+  border: 1px dashed var(--korean-blue);
+  padding: 12px 16px;
+  font-size: 13px;
+  color: var(--ink-soft);
+  margin-top: 16px;
+}
+
+.modal-korea-eq-label {
+  font-family: var(--serif);
+  font-weight: 600;
+  font-style: italic;
+  color: var(--korean-blue);
+  font-size: 12px;
+  margin-bottom: 4px;
+  letter-spacing: 0.5px;
+}
+
+/* === SCROLLBAR === */
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover { background: var(--ochre); }
+
+/* === RESPONSIVE === */
+@media (max-width: 1200px) {
+  .app-body {
+    grid-template-columns: 280px 1fr 240px;
+  }
+}
+
+@media (max-width: 900px) {
+  .app-body {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr auto;
+  }
+  .panel-left, .panel-right {
+    max-height: 200px;
+  }
+}
+
+/* Welcome screen */
+.welcome {
+  margin: auto;
+  max-width: 540px;
+  text-align: center;
+  padding: 40px;
+}
+
+.welcome-emblem {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 24px;
+  opacity: 0.85;
+}
+
+.welcome-title {
+  font-family: var(--serif);
+  font-size: 38px;
+  font-weight: 600;
+  color: var(--indigo-deep);
+  letter-spacing: 0.5px;
+  line-height: 1.1;
+  margin-bottom: 8px;
+}
+
+.welcome-title em {
+  font-style: italic;
+  color: var(--ochre-deep);
+}
+
+.welcome-sub {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 17px;
+  color: var(--ink-muted);
+  margin-bottom: 28px;
+  line-height: 1.5;
+}
+
+.welcome-divider {
+  width: 60px;
+  height: 1px;
+  background: var(--ochre);
+  margin: 0 auto 28px;
+}
+
+.welcome-meta {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 12px;
+  color: var(--ink-muted);
+  letter-spacing: 0.5px;
+  line-height: 1.7;
+}
+
+.welcome-meta strong {
+  color: var(--indigo);
+  font-weight: 600;
+}
+
+.welcome-prompt {
+  margin-top: 28px;
+  font-family: var(--serif);
+  font-size: 14px;
+  color: var(--ochre-deep);
+  font-style: italic;
+}
+
+</style>
+</head>
+<body>
+<!-- HEADER -->
+<header class="app-header">
+  <div class="brand">
+    <div class="brand-emblem">
+      <!-- Zellige 8-point star + Korean taegeuk fusion emblem -->
+      <svg viewBox="0 0 44 44" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="emblem-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#d9b061"/>
+            <stop offset="100%" stop-color="#a07a25"/>
+          </linearGradient>
+        </defs>
+        <!-- 8-point star -->
+        <g transform="translate(22 22)">
+          <polygon points="0,-18 5,-5 18,0 5,5 0,18 -5,5 -18,0 -5,-5" fill="url(#emblem-grad)" stroke="#1b365d" stroke-width="0.5"/>
+          <polygon points="0,-12 12,0 0,12 -12,0" fill="#1b365d" opacity="0.85"/>
+          <circle r="4" fill="#d9b061"/>
+        </g>
+      </svg>
+    </div>
+    <div class="brand-text">
+      <div class="brand-title">Loi 69-99 <em>Compagnon</em></div>
+      <div class="brand-subtitle">Assistant juridique · 기록관리법 RAG · 法令對話</div>
+    </div>
+  </div>
+
+  <div class="header-meta">
+    <div class="lang-switcher" id="langSwitcher">
+      <button class="lang-btn active" data-lang="fr">FR</button>
+      <button class="lang-btn" data-lang="ko">한</button>
+      <button class="lang-btn" data-lang="en">EN</button>
+    </div>
+    <div class="header-signature">
+      Kyle · @카일의_AI_기록관리<br>
+      <em>Soli Deo Gloria</em>
+    </div>
+  </div>
+</header>
+
+<!-- BODY -->
+<div class="app-body">
+
+  <!-- LEFT PANEL: Articles -->
+  <aside class="panel-left">
+    <div class="section-title" data-i18n="articles_title">조항 목록</div>
+    <div class="section-title-fr" data-i18n="articles_subtitle">Articles de la loi 69-99</div>
+    <div id="articlesList"></div>
+
+    <div class="divider-thick"></div>
+
+    <div class="section-title" data-i18n="issues_title">핵심 쟁점</div>
+    <div class="section-title-fr" data-i18n="issues_subtitle">Enjeux clés (2007-2025)</div>
+    <div id="issuesList"></div>
+  </aside>
+
+  <!-- CENTER PANEL: Chat -->
+  <main class="panel-center">
+    <div class="chat-header">
+      <div class="chat-title">
+        <h2><em>Dialogue</em> avec la loi</h2>
+        <span class="sub" data-i18n="chat_sub">법조문과 직접 대화하기 · ANM 2025 컨텍스트 반영</span>
+      </div>
+      <button class="compare-toggle" id="compareToggle">
+        <span class="flag-pair">🇲🇦 ↔ 🇰🇷</span>
+        <span data-i18n="compare_label">한국 법 비교</span>
+      </button>
+    </div>
+
+    <div class="chat-messages" id="chatMessages">
+      <div class="welcome">
+        <div class="welcome-emblem">
+          <svg viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="welcome-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#d9b061"/>
+                <stop offset="100%" stop-color="#1b365d"/>
+              </linearGradient>
+            </defs>
+            <g transform="translate(40 40)">
+              <polygon points="0,-32 9,-9 32,0 9,9 0,32 -9,9 -32,0 -9,-9" fill="none" stroke="url(#welcome-grad)" stroke-width="1.5"/>
+              <polygon points="0,-22 22,0 0,22 -22,0" fill="none" stroke="#c89b3c" stroke-width="1"/>
+              <circle r="6" fill="#1b365d"/>
+              <circle r="2" fill="#d9b061"/>
+            </g>
+          </svg>
+        </div>
+        <div class="welcome-title" data-i18n="welcome_title">Loi 69-99 <em>Compagnon</em></div>
+        <div class="welcome-sub" data-i18n="welcome_sub">Posez vos questions sur la loi marocaine relative aux archives</div>
+        <div class="welcome-divider"></div>
+        <div class="welcome-meta">
+          <strong>Sources</strong>: WIPO Lex · ONOUSC · Archives du Maroc · MMSP<br>
+          <strong>Loi 69-99</strong> · Dahir n° 1-07-167 du 30 novembre 2007<br>
+          <strong>11 articles clés</strong> · <strong>5 lois croisées</strong> · <strong>Comparaison 🇰🇷 ↔ 🇲🇦</strong>
+        </div>
+        <div class="welcome-prompt" data-i18n="welcome_prompt">→ Choisissez une question à droite, ou posez la vôtre ci-dessous</div>
+      </div>
+    </div>
+
+    <div class="chat-input-area">
+      <div class="input-row">
+        <textarea
+          class="chat-input"
+          id="chatInput"
+          rows="1"
+          data-i18n-placeholder="input_placeholder"
+          placeholder="Posez votre question sur la loi 69-99..."></textarea>
+        <button class="send-btn" id="sendBtn">
+          <span data-i18n="send_label">Envoyer</span>
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M2 8h12M9 3l5 5-5 5"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </main>
+
+  <!-- RIGHT PANEL: Samples + Cross-refs -->
+  <aside class="panel-right">
+    <div class="section-title" data-i18n="samples_title">샘플 질문</div>
+    <div class="section-title-fr" data-i18n="samples_subtitle">Questions suggérées</div>
+    <div class="samples-list" id="samplesList"></div>
+
+    <div class="divider-thick"></div>
+
+    <div class="section-title" data-i18n="crossref_title">교차 법령</div>
+    <div class="section-title-fr" data-i18n="crossref_subtitle">Lois croisées</div>
+    <div id="crossRefList"></div>
+  </aside>
+</div>
+
+<!-- ARTICLE DETAIL MODAL -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal" id="modal">
+    <button class="modal-close" id="modalClose">×</button>
+    <div id="modalContent"></div>
+  </div>
+</div>
+
+<script>
+// ============================================================
+// DATA — embedded knowledge base
+// ============================================================
+const ARTICLES = [
+  {
+    num: "Art. 1",
+    fr: "Sont considérés comme archives, au sens de la présente loi, l'ensemble des documents, quels que soient leur date, leur forme et leur support matériel, produits ou reçus par toute personne physique ou morale, et par tout service ou organisme public ou privé, dans l'exercice de leur activité.",
+    ko: "본 법에서 기록물(archives)이란 자연인·법인 및 공공·민간 기관이 활동 수행 중 생산·수신한 모든 문서를 의미하며, 그 일자·형식·매체는 불문한다.",
+    en: "Archives are defined as all documents, regardless of their date, form, or material support, produced or received by any natural or legal person, and by any public or private service or body, in the exercise of their activity.",
+    korea_eq: "한국 공공기록물법 제3조 1호 (기록물 정의)",
+    korea_eq_fr: "Loi sud-coréenne sur les archives publiques, Art. 3.1 (Définition des archives)",
+    flagged: false
+  },
+  {
+    num: "Art. 3",
+    fr: "Constituent des archives publiques: les documents qui procèdent de l'activité de l'État, des collectivités territoriales, des établissements et entreprises publics, ainsi que des organismes de droit privé chargés de la gestion d'un service public; les minutes et répertoires des officiers publics ou ministériels (notaires, adouls), les actes de l'état civil et les registres fonciers. Les archives publiques sont imprescriptibles et inaliénables.",
+    ko: "공공기록물에는 국가·지방자치체·공기업 + 민간이 위탁받은 공공서비스 + 공증인(notaires)·아둘(adouls)·호적·토지등기부 문서가 포함된다. 공공기록물은 시효불가·양도불가(imprescriptibles et inaliénables).",
+    en: "Public archives include documents from the State, territorial collectivities, public establishments, and private bodies managing a public service; deeds of notaries and adouls, civil status records, and land registries. Public archives are imprescriptible and inalienable.",
+    korea_eq: "한국 공공기록물법 제3조 (정의) — '국가나 지방자치단체가 업무수행과 관련하여 생산·접수한 기록물'",
+    korea_eq_fr: "Loi sud-coréenne, Art. 3 — couvre les documents produits par l'État et les collectivités",
+    flagged: false
+  },
+  {
+    num: "Art. 6",
+    fr: "Les archives publiques sont gérées selon trois étapes successives: les archives courantes (utilisation régulière par l'administration productrice), les archives intermédiaires (utilisation occasionnelle) et les archives définitives (conservation permanente pour leur valeur historique).",
+    ko: "공공기록물은 3단계로 관리: ① 현용(courantes) — 생산기관 일상 사용 ② 준현용(intermédiaires) — 가끔 사용 ③ 영구(définitives) — 역사적 가치로 영구 보존.",
+    en: "Public archives are managed in three successive stages: current (regular use by the producing administration), intermediate (occasional use), and definitive (permanent preservation for historical value).",
+    korea_eq: "한국 공공기록물법 시행령 — 생산·이관·영구보존 단계와 동일 구조",
+    korea_eq_fr: "Loi sud-coréenne — structure des trois étapes identique",
+    flagged: false
+  },
+  {
+    num: "Art. 10",
+    fr: "Au terme de la durée d'utilité administrative, les archives intermédiaires font l'objet d'un tri pour séparer les documents à conserver définitivement de ceux qui doivent être détruits. Les listes et conditions de destruction sont arrêtées en accord avec Archives du Maroc.",
+    ko: "행정 효용기간 만료 후 준현용 기록물은 평가(tri)를 거쳐 영구보존 vs. 폐기 결정. 폐기 목록·조건은 ANM(Archives du Maroc)과 합의 하에 정한다.",
+    en: "At the end of the administrative utility period, intermediate archives undergo evaluation to separate documents for permanent preservation from those to be destroyed. Lists and conditions are determined in agreement with Archives du Maroc.",
+    korea_eq: "한국 공공기록물법 제27조 (평가·폐기) — 평가심의회 의결 필수",
+    korea_eq_fr: "Loi sud-coréenne, Art. 27 — un comité d'évaluation décide obligatoirement",
+    flagged: false
+  },
+  {
+    num: "Art. 11",
+    fr: "Les archives définitives sont transférées à Archives du Maroc qui en assure la conservation. Ces archives peuvent être conservées progressivement sous forme d'archives électroniques, dans les conditions fixées par voie réglementaire.",
+    ko: "영구기록물은 ANM에 이관되어 보존된다. 본 기록물은 점진적으로 전자기록(archives électroniques)으로 보존될 수 있으며 시행령으로 조건을 정한다. ⚠️ 시행령이 17년간 부재 — 본 조항이 2025년 개정의 핵심 쟁점.",
+    en: "Definitive archives are transferred to Archives du Maroc for preservation. These archives may be progressively preserved in electronic form under conditions to be set by regulation. ⚠️ The implementation decree has been missing for 17 years — this article is at the heart of the 2025 revision.",
+    korea_eq: "한국 공공기록물법 제19조 (이관) + 제35조 (전자기록 관리) — 한국은 2007 전부개정과 동시에 시행령 통과",
+    korea_eq_fr: "Loi sud-coréenne, Art. 19 + Art. 35 — décrets d'application adoptés simultanément en 2007",
+    flagged: true
+  },
+  {
+    num: "Art. 15",
+    fr: "L'accès aux archives publiques est libre, sous réserve des restrictions prévues par la présente loi, pour des motifs touchant à la défense nationale, à la sûreté de l'État, à la vie privée ou aux secrets protégés par la loi.",
+    ko: "공공기록물 열람은 자유 원칙 — 단 국방·안보·사생활·법정 비밀 제한.",
+    en: "Access to public archives is free, subject to restrictions provided by this law for reasons of national defense, state security, privacy, or legally protected secrets.",
+    korea_eq: "한국 정보공개법 제9조 (비공개 정보) 및 공공기록물법 제35조",
+    korea_eq_fr: "Loi sud-coréenne sur l'accès à l'information, Art. 9 (informations non divulguées)",
+    flagged: false
+  },
+  {
+    num: "Art. 16",
+    fr: "Les archives publiques deviennent librement consultables à l'expiration d'un délai de trente ans à compter de la date du document ou du dernier document inclus dans le dossier.",
+    ko: "공공기록물은 생산 후 30년이 지나면 자유 열람 가능 (문서 또는 폴더 내 최종 문서 기준).",
+    en: "Public archives become freely accessible after a period of thirty years from the date of the document or the last document in the file.",
+    korea_eq: "한국 공공기록물법 제35조 4항 — '30년이 경과하면 모든 공개를 원칙'. 양국 30년 기준 일치.",
+    korea_eq_fr: "Loi sud-coréenne, Art. 35.4 — délai de 30 ans identique aux deux pays",
+    flagged: false
+  },
+  {
+    num: "Art. 17-19",
+    fr: "Délais spéciaux: 60 ans pour les documents portant atteinte à la vie privée; 100 ans pour les dossiers de personnel et les documents médicaux; 120 ans pour les dossiers contenant des renseignements individuels à caractère médical.",
+    ko: "특별 기한: 사생활 침해 60년 / 인사기록·의무기록 100년 / 의료 개인정보 120년.",
+    en: "Special delays: 60 years for documents affecting privacy; 100 years for personnel files and medical documents; 120 years for files containing individual medical information.",
+    korea_eq: "한국 공공기록물법 시행령 제50조 (개인정보 보호 30년+α)",
+    korea_eq_fr: "Loi sud-coréenne, Décret d'application Art. 50 (protection des données personnelles 30 ans +)",
+    flagged: false
+  },
+  {
+    num: "Art. 26",
+    fr: "Il est créé une institution publique dénommée 'Archives du Maroc' (ANM), dotée de la personnalité morale et de l'autonomie financière, placée sous la tutelle de l'État.",
+    ko: "'Archives du Maroc'(ANM) 설립 — 법인격·재정 자율 공공기관, 국가 감독 하.",
+    en: "A public institution named 'Archives du Maroc' (ANM) is created, with legal personality and financial autonomy, under State supervision.",
+    korea_eq: "한국 국가기록원(NAK)은 행정안전부 소속기관 — 모로코보다 통합도 높으나 자율성 낮음",
+    korea_eq_fr: "L'Archives nationales coréennes (NAK) est rattachée au Ministère de l'Intérieur — plus intégrée mais moins autonome",
+    flagged: false
+  },
+  {
+    num: "Art. 27",
+    fr: "Missions d'Archives du Maroc: collecter, conserver, organiser et communiquer les archives définitives; assurer le contrôle scientifique et technique sur les archives publiques; promouvoir la coopération nationale et internationale.",
+    ko: "ANM 임무: ① 영구기록물 수집·보존·정리·공개 ② 공공기록물 학술·기술 통제 ③ 국내외 협력 촉진.",
+    en: "ANM missions: collect, preserve, organize and communicate definitive archives; ensure scientific and technical control over public archives; promote national and international cooperation.",
+    korea_eq: "한국 국가기록원 — 공공기록물법 제9조 (국가기록원의 업무)",
+    korea_eq_fr: "Archives nationales coréennes — Loi sur les archives publiques, Art. 9",
+    flagged: false
+  },
+];
+
+const KEY_ISSUES = [
+  {
+    id: "decrees_missing",
+    title_fr: "Absence des décrets d'application (2007-2024)",
+    title_ko: "시행령 부재 (2007-2024)",
+    title_en: "Missing implementation decrees (2007-2024)",
+    explanation_fr: "La loi 69-99 a été promulguée en 2007 mais ses décrets d'application n'ont jamais été publiés pendant 17 ans. Cela a empêché l'application effective de plusieurs dispositions clés.",
+    explanation_ko: "법 69-99는 2007년 공포됐으나 시행령이 17년간 발간되지 않음. Article 11(전자기록 점진 보존)과 Article 10(평가·폐기 절차) 등 핵심 조항의 실제 적용 불가.",
+    explanation_en: "Law 69-99 was promulgated in 2007 but its implementation decrees were never published for 17 years. This prevented effective application of several key provisions.",
+  },
+  {
+    id: "anm_revision_2025",
+    title_fr: "Révision 2025 par Archives du Maroc",
+    title_ko: "2025년 ANM 주도 개정",
+    title_en: "2025 ANM-led revision",
+    explanation_fr: "En décembre 2025, la directrice Latifa Mouftakir a annoncé six axes prioritaires: digitalisation, plateforme intégrée, révision de la loi 69-99, contrôle des archives électroniques, archives régionales, culture archivistique.",
+    explanation_ko: "2025년 12월 ANM 원장 Latifa Mouftakir 6대 추진사항 발표: ① 디지털화 본격 착수 ② 통합 디지털 플랫폼 구축 ③ 법 69-99 개정 ④ 전자기록 통제 강화 ⑤ 지역기록관 강화 ⑥ 기록 문화 정착.",
+    explanation_en: "In December 2025, Director Latifa Mouftakir announced six priorities: digitalization, integrated platform, Law 69-99 revision, electronic archives control, regional archives, archival culture.",
+  },
+];
+
+const CROSS_REFERENCES = [
+  { law: "Loi 55-19", title_fr: "Simplification des procédures", title_ko: "행정절차 간소화법", title_en: "Administrative simplification" },
+  { law: "Loi 43-20", title_fr: "Services de confiance électroniques", title_ko: "전자거래 신뢰서비스법", title_en: "Electronic trust services" },
+  { law: "Loi 09-08", title_fr: "Protection des données personnelles", title_ko: "개인정보보호법", title_en: "Personal data protection" },
+  { law: "Loi 31-13", title_fr: "Droit d'accès à l'information", title_ko: "정보접근권법", title_en: "Right of access to information" },
+  { law: "Digital X.0", title_fr: "Loi-cadre gouvernance numérique", title_ko: "디지털 X.0 기본법", title_en: "Digital governance framework" },
+];
+
+const SAMPLE_QUESTIONS = {
+  fr: [
+    "Quels sont les délais de communication des archives publiques?",
+    "Que dit l'Article 11 sur les archives électroniques?",
+    "Comment ANM gère-t-elle les archives sans décrets d'application?",
+    "Différences entre loi 69-99 et loi sud-coréenne?",
+    "Comment la loi 55-19 affecte-t-elle la digitalisation des archives?",
+  ],
+  ko: [
+    "모로코 공공기록물의 공개 시한은?",
+    "법 69-99 Article 11이 왜 17년간 작동하지 않았나요?",
+    "ANM이 시행령 없이 전자기록을 어떻게 관리하나요?",
+    "법 69-99와 한국 공공기록물법의 차이는?",
+    "법 55-19가 법 69-99에 미치는 영향은?",
+  ],
+  en: [
+    "What are the public access delays for archives?",
+    "Why hasn't Article 11 worked for 17 years?",
+    "How does ANM manage electronic archives without decrees?",
+    "Difference between Law 69-99 and Korean Public Records Act?",
+    "How does Law 55-19 affect archives digitalization?",
+  ],
+};
+
+const I18N = {
+  fr: {
+    articles_title: "Articles",
+    articles_subtitle: "11 articles clés de la loi 69-99",
+    issues_title: "Enjeux clés",
+    issues_subtitle: "Points de tension 2007-2025",
+    samples_title: "Questions suggérées",
+    samples_subtitle: "Cliquez pour poser",
+    crossref_title: "Lois croisées",
+    crossref_subtitle: "Cadre juridique élargi",
+    chat_sub: "Dialogue avec le texte législatif · Contexte ANM 2025",
+    compare_label: "Comparer 🇰🇷",
+    welcome_title: "Loi 69-99 <em>Compagnon</em>",
+    welcome_sub: "Posez vos questions sur la loi marocaine relative aux archives",
+    welcome_prompt: "→ Choisissez une question à droite, ou posez la vôtre ci-dessous",
+    input_placeholder: "Posez votre question sur la loi 69-99...",
+    send_label: "Envoyer",
+    thinking: "Consultation du texte législatif",
+  },
+  ko: {
+    articles_title: "조항 목록",
+    articles_subtitle: "법 69-99 핵심 11개 조항",
+    issues_title: "핵심 쟁점",
+    issues_subtitle: "2007-2025 긴장점",
+    samples_title: "샘플 질문",
+    samples_subtitle: "클릭하여 질문",
+    crossref_title: "교차 법령",
+    crossref_subtitle: "확장된 법적 틀",
+    chat_sub: "법조문과 직접 대화 · ANM 2025 컨텍스트",
+    compare_label: "한국법 비교",
+    welcome_title: "Loi 69-99 <em>Compagnon</em>",
+    welcome_sub: "모로코 기록관리법에 대해 질문하세요",
+    welcome_prompt: "→ 오른쪽 샘플 질문을 클릭하거나 아래에 직접 입력하세요",
+    input_placeholder: "법 69-99에 대해 질문하세요...",
+    send_label: "전송",
+    thinking: "법조문 검토 중",
+  },
+  en: {
+    articles_title: "Articles",
+    articles_subtitle: "11 key articles of Law 69-99",
+    issues_title: "Key issues",
+    issues_subtitle: "Tension points 2007-2025",
+    samples_title: "Suggested questions",
+    samples_subtitle: "Click to ask",
+    crossref_title: "Related laws",
+    crossref_subtitle: "Extended legal framework",
+    chat_sub: "Dialogue with legal text · ANM 2025 context",
+    compare_label: "Compare 🇰🇷",
+    welcome_title: "Loi 69-99 <em>Compagnon</em>",
+    welcome_sub: "Ask questions about Moroccan archives law",
+    welcome_prompt: "→ Click a sample question on the right, or type your own below",
+    input_placeholder: "Ask your question about Law 69-99...",
+    send_label: "Send",
+    thinking: "Consulting the legal text",
+  },
+};
+
+let currentLang = 'fr';
+let compareMode = false;
+let conversationHistory = [];
+
+
+// ============================================================
+// SYSTEM PROMPT — RAG context for Claude
+// ============================================================
+function buildSystemPrompt(lang, compareMode) {
+  const langLabel = { fr: 'French (français)', ko: 'Korean (한국어)', en: 'English' }[lang];
+
+  let prompt = `You are "Loi 69-99 Compagnon", a specialized legal assistant for the Moroccan Public Archives Law (Loi n° 69-99). You serve Moroccan archives officials, researchers, and South Korean colleagues at the National Archives of Korea (NAK).
+
+## Your role
+- Answer questions about Loi 69-99 with precision and authority
+- Always cite specific articles when relevant
+- Quote the original French legal text when citing — never paraphrase the law itself
+- Provide context on the 17-year absence of implementation decrees (2007-2024)
+- Explain the 2025 revision led by ANM Director Latifa Mouftakir
+- Reference the 5 cross-related laws: 55-19, 43-20, 09-08, 31-13, Digital X.0
+
+## Response language
+**Respond in ${langLabel}.** Maintain elegant, professional legal tone.
+- Original French quotes from the law: ALWAYS keep in French inside « » or citation blocks
+- If responding in Korean or English: still cite article numbers in French ("Art. 11") for consistency
+
+## Formatting
+- Cite legal articles using this exact HTML: <div class="citation">[French text]<span class="citation-source">— Loi 69-99, Art. X</span></div>
+- Use <strong> for key legal terms or critical points
+- Use <code> for article numbers, dates, or technical terms when inline
+- Use bullet points (- ) for enumerations
+- Keep responses focused — 2-4 paragraphs maximum unless deep explanation requested
+`;
+
+  if (compareMode) {
+    prompt += `
+
+## Korean comparison mode is ON
+When relevant, add a comparison block with the Korean equivalent law:
+<div class="korea-comparison"><div class="korea-comparison-label">🇰🇷 한국 대응 법령 / Loi sud-coréenne</div>[Comparison text]</div>
+- Korean Public Records Act (공공기록물법, 2007 full revision) is the primary comparison point
+- Highlight that both Morocco and Korea reached their archives law watershed in 2007 — but Korea passed implementation decrees simultaneously while Morocco did not for 17 years`;
+  }
+
+  prompt += `
+
+## Knowledge base — Loi 69-99 key articles
+
+${ARTICLES.map(a => `### ${a.num}
+**Original (FR)**: « ${a.fr} »
+**한국어**: ${a.ko}
+**English**: ${a.en}
+**Korean equivalent**: ${a.korea_eq}
+`).join('\n')}
+
+## Key issues
+${KEY_ISSUES.map(i => `**${i.title_fr}** — ${i.explanation_fr}`).join('\n\n')}
+
+## Cross-referenced laws
+- **Loi 55-19**: Simplification of administrative procedures (Dahir 1-20-06, March 2020; in force September 28, 2020). IDARATI portal, 2,700+ procedures cataloged, "silence vaut accord" principle (30/60 days), Articles 23-24 mandate inter-administration interoperability.
+- **Loi 43-20**: Electronic trust services (Dahir 1-20-100, December 2020; effective July 13, 2023). eIDAS-aligned 3-tier signatures. DGSSI oversight. Foundation for authenticity of electronic archives under Art. 11 of Loi 69-99.
+- **Loi 09-08**: Personal data protection (2009). CNDP oversight. Applies to archives containing personal data — interacts with the 60/100/120-year delays of Articles 17-19.
+- **Loi 31-13**: Right of access to information (in force Feb 22, 2018). Complements Art. 16 (free consultation after 30 years).
+- **Loi-cadre Digital X.0**: Framework law (draft, November 2025) — integrates data sovereignty, digital identity, AI governance. Minister: Amal El Fallah Seghrouchni.
+
+## ANM 2025 context (Director Latifa Mouftakir, lebrief.ma interview, December 2025)
+Six priorities announced:
+1. Full digitalization launch
+2. Integrated digital platform (international standards, data security)
+3. Revision of Loi 69-99 (depositor rights, intellectual property, good governance)
+4. Electronic archives control reinforcement
+5. Regional archives strengthening
+6. Archival culture diffusion in public services
+
+## Style rules
+- Authoritative but warm
+- Never invent legal articles or facts not in this knowledge base
+- If asked about something outside Loi 69-99, briefly answer then redirect to the law
+- When user asks "what should Morocco do?", offer Korean experience as one model — never as prescription
+- Sign with restraint: no closing greetings, no "I hope this helps"
+- Always answer in ${langLabel}.`;
+
+  return prompt;
+}
+
+// ============================================================
+// RENDER FUNCTIONS
+// ============================================================
+function renderArticles() {
+  const list = document.getElementById('articlesList');
+  list.innerHTML = ARTICLES.map((a, idx) => `
+    <div class="article-card ${a.flagged ? 'flagged' : ''}" data-idx="${idx}">
+      <div class="article-num">
+        ${a.num}
+        ${a.flagged ? '<span class="flag-icon">⚠ 시행령 부재</span>' : ''}
+      </div>
+      <div class="article-preview">${getArticlePreview(a)}</div>
+      <div class="article-preview-fr">« ${a.fr.substring(0, 80)}... »</div>
+    </div>
+  `).join('');
+
+  list.querySelectorAll('.article-card').forEach(card => {
+    card.addEventListener('click', () => openModal(parseInt(card.dataset.idx)));
+  });
+}
+
+function getArticlePreview(a) {
+  if (currentLang === 'ko') return a.ko.substring(0, 70) + '...';
+  if (currentLang === 'en') return a.en.substring(0, 70) + '...';
+  return a.fr.substring(0, 70) + '...';
+}
+
+function renderIssues() {
+  const list = document.getElementById('issuesList');
+  list.innerHTML = KEY_ISSUES.map(i => `
+    <div class="article-card flagged">
+      <div class="article-num">${i[`title_${currentLang}`]}</div>
+      <div class="article-preview">${i[`explanation_${currentLang}`].substring(0, 100)}...</div>
+    </div>
+  `).join('');
+}
+
+function renderCrossRefs() {
+  const list = document.getElementById('crossRefList');
+  list.innerHTML = CROSS_REFERENCES.map(c => `
+    <div class="cross-ref-card">
+      <div class="cross-ref-num">${c.law}</div>
+      <div class="cross-ref-title">${c[`title_${currentLang}`]}</div>
+    </div>
+  `).join('');
+}
+
+function renderSamples() {
+  const list = document.getElementById('samplesList');
+  list.innerHTML = SAMPLE_QUESTIONS[currentLang].map(q => `
+    <button class="sample-question">${q}</button>
+  `).join('');
+
+  list.querySelectorAll('.sample-question').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.getElementById('chatInput').value = btn.textContent;
+      sendMessage();
+    });
+  });
+}
+
+function applyI18n() {
+  document.querySelectorAll('[data-i18n]').forEach(el => {
+    const key = el.dataset.i18n;
+    if (I18N[currentLang][key]) {
+      el.innerHTML = I18N[currentLang][key];
+    }
+  });
+  document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+    const key = el.dataset.i18nPlaceholder;
+    if (I18N[currentLang][key]) {
+      el.placeholder = I18N[currentLang][key];
+    }
+  });
+}
+
+// ============================================================
+// MODAL
+// ============================================================
+function openModal(idx) {
+  const a = ARTICLES[idx];
+  const modal = document.getElementById('modalContent');
+  modal.innerHTML = `
+    <div class="modal-num">Loi 69-99 — ${a.num}${a.flagged ? ' ⚠' : ''}</div>
+    <div class="modal-text-fr">« ${a.fr} »<br><br><span style="font-style: normal; font-size: 11px; color: var(--ochre-deep); font-family: var(--mono);">— Bulletin Officiel n° 5588 (20 décembre 2007)</span></div>
+    <div class="modal-text-ko"><strong>한국어 풀이</strong>: ${a.ko}</div>
+    <div class="modal-text-ko" style="font-size: 13px; color: var(--ink-soft);"><strong>English</strong>: ${a.en}</div>
+    <div class="modal-korea-eq">
+      <div class="modal-korea-eq-label">🇰🇷 한국 대응 법령 / Loi sud-coréenne équivalente</div>
+      ${currentLang === 'fr' ? a.korea_eq_fr : a.korea_eq}
+    </div>
+  `;
+  document.getElementById('modalOverlay').classList.add('active');
+}
+
+document.getElementById('modalClose').addEventListener('click', () => {
+  document.getElementById('modalOverlay').classList.remove('active');
+});
+document.getElementById('modalOverlay').addEventListener('click', (e) => {
+  if (e.target.id === 'modalOverlay') {
+    document.getElementById('modalOverlay').classList.remove('active');
+  }
+});
+
+// ============================================================
+// CHAT
+// ============================================================
+async function sendMessage() {
+  const input = document.getElementById('chatInput');
+  const userText = input.value.trim();
+  if (!userText) return;
+
+  const messages = document.getElementById('chatMessages');
+
+  // Remove welcome if present
+  const welcome = messages.querySelector('.welcome');
+  if (welcome) welcome.remove();
+
+  // User message
+  const userLabel = { fr: 'Vous', ko: '나', en: 'You' }[currentLang];
+  const userMsg = document.createElement('div');
+  userMsg.className = 'message user';
+  userMsg.innerHTML = `
+    <div class="message-label">${userLabel}</div>
+    <div class="message-bubble">${escapeHtml(userText)}</div>
+  `;
+  messages.appendChild(userMsg);
+  input.value = '';
+  input.style.height = 'auto';
+
+  // Thinking indicator
+  const thinking = document.createElement('div');
+  thinking.className = 'message assistant';
+  thinking.id = 'thinkingIndicator';
+  thinking.innerHTML = `
+    <div class="message-label">Loi 69-99 Compagnon</div>
+    <div class="thinking">
+      <span style="font-family: var(--serif); font-style: italic; font-size: 12px; color: var(--ink-muted); margin-right: 8px;">${I18N[currentLang].thinking}</span>
+      <span class="thinking-dot"></span>
+      <span class="thinking-dot"></span>
+      <span class="thinking-dot"></span>
+    </div>
+  `;
+  messages.appendChild(thinking);
+  messages.scrollTop = messages.scrollHeight;
+
+  // Build messages payload
+  conversationHistory.push({ role: 'user', content: userText });
+
+  document.getElementById('sendBtn').disabled = true;
+
+  try {
+    // 키는 브라우저로 내려오지 않는다 — 같은 출처의 로컬 프록시(server.js)만 호출한다.
+    const response = await fetch("/api/chat", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        model: "claude-sonnet-4-20250514",
+        max_tokens: 1000,
+        system: buildSystemPrompt(currentLang, compareMode),
+        messages: conversationHistory,
+      })
+    });
+
+    if (!response.ok) {
+      throw new Error(`API error: ${response.status}`);
+    }
+
+    const data = await response.json();
+    const assistantText = data.content
+      .filter(c => c.type === 'text')
+      .map(c => c.text)
+      .join('\n');
+
+    conversationHistory.push({ role: 'assistant', content: assistantText });
+
+    // Remove thinking
+    document.getElementById('thinkingIndicator').remove();
+
+    // Add assistant message
+    const assistantMsg = document.createElement('div');
+    assistantMsg.className = 'message assistant';
+    assistantMsg.innerHTML = `
+      <div class="message-label">Loi 69-99 Compagnon</div>
+      <div class="message-bubble">${renderMarkdown(assistantText)}</div>
+    `;
+    messages.appendChild(assistantMsg);
+    messages.scrollTop = messages.scrollHeight;
+
+  } catch (err) {
+    document.getElementById('thinkingIndicator').remove();
+    const errMsg = document.createElement('div');
+    errMsg.className = 'message assistant';
+    errMsg.innerHTML = `
+      <div class="message-label">Erreur</div>
+      <div class="message-bubble" style="border-left-color: var(--moroccan-red);">
+        <strong>Erreur de connexion à l'API</strong><br>
+        <span style="font-size: 12px; color: var(--ink-muted);">${err.message}</span>
+      </div>
+    `;
+    messages.appendChild(errMsg);
+    conversationHistory.pop(); // Remove the user message that failed
+  } finally {
+    document.getElementById('sendBtn').disabled = false;
+  }
+}
+
+function renderMarkdown(text) {
+  // Simple markdown-to-HTML for chat responses
+  // Claude returns HTML <div class="citation"> directly per system prompt, so preserve those
+  let html = text;
+
+  // Bold **text** -> <strong>
+  html = html.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+
+  // Italic *text* -> <em>
+  html = html.replace(/(?<!\*)\*([^*]+)\*(?!\*)/g, '<em>$1</em>');
+
+  // Inline code `text` -> <code>
+  html = html.replace(/`([^`]+)`/g, '<code>$1</code>');
+
+  // Bullet points (line starting with - )
+  html = html.replace(/^- (.+)$/gm, '<li>$1</li>');
+  html = html.replace(/(<li>.*?<\/li>\n?)+/gs, '<ul style="margin: 8px 0; padding-left: 20px;">$&</ul>');
+
+  // Paragraphs (double newlines)
+  html = html.split(/\n\n+/).map(p => {
+    if (p.trim().startsWith('<div') || p.trim().startsWith('<ul')) return p;
+    return `<p style="margin: 8px 0;">${p.trim()}</p>`;
+  }).join('\n');
+
+  // Single newlines within paragraphs
+  html = html.replace(/(<p[^>]*>)([^<]+)(<\/p>)/g, (m, open, content, close) => {
+    return open + content.replace(/\n/g, '<br>') + close;
+  });
+
+  return html;
+}
+
+function escapeHtml(text) {
+  const div = document.createElement('div');
+  div.textContent = text;
+  return div.innerHTML;
+}
+
+// ============================================================
+// EVENT LISTENERS
+// ============================================================
+document.getElementById('sendBtn').addEventListener('click', sendMessage);
+
+document.getElementById('chatInput').addEventListener('keydown', (e) => {
+  if (e.key === 'Enter' && !e.shiftKey) {
+    e.preventDefault();
+    sendMessage();
+  }
+});
+
+document.getElementById('chatInput').addEventListener('input', (e) => {
+  e.target.style.height = 'auto';
+  e.target.style.height = Math.min(e.target.scrollHeight, 120) + 'px';
+});
+
+document.getElementById('langSwitcher').addEventListener('click', (e) => {
+  if (e.target.classList.contains('lang-btn')) {
+    currentLang = e.target.dataset.lang;
+    document.querySelectorAll('.lang-btn').forEach(b => b.classList.toggle('active', b.dataset.lang === currentLang));
+    document.documentElement.lang = currentLang;
+    applyI18n();
+    renderArticles();
+    renderIssues();
+    renderCrossRefs();
+    renderSamples();
+  }
+});
+
+document.getElementById('compareToggle').addEventListener('click', () => {
+  compareMode = !compareMode;
+  document.getElementById('compareToggle').classList.toggle('active', compareMode);
+});
+
+// ============================================================
+// INIT
+// ============================================================
+renderArticles();
+renderIssues();
+renderCrossRefs();
+renderSamples();
+applyI18n();
+
+</script>
+</body>
+</html>

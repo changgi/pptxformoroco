@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>1:1 면담 진행 시트 · Fiche d'entretien individuel</title>
+<style>
+  @page {
+    size: A4 portrait;
+    margin: 0;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --navy: #1F3864;
+    --navy-deep: #0F1F3A;
+    --gold: #BF9000;
+    --gold-cream: #F8E2A8;
+    --red: #C00000;
+    --green: #2E7D32;
+    --paper: #FBF7EE;
+    --cream: #F5EFE0;
+    --ink: #1A1A1A;
+    --ink-muted: #4A4A4A;
+    --ink-light: #8A8472;
+  }
+
+  body {
+    font-family: 'Cormorant Garamond', 'Malgun Gothic', Georgia, serif;
+    background: var(--paper);
+    color: var(--ink);
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+    line-height: 1.4;
+  }
+
+  .page {
+    width: 210mm;
+    min-height: 297mm;
+    padding: 12mm 14mm;
+    background: var(--paper);
+    position: relative;
+    page-break-after: always;
+  }
+
+  .page:last-child { page-break-after: auto; }
+
+  /* === 헤더 === */
+  .sheet-header {
+    border-bottom: 2pt solid var(--gold);
+    padding-bottom: 4mm;
+    margin-bottom: 5mm;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+  }
+
+  .header-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22pt;
+    font-weight: 700;
+    color: var(--navy-deep);
+    line-height: 1;
+    letter-spacing: -0.01em;
+  }
+
+  .header-ko {
+    font-family: 'Malgun Gothic', sans-serif;
+    font-size: 10pt;
+    color: var(--ink-muted);
+    margin-top: 1mm;
+  }
+
+  .header-meta {
+    text-align: right;
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 9pt;
+    color: var(--ink-light);
+    line-height: 1.5;
+  }
+
+  /* === 메타 박스 (참석자) === */
+  .meta-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4mm;
+    margin-bottom: 5mm;
+  }
+
+  .meta-box {
+    border: 0.5pt solid rgba(191, 144, 0, 0.4);
+    border-left: 2pt solid var(--gold);
+    padding: 3mm 4mm;
+    background: rgba(255, 255, 255, 0.5);
+  }
+
+  .meta-label {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 8pt;
+    color: var(--gold);
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    margin-bottom: 1.5mm;
+  }
+
+  .meta-fill {
+    border-bottom: 0.5pt solid rgba(120, 100, 60, 0.3);
+    min-height: 5mm;
+    font-family: 'Malgun Gothic', sans-serif;
+    font-size: 10pt;
+    color: var(--ink);
+  }
+
+  .meta-multi {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 3mm;
+    align-items: baseline;
+    margin-bottom: 1.5mm;
+  }
+
+  .meta-multi-label {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 9pt;
+    color: var(--ink-muted);
+    white-space: nowrap;
+  }
+
+  /* === 섹션 === */
+  .section {
+    margin-bottom: 5mm;
+  }
+
+  .section-title-bar {
+    display: flex;
+    align-items: baseline;
+    gap: 4mm;
+    margin-bottom: 2.5mm;
+  }
+
+  .section-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 18pt;
+    font-weight: 300;
+    color: var(--gold);
+    line-height: 1;
+  }
+
+  .section-title-fr {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 13pt;
+    font-weight: 700;
+    color: var(--navy-deep);
+  }
+
+  .section-title-ko {
+    font-family: 'Malgun Gothic', sans-serif;
+    font-size: 9pt;
+    color: var(--ink-muted);
+  }
+
+  .section-timer {
+    margin-left: auto;
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 10pt;
+    color: var(--red);
+    font-weight: 600;
+  }
+
+  /* === 질문 카드 === */
+  .question-card {
+    background: rgba(255, 255, 255, 0.5);
+    border-left: 2pt solid var(--navy);
+    padding: 3mm 4mm;
+    margin-bottom: 2.5mm;
+  }
+
+  .question-card.priority {
+    border-left-color: var(--red);
+    background: rgba(192, 0, 0, 0.04);
+  }
+
+  .question-card.followup {
+    border-left-color: var(--green);
+    background: rgba(46, 125, 50, 0.04);
+  }
+
+  .q-fr {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 10.5pt;
+    color: var(--navy-deep);
+    font-style: italic;
+    line-height: 1.35;
+    margin-bottom: 1mm;
+  }
+
+  .q-ko {
+    font-family: 'Malgun Gothic', sans-serif;
+    font-size: 8pt;
+    color: var(--ink-muted);
+    line-height: 1.4;
+    margin-bottom: 2mm;
+  }
+
+  .q-note {
+    border-top: 0.3pt dotted rgba(120, 100, 60, 0.4);
+    padding-top: 1.5mm;
+    margin-top: 1.5mm;
+    min-height: 8mm;
+    font-family: 'Malgun Gothic', sans-serif;
+    font-size: 8pt;
+    color: var(--ink);
+  }
+
+  /* === 발화 표현 박스 === */
+  .phrase-box {
+    background: rgba(248, 226, 168, 0.25);
+    border-left: 2pt solid var(--gold);
+    padding: 3mm 4mm;
+    margin-bottom: 2.5mm;
+  }
+
+  .phrase-context {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 8.5pt;
+    color: var(--gold);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 1.5mm;
+  }
+
+  .phrase-fr {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 10pt;
+    color: var(--navy-deep);
+    font-weight: 600;
+    line-height: 1.35;
+    margin-bottom: 1mm;
+  }
+
+  .phrase-fr::before { content: '« '; color: var(--gold); }
+  .phrase-fr::after { content: ' »'; color: var(--gold); }
+
+  /* === 액션 박스 (마무리) === */
+  .action-box {
+    background: rgba(46, 125, 50, 0.06);
+    border-left: 2.5pt solid var(--green);
+    padding: 4mm 5mm;
+    margin-top: 3mm;
+  }
+
+  .action-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 11pt;
+    font-weight: 700;
+    color: var(--green);
+    font-style: italic;
+    margin-bottom: 2mm;
+  }
+
+  .action-list {
+    list-style: none;
+    padding: 0;
+  }
+
+  .action-list li {
+    padding: 1mm 0 1mm 6mm;
+    position: relative;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 9.5pt;
+    line-height: 1.35;
+  }
+
+  .action-list li::before {
+    content: '☐';
+    position: absolute;
+    left: 0;
+    color: var(--green);
+  }
+
+  .action-list .ko {
+    font-family: 'Malgun Gothic', sans-serif;
+    font-size: 8pt;
+    color: var(--ink-muted);
+    margin-left: 3mm;
+  }
+
+  /* === 푸터 === */
+  .sheet-footer {
+    position: absolute;
+    bottom: 8mm;
+    left: 14mm;
+    right: 14mm;
+    border-top: 0.5pt solid rgba(191, 144, 0, 0.4);
+    padding-top: 2mm;
+    display: flex;
+    justify-content: space-between;
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 8pt;
+    color: var(--ink-light);
+  }
+
+  /* === 빠른 참조 (페이지 2) === */
+  .reference-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5mm;
+  }
+
+  .reference-card {
+    background: rgba(255, 255, 255, 0.55);
+    border: 0.5pt solid rgba(191, 144, 0, 0.4);
+    border-left: 2.5pt solid var(--navy);
+    padding: 4mm 5mm;
+  }
+
+  .ref-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 12pt;
+    font-weight: 700;
+    color: var(--navy-deep);
+    margin-bottom: 1mm;
+  }
+
+  .ref-title-ko {
+    font-family: 'Malgun Gothic', sans-serif;
+    font-size: 8.5pt;
+    color: var(--ink-muted);
+    margin-bottom: 3mm;
+  }
+
+  .ref-list {
+    list-style: none;
+    padding: 0;
+  }
+
+  .ref-list li {
+    padding: 1.5mm 0 1.5mm 4mm;
+    position: relative;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 9.5pt;
+    line-height: 1.4;
+    border-bottom: 0.3pt dotted rgba(120, 100, 60, 0.3);
+  }
+
+  .ref-list li:last-child { border-bottom: none; }
+
+  .ref-list li::before {
+    content: '▸';
+    position: absolute;
+    left: 0;
+    color: var(--gold);
+    font-weight: bold;
+  }
+
+  .ref-list .ko {
+    font-family: 'Malgun Gothic', sans-serif;
+    font-size: 7.5pt;
+    color: var(--ink-light);
+    display: block;
+    margin-top: 0.5mm;
+  }
+
+  /* === 강조 박스 (페이지 2) === */
+  .reminder-box {
+    background: linear-gradient(to right, rgba(192, 0, 0, 0.06), transparent);
+    border-left: 3pt solid var(--red);
+    padding: 4mm 5mm;
+    margin-top: 5mm;
+  }
+
+  .reminder-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 11pt;
+    font-weight: 700;
+    color: var(--red);
+    font-style: italic;
+    margin-bottom: 2mm;
+  }
+
+  .reminder-fr {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 10pt;
+    color: var(--ink);
+    line-height: 1.4;
+    margin-bottom: 1mm;
+  }
+
+  .reminder-ko {
+    font-family: 'Malgun Gothic', sans-serif;
+    font-size: 8pt;
+    color: var(--ink-muted);
+    line-height: 1.4;
+  }
+
+  /* === 빈 메모 영역 === */
+  .notes-area {
+    margin-top: 4mm;
+  }
+
+  .notes-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 9pt;
+    color: var(--gold);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 2mm;
+  }
+
+  .notes-lines {
+    border-top: 0.3pt solid rgba(120, 100, 60, 0.3);
+  }
+
+  .notes-lines > div {
+    border-bottom: 0.3pt dotted rgba(120, 100, 60, 0.3);
+    height: 6.5mm;
+  }
+
+  @media print {
+    body { background: white; }
+    .page { background: white; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ============================================ -->
+<!-- PAGE 1 — 면담 진행 시트 -->
+<!-- ============================================ -->
+<section class="page">
+
+  <div class="sheet-header">
+    <div>
+      <div class="header-title">Fiche d'entretien individuel</div>
+      <div class="header-ko">1:1 면담 진행 시트 · ADD #15 응답자 15 (또는 다른 핵심 인사)</div>
+    </div>
+    <div class="header-meta">
+      Kyle · @카일의_AI_기록관리<br>
+      Day 6 · 2026-05<br>
+      Durée: 30-45 min
+    </div>
+  </div>
+
+  <!-- 메타 박스 -->
+  <div class="meta-grid">
+    <div class="meta-box">
+      <div class="meta-label">Interlocuteur · 면담자</div>
+      <div class="meta-multi">
+        <span class="meta-multi-label">Nom · 성명</span>
+        <span class="meta-fill"></span>
+      </div>
+      <div class="meta-multi">
+        <span class="meta-multi-label">Org · 소속</span>
+        <span class="meta-fill"></span>
+      </div>
+      <div class="meta-multi">
+        <span class="meta-multi-label">Fonction · 직위</span>
+        <span class="meta-fill"></span>
+      </div>
+    </div>
+    <div class="meta-box">
+      <div class="meta-label">Contexte · 면담 정황</div>
+      <div class="meta-multi">
+        <span class="meta-multi-label">Date · 일자</span>
+        <span class="meta-fill"></span>
+      </div>
+      <div class="meta-multi">
+        <span class="meta-multi-label">Lieu · 장소</span>
+        <span class="meta-fill"></span>
+      </div>
+      <div class="meta-multi">
+        <span class="meta-multi-label">Tiers · 동석</span>
+        <span class="meta-fill"></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- 섹션 1: 도입 -->
+  <div class="section">
+    <div class="section-title-bar">
+      <div class="section-num">01</div>
+      <div>
+        <div class="section-title-fr">Ouverture chaleureuse</div>
+        <div class="section-title-ko">따뜻한 도입</div>
+      </div>
+      <div class="section-timer">3-5 min</div>
+    </div>
+
+    <div class="phrase-box">
+      <div class="phrase-context">À dire en premier · 첫 발화</div>
+      <div class="phrase-fr">Merci de prendre le temps de me rencontrer aujourd'hui. J'ai préparé quelques questions, mais je préfère écouter d'abord ce qui vous intéresse le plus dans ces 7 jours.</div>
+    </div>
+
+    <div class="phrase-box">
+      <div class="phrase-context">Si pause · 대화 중간 침묵</div>
+      <div class="phrase-fr">Qu'est-ce qui vous a le plus surpris jusqu'ici? Qu'est-ce qui vous semble adaptable au Maroc?</div>
+    </div>
+  </div>
+
+  <!-- 섹션 2: 핵심 질문 (우선순위) -->
+  <div class="section">
+    <div class="section-title-bar">
+      <div class="section-num">02</div>
+      <div>
+        <div class="section-title-fr">Questions prioritaires</div>
+        <div class="section-title-ko">우선 질문</div>
+      </div>
+      <div class="section-timer">15-20 min</div>
+    </div>
+
+    <div class="question-card priority">
+      <div class="q-fr">Q1. Quelle est votre priorité numéro un dans le cadre de Digital X.0 — la gouvernance des données, l'identité numérique, ou l'interopérabilité?</div>
+      <div class="q-ko">디지털 X.0 최우선 — 데이터 거버넌스, 디지털 ID, 상호운용성 중 어느 것?</div>
+      <div class="q-note"></div>
+    </div>
+
+    <div class="question-card priority">
+      <div class="q-fr">Q2. Concernant l'Article 8 de la loi 69-99 (archives électroniques au stade intermédiaire), qu'est-ce qui manque techniquement pour rendre cette obligation effective?</div>
+      <div class="q-ko">법 69-99 Art. 8(준현용 전자기록) 의무를 실효화하는 데 기술적으로 부족한 것은?</div>
+      <div class="q-note"></div>
+    </div>
+
+    <div class="question-card priority">
+      <div class="q-fr">Q3. Comment ADD et ANM coordonnent-elles leurs feuilles de route? Existe-t-il un cadre de coordination formelle?</div>
+      <div class="q-ko">ADD와 ANM의 로드맵 조율 방식은? 공식 협력 체계가 있는가?</div>
+      <div class="q-note"></div>
+    </div>
+  </div>
+
+  <!-- 푸터 -->
+  <div class="sheet-footer">
+    <span>1/2 · Fiche d'entretien</span>
+    <span>Soli Deo Gloria</span>
+  </div>
+</section>
+
+<!-- ============================================ -->
+<!-- PAGE 2 — 진행 후반 + 참조 -->
+<!-- ============================================ -->
+<section class="page">
+
+  <div class="sheet-header">
+    <div>
+      <div class="header-title">Fiche d'entretien (suite)</div>
+      <div class="header-ko">면담 후반 · 마무리 · 안전 발화 참조</div>
+    </div>
+    <div class="header-meta">
+      Kyle · @카일의_AI_기록관리<br>
+      Page 2/2
+    </div>
+  </div>
+
+  <!-- 섹션 3: 후속 질문 -->
+  <div class="section">
+    <div class="section-title-bar">
+      <div class="section-num">03</div>
+      <div>
+        <div class="section-title-fr">Questions de suivi</div>
+        <div class="section-title-ko">후속 질문</div>
+      </div>
+      <div class="section-timer">10-15 min</div>
+    </div>
+
+    <div class="question-card followup">
+      <div class="q-fr">Q4. Y a-t-il un domaine où vous souhaiteriez approfondir avec une équipe coréenne — politique, technologie, formation, ou recherche académique?</div>
+      <div class="q-ko">한국 측 팀과 심화하고 싶은 영역(정책·기술·교육·학술) 중 무엇이 있는가?</div>
+      <div class="q-note"></div>
+    </div>
+
+    <div class="question-card followup">
+      <div class="q-fr">Q5. Quel format de coopération vous semble le plus utile dans les 12 prochains mois — visioconférences trimestrielles, stage croisé, atelier conjoint, ou note d'orientation?</div>
+      <div class="q-ko">앞으로 12개월 가장 유용한 협력 형식 — 분기 화상회의·교차 연수·공동 워크숍·정책 의견서 중?</div>
+      <div class="q-note"></div>
+    </div>
+  </div>
+
+  <!-- 섹션 4: 마무리 액션 -->
+  <div class="section">
+    <div class="section-title-bar">
+      <div class="section-num">04</div>
+      <div>
+        <div class="section-title-fr">Clôture · prochaines étapes</div>
+        <div class="section-title-ko">마무리 · 다음 단계</div>
+      </div>
+      <div class="section-timer">5 min</div>
+    </div>
+
+    <div class="phrase-box">
+      <div class="phrase-context">Engagement réciproque · 상호 약속</div>
+      <div class="phrase-fr">Voici ce que je peux faire de mon côté dans les 30 jours: vous envoyer la documentation que nous avons préparée, et une note de synthèse en français. De votre côté, qu'est-ce qui serait utile?</div>
+    </div>
+
+    <div class="action-box">
+      <div class="action-title">✓ Actions à confirmer avant de quitter · 떠나기 전 확정</div>
+      <ul class="action-list">
+        <li>Échange de contacts (email + WhatsApp si possible)
+          <div class="ko">연락처 교환 (이메일 + 가능하면 WhatsApp)</div>
+        </li>
+        <li>Date prévue du premier email de suivi
+          <div class="ko">첫 후속 이메일 일정 확정</div>
+        </li>
+        <li>Format préféré de communication (email / visio / les deux)
+          <div class="ko">선호하는 소통 방식 (이메일·화상·둘 다)</div>
+        </li>
+        <li>Mention d'une visioconférence trimestrielle (Q1 2026 = août)
+          <div class="ko">분기 화상회의 언급 (Q1 2026 = 8월)</div>
+        </li>
+        <li>Accord informel sur la suite — pas d'engagement formel
+          <div class="ko">후속에 대한 비공식 합의 — 공식 약속 아님</div>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- 참조 카드 그리드 -->
+  <div class="reference-grid">
+    <div class="reference-card">
+      <div class="ref-title">Faits-clés à mentionner</div>
+      <div class="ref-title-ko">언급할 핵심 사실</div>
+      <ul class="ref-list">
+        <li>Loi 69-99 (2007) + Décret 2-14-267 (2015)
+          <span class="ko">법 69-99 + 시행령 2-14-267</span>
+        </li>
+        <li>Art. 8 → archive électronique au stade intermédiaire
+          <span class="ko">Art. 8 → 준현용 전자기록</span>
+        </li>
+        <li>30 ans général · 60/100 ans spéciaux (Art. 16-17)
+          <span class="ko">일반 30년 · 특별 60/100년</span>
+        </li>
+        <li>RMS → 기록관 → CAMS (3 niveaux coréens)
+          <span class="ko">한국 3단계 시스템</span>
+        </li>
+        <li>2007 = année charnière commune
+          <span class="ko">2007년 = 공통 분수령</span>
+        </li>
+      </ul>
+    </div>
+
+    <div class="reference-card">
+      <div class="ref-title">Phrases sûres en français</div>
+      <div class="ref-title-ko">안전한 프랑스어 표현</div>
+      <ul class="ref-list">
+        <li>« Excellent travail de l'ANM en 2015 avec le Décret 2-14-267 »
+          <span class="ko">ANM 2015년 시행령 칭찬</span>
+        </li>
+        <li>« La Corée a mis 19 ans à atteindre son état actuel »
+          <span class="ko">한국 19년 경험 강조</span>
+        </li>
+        <li>« Le Maroc peut faire un leapfrog en évitant nos erreurs »
+          <span class="ko">모로코 leapfrog 가능성</span>
+        </li>
+        <li>« Je ne suis pas ici pour proposer un modèle, mais pour écouter »
+          <span class="ko">'모델 제안 아니라 듣기 위해 왔다'</span>
+        </li>
+        <li>« Soli Deo Gloria » (signature personnelle)
+          <span class="ko">개인 서명</span>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- 절대 피해야 할 표현 -->
+  <div class="reminder-box">
+    <div class="reminder-title">⚠ À éviter · 절대 피해야 할 발화</div>
+    <div class="reminder-fr">— « Les décrets manquent depuis 17 ans » (faux: Décret 2-14-267 existe depuis 2015)</div>
+    <div class="reminder-fr">— « L'article 11 sur l'archive électronique » (l'obligation est dans l'Art. 8)</div>
+    <div class="reminder-fr">— « 120 ans pour les documents médicaux » (c'est 100 ans, Art. 17)</div>
+    <div class="reminder-ko">위 3가지는 모로코 측이 즉시 정정 가능한 사실관계 오류. v3.1 정정 사항 절대 위반 금지.</div>
+  </div>
+
+  <!-- 자유 메모 영역 -->
+  <div class="notes-area">
+    <div class="notes-title">Notes libres · 자유 메모 (면담 중)</div>
+    <div class="notes-lines">
+      <div></div>
+      <div></div>
+      <div></div>
+      <div></div>
+      <div></div>
+      <div></div>
+      <div></div>
+      <div></div>
+    </div>
+  </div>
+
+  <!-- 면담 후 회고 영역 -->
+  <div class="notes-area" style="margin-top: 8mm;">
+    <div class="notes-title" style="color: var(--green);">Réflexion après l'entretien · 면담 후 회고 (5분 안에)</div>
+
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin-top: 3mm;">
+      <div style="background: rgba(46, 125, 50, 0.06); border-left: 2pt solid var(--green); padding: 3mm 4mm;">
+        <div style="font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 9pt; color: var(--green); font-weight: 600; margin-bottom: 2mm;">3 choses qui m'ont marqué · 인상 깊은 3가지</div>
+        <div style="border-bottom: 0.3pt dotted rgba(120, 100, 60, 0.4); height: 6mm;">1.</div>
+        <div style="border-bottom: 0.3pt dotted rgba(120, 100, 60, 0.4); height: 6mm;">2.</div>
+        <div style="border-bottom: 0.3pt dotted rgba(120, 100, 60, 0.4); height: 6mm;">3.</div>
+      </div>
+      <div style="background: rgba(248, 226, 168, 0.25); border-left: 2pt solid var(--gold); padding: 3mm 4mm;">
+        <div style="font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 9pt; color: var(--gold); font-weight: 600; margin-bottom: 2mm;">Suite à 7 jours · 7일 안에 할 일</div>
+        <div style="border-bottom: 0.3pt dotted rgba(120, 100, 60, 0.4); height: 6mm;">☐ Email de remerciement</div>
+        <div style="border-bottom: 0.3pt dotted rgba(120, 100, 60, 0.4); height: 6mm;">☐</div>
+        <div style="border-bottom: 0.3pt dotted rgba(120, 100, 60, 0.4); height: 6mm;">☐</div>
+      </div>
+    </div>
+
+    <div style="margin-top: 5mm; background: rgba(31, 56, 100, 0.04); border-left: 2pt solid var(--navy); padding: 3mm 4mm;">
+      <div style="font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 9pt; color: var(--navy); font-weight: 600; margin-bottom: 2mm;">Signaux pour NAK-ANM Bridge 2026 · Bridge 2026 신호</div>
+      <div style="font-family: 'Malgun Gothic', sans-serif; font-size: 8pt; color: var(--ink-muted); margin-bottom: 2mm;">이 면담에서 발견한 향후 1년 협력 가능성 또는 위험 신호</div>
+      <div style="border-bottom: 0.3pt dotted rgba(120, 100, 60, 0.4); height: 7mm;"></div>
+      <div style="border-bottom: 0.3pt dotted rgba(120, 100, 60, 0.4); height: 7mm;"></div>
+    </div>
+  </div>
+
+  <!-- 푸터 -->
+  <div class="sheet-footer">
+    <span>2/2 · Fiche d'entretien</span>
+    <span>Soli Deo Gloria · @카일의_AI_기록관리</span>
+  </div>
+</section>
+
+</body>
+</html>

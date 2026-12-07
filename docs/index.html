@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>모로코 기록관리 연수 패키지 — Loi 69-99 Compagnon · 용어집 510선</title>
+<meta name="description" content="모로코 기록관리법 Loi 69-99 원문 32개 조항 브라우저, 3개 언어 용어집 510선, 사전 설문 분석, 보고서·플레이북까지 — 연수 패키지 전체를 한 저장소에.">
+<meta name="theme-color" content="#0d1117">
+<meta property="og:title" content="모로코 기록관리 전문가 연수 패키지">
+<meta property="og:description" content="Loi 69-99 조항 브라우저 · 용어집 510선 · 로컬 RAG 앱 · 보고서 빌더">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://pptxformoroco.archives.ai.kr/">
+<meta property="og:image" content="https://pptxformoroco.archives.ai.kr/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://pptxformoroco.archives.ai.kr/og.png">
+<link rel="canonical" href="https://pptxformoroco.archives.ai.kr/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="shell topbar__inner">
+    <a class="brand" href="#top" aria-label="처음으로">
+      <span class="brand__mark" aria-hidden="true">69</span>
+      <span>Loi 69-99 <small>· 연수 패키지</small></span>
+    </a>
+    <nav class="topnav" aria-label="주요 메뉴">
+      <a href="#law">조항 브라우저</a>
+      <a href="#glossary">용어집</a>
+      <a href="#survey">설문 분석</a>
+      <a href="#package">패키지 구성</a>
+      <a href="#run">재현</a>
+    </nav>
+    <a class="cta" href="https://github.com/changgi/pptxformoroco">GitHub ↗</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero shell" aria-labelledby="hero-title">
+    <p class="kicker"><span aria-hidden="true"></span> 기록관리 국제 연수 · 모로코 · 3개 언어(FR·KO·EN)</p>
+    <h1 id="hero-title">법령 원문부터 <strong>연수 보고서</strong>까지, 한 저장소에서.</h1>
+    <p class="lead">
+      모로코 기록관리법 <b>Loi n° 69-99</b> 원문 32개 조항을 브라우저에서 바로 읽고,
+      510개 전문 용어를 3개 언어로 대조하며, 사전 설문 15명의 요구를 모듈 설계로 옮긴 기록입니다.
+      현장에서 쓰는 실행 앱·보고서 빌더·포켓 카드까지 같은 데이터에서 나옵니다.
+    </p>
+    <ul class="hero__meta">
+      <li>원문 출처 <b>ONOUSC · WIPO Lex</b></li>
+      <li>시행령 <b>Décret 2-14-267</b></li>
+      <li>앱 실행 <b>Node 16+ · 표준 라이브러리만</b></li>
+      <li>산출물 <b>PPTX · DOCX · XLSX · PDF · MD</b></li>
+    </ul>
+
+    <dl class="stats">
+      <div class="stat">
+        <dt>법령 조항</dt>
+        <dd><span id="stat-articles">32</span><small>개</small></dd>
+      </div>
+      <div class="stat">
+        <dt>3개 언어 용어</dt>
+        <dd><span id="stat-terms">510</span><small>개</small></dd>
+      </div>
+      <div class="stat">
+        <dt>사전 설문 응답</dt>
+        <dd><span id="stat-respondents">15</span><small>명</small></dd>
+      </div>
+      <div class="stat">
+        <dt>연수 산출물</dt>
+        <dd>6<small>종</small></dd>
+      </div>
+    </dl>
+  </section>
+
+  <section class="section shell" id="law" aria-labelledby="law-title">
+    <div class="section__head">
+      <div>
+        <p class="eyebrow">Law browser</p>
+        <h2 id="law-title">조항을 검색하고, 원문 그대로 읽습니다</h2>
+        <p class="section__desc">
+          조항 제목은 한국어로, 본문은 프랑스어 원문 그대로입니다. 의역하지 않고 원문을 붙여
+          “무엇이 적혀 있는지”를 그대로 확인할 수 있게 했습니다. 핵심 조항에는 시행령 연결을 표시했습니다.
+        </p>
+        <p class="section__desc" id="law-line" style="color:var(--ink-3);font-size:14px">
+          Loi n° 69-99 relative aux archives
+        </p>
+      </div>
+      <p class="section__aside">
+        조회 화면은 정적 페이지입니다. 실제 질의응답(로컬 RAG)은 저장소의 <code>compagnon/</code> 앱에서
+        Anthropic API 키를 넣어 실행합니다.
+      </p>
+    </div>
+
+    <div class="browser">
+      <div class="browser__bar">
+        <label class="search">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="m20 20-3.5-3.5"></path>
+          </svg>
+          <input id="q" type="search" placeholder="조항 번호·키워드로 검색 (예: 열람, 26, conservation)" aria-label="조항 검색">
+        </label>
+        <span class="count" id="artcount">—</span>
+      </div>
+
+      <div class="browser__body">
+        <div class="browser__list">
+          <div class="cats" id="cats" role="group" aria-label="주제 필터"></div>
+          <ul class="arts" id="arts" aria-label="조항 목록"></ul>
+        </div>
+        <article class="article" id="article" aria-live="polite">
+          <p class="source">조항을 불러오는 중입니다…</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section shell" id="glossary" aria-labelledby="g-title">
+    <div class="section__head">
+      <div>
+        <p class="eyebrow">Glossary</p>
+        <h2 id="g-title">용어집 510선 — 같은 말을 세 언어로</h2>
+        <p class="section__desc">
+          연수생이 실제로 쓰는 표현을 기준으로 묶었습니다. 영어 표준 용어, 한국 기록관리 용어,
+          모로코 행정 프랑스어를 나란히 두어 통역 없이도 대조할 수 있습니다.
+        </p>
+      </div>
+    </div>
+
+    <div class="glossary">
+      <div class="glossary__bar">
+        <label class="search" style="flex:1 1 260px">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="m20 20-3.5-3.5"></path>
+          </svg>
+          <input id="gq" type="search" placeholder="용어 검색 (records, 보존, archivage…)" aria-label="용어 검색">
+        </label>
+        <span class="count" id="gcount">—</span>
+      </div>
+      <div class="glossary__bar">
+        <div class="cats" id="gcats" role="group" aria-label="용어 주제 필터" style="margin:0"></div>
+      </div>
+      <div class="table-scroll">
+        <table>
+          <caption class="count" style="text-align:left;padding:12px 16px">
+            EN · KO · FR · 비고 — 9개 주제군
+          </caption>
+          <thead>
+            <tr>
+              <th scope="col">English</th>
+              <th scope="col">한국어</th>
+              <th scope="col">Français</th>
+              <th scope="col">비고</th>
+            </tr>
+          </thead>
+          <tbody id="gbody"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section shell" id="survey" aria-labelledby="survey-title">
+    <div class="section__head">
+      <div>
+        <p class="eyebrow">Needs analysis</p>
+        <h2 id="survey-title">설문 15명이 남긴 것</h2>
+        <p class="section__desc">
+          연수 전 사전 설문에서 “배우고 싶은 것”과 “질문”을 뽑아 주제로 묶었습니다.
+          응답은 <b>번호와 요약</b>만 수록합니다 — 성명·소속·생년은 저장소에 넣지 않습니다.
+        </p>
+      </div>
+      <p class="section__aside">요약은 응답자 본인의 진술을 압축한 것이며, 원문 인용은 포함하지 않습니다.</p>
+    </div>
+
+    <div class="grid-2">
+      <div class="panel">
+        <h3>질문 주제 분포</h3>
+        <p class="hint">응답자가 직접 물은 주제를 빈도순으로</p>
+        <ul class="themes" id="themes"></ul>
+      </div>
+      <div class="panel">
+        <h3>응답 요약</h3>
+        <p class="hint">번호 · 사용 언어 · 학습 목표와 질문</p>
+        <ul class="resp" id="resp"></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section shell" id="package" aria-labelledby="pkg-title">
+    <div class="section__head">
+      <div>
+        <p class="eyebrow">Package</p>
+        <h2 id="pkg-title">연수 하나에 필요한 6가지</h2>
+        <p class="section__desc">모두 같은 데이터에서 생성됩니다. 원본 데이터를 고치면 6종이 함께 따라옵니다.</p>
+      </div>
+    </div>
+    <div class="cards" id="cards"></div>
+  </section>
+
+  <section class="section shell" id="run" aria-labelledby="run-title">
+    <div class="section__head">
+      <div>
+        <p class="eyebrow">Reproduce</p>
+        <h2 id="run-title">다시 만들고, 검증합니다</h2>
+      </div>
+    </div>
+
+    <div class="split">
+      <div>
+        <pre><code><span class="c"># 1. 이 페이지의 데이터 재생성 (조항·용어집·설문)</span>
+python3 scripts/build_docs_data.py
+
+<span class="c"># 2. 로컬 RAG 앱 (API 키는 .env 에만)</span>
+cd compagnon
+cp .env.example .env      <span class="c"># ANTHROPIC_API_KEY 입력</span>
+node check.js             <span class="c"># 사전 진단</span>
+node server.js            <span class="c"># http://localhost:3939</span>
+
+<span class="c"># 3. 보고서·용어집 빌드 (Node/파이썬)</span>
+node builders/build_pptx.js
+python3 builders/build_glossary_md.py
+
+<span class="c"># 4. 품질 하네스</span>
+python3 scripts/quality_gate.py</code></pre>
+      </div>
+      <ul class="notes">
+        <li><b>개인정보 원칙</b> 공개 저장소에는 응답자 번호·요약만 둡니다. 명단·생년·소속·직위는 비식별화했습니다.</li>
+        <li><b>출처 투명성</b> 법령 본문은 ONOUSC 공식 PDF와 WIPO Lex를 교차 검증했고, 조항마다 출처를 표기합니다.</li>
+        <li><b>키 관리</b> ANTHROPIC_API_KEY는 <code>.env</code>에만. 하네스가 키 패턴·.env 커밋을 검사합니다.</li>
+        <li><b>스킬</b> <code>skills/</code>에 법령 질의·용어집 제작·연수 패키지 편성 스킬 3종이 있습니다.</li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="shell footer__inner">
+    <p style="margin:0">
+      <strong>모로코 기록관리 연수 패키지</strong> · MIT License · © <span id="year">2026</span> 송창기
+    </p>
+    <nav class="footer__links" aria-label="바깥 링크">
+      <a href="https://github.com/changgi/pptxformoroco">저장소</a>
+      <a href="https://github.com/changgi/pptxformoroco#readme">README</a>
+      <a href="https://www.onousc.ma/">ONOUSC</a>
+      <a href="https://www.wipo.int/wipolex/">WIPO Lex</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>

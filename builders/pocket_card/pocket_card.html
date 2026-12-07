@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>NAK Pocket Reference · Stagiaires Maroc 2026</title>
+<style>
+  @page {
+    size: A4 landscape;
+    margin: 0;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: 'Cormorant Garamond', 'Malgun Gothic', Georgia, serif;
+    background: #FBF7EE;
+    color: #1A1A1A;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  /* === A4 가로 페이지 (297mm × 210mm) === */
+  .page {
+    width: 297mm;
+    height: 210mm;
+    padding: 8mm;
+    page-break-after: always;
+    position: relative;
+    background: #FBF7EE;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 4mm;
+  }
+
+  .page:last-child {
+    page-break-after: auto;
+  }
+
+  /* === 카드 4분할 (접는 선) === */
+  .quadrant {
+    border: 1px dashed rgba(31, 56, 100, 0.18);
+    padding: 7mm 6mm;
+    overflow: hidden;
+    position: relative;
+    background: rgba(255, 255, 255, 0.35);
+  }
+
+  /* === 타이포그래피 === */
+  .display {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-weight: 700;
+    color: #0F1F3A;
+    letter-spacing: -0.01em;
+  }
+
+  .label {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-style: italic;
+    font-size: 9pt;
+    color: #BF9000;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    margin-bottom: 1.5mm;
+  }
+
+  .label-num {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-style: italic;
+    font-size: 11pt;
+    color: #C00000;
+    font-weight: 600;
+  }
+
+  .body-fr {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 9.5pt;
+    line-height: 1.4;
+    color: #1A1A1A;
+  }
+
+  .body-ko {
+    font-family: 'Malgun Gothic', 'Noto Sans KR', sans-serif;
+    font-size: 8pt;
+    line-height: 1.45;
+    color: #4A4A4A;
+    margin-top: 1.5mm;
+  }
+
+  .body-en {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-style: italic;
+    font-size: 8pt;
+    line-height: 1.4;
+    color: #4A4A4A;
+    margin-top: 1mm;
+  }
+
+  /* === 색상 액센트 === */
+  .accent-red    { border-left: 2.5pt solid #C00000; padding-left: 4mm; }
+  .accent-navy   { border-left: 2.5pt solid #1F3864; padding-left: 4mm; }
+  .accent-gold   { border-left: 2.5pt solid #BF9000; padding-left: 4mm; }
+  .accent-green  { border-left: 2.5pt solid #2E7D32; padding-left: 4mm; }
+
+  /* === Q1 = 표지 (Cover) === */
+  .cover {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: stretch;
+    background: linear-gradient(135deg, #0F1F3A 0%, #1F3864 100%);
+    color: white;
+    padding: 9mm 7mm;
+  }
+
+  .cover-star {
+    width: 14mm;
+    height: 14mm;
+    margin-bottom: 4mm;
+  }
+
+  .cover-title {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 22pt;
+    font-weight: 700;
+    line-height: 1.05;
+    color: #F8E2A8;
+    margin-bottom: 2mm;
+  }
+
+  .cover-sub {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 11pt;
+    font-style: italic;
+    color: rgba(255, 255, 255, 0.85);
+    line-height: 1.3;
+    margin-bottom: 6mm;
+  }
+
+  .cover-flags {
+    font-size: 16pt;
+    letter-spacing: 0.15em;
+    margin: 3mm 0;
+  }
+
+  .cover-meta {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 9pt;
+    font-style: italic;
+    color: rgba(248, 226, 168, 0.85);
+    line-height: 1.5;
+  }
+
+  .cover-divider {
+    border-top: 1.5pt solid #BF9000;
+    width: 30mm;
+    margin: 3mm 0;
+  }
+
+  /* === 일반 카드 헤더 === */
+  .card-num {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-style: italic;
+    font-size: 30pt;
+    font-weight: 300;
+    color: #BF9000;
+    position: absolute;
+    top: 3mm;
+    right: 5mm;
+    line-height: 1;
+  }
+
+  .card-title-fr {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 14pt;
+    font-weight: 700;
+    color: #0F1F3A;
+    line-height: 1.1;
+    margin-bottom: 0.5mm;
+  }
+
+  .card-title-ko {
+    font-family: 'Malgun Gothic', sans-serif;
+    font-size: 9pt;
+    color: #1F3864;
+    font-weight: 600;
+    margin-bottom: 4mm;
+  }
+
+  /* === 컨텐츠 영역 === */
+  .content-block {
+    margin-bottom: 3mm;
+  }
+
+  .content-block:last-child {
+    margin-bottom: 0;
+  }
+
+  /* === 푸터 === */
+  .footer {
+    position: absolute;
+    bottom: 3mm;
+    left: 7mm;
+    right: 7mm;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 7pt;
+    font-style: italic;
+    color: #8A8472;
+    border-top: 0.5pt solid rgba(191, 144, 0, 0.4);
+    padding-top: 1.5mm;
+    display: flex;
+    justify-content: space-between;
+  }
+
+  /* === 강조 박스 === */
+  .highlight-box {
+    background: rgba(248, 226, 168, 0.25);
+    border-left: 2pt solid #BF9000;
+    padding: 2mm 3mm;
+    margin: 2mm 0;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 8.5pt;
+    font-style: italic;
+    color: #5A4A1A;
+    line-height: 1.35;
+  }
+
+  /* === 표 (compact) === */
+  .compact-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 8pt;
+    margin: 1.5mm 0;
+  }
+
+  .compact-table td {
+    padding: 1mm 1.5mm;
+    border-bottom: 0.4pt solid rgba(217, 208, 187, 0.7);
+    vertical-align: top;
+    line-height: 1.3;
+  }
+
+  .compact-table td:first-child {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-style: italic;
+    color: #BF9000;
+    font-weight: 600;
+    white-space: nowrap;
+    padding-right: 3mm;
+  }
+
+  .compact-table td:nth-child(2) {
+    font-family: 'Malgun Gothic', sans-serif;
+    font-size: 7.5pt;
+    color: #1A1A1A;
+  }
+
+  /* === QR 코드 자리 === */
+  .qr-placeholder {
+    width: 22mm;
+    height: 22mm;
+    border: 1pt dashed rgba(31, 56, 100, 0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-style: italic;
+    font-size: 7pt;
+    color: rgba(31, 56, 100, 0.5);
+    text-align: center;
+    line-height: 1.2;
+    padding: 2mm;
+    background: rgba(255, 255, 255, 0.5);
+  }
+
+  /* === 8각별 (Maghreb-Hanok 모티프) === */
+  .star {
+    fill: #BF9000;
+  }
+
+  /* === 페이지 표시 === */
+  .page-mark {
+    position: absolute;
+    top: 3mm;
+    left: 7mm;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-style: italic;
+    font-size: 7.5pt;
+    color: rgba(31, 56, 100, 0.5);
+    letter-spacing: 0.08em;
+  }
+
+  /* === 점선(접는 선) === */
+  .fold-mark {
+    position: absolute;
+    width: 1pt;
+    background: rgba(31, 56, 100, 0.15);
+  }
+
+  /* === 인쇄 최적화 === */
+  @media print {
+    body { background: white; }
+    .page { background: white; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ========================================== -->
+<!-- PAGE 1 (앞면) — 4개 카드 -->
+<!-- ========================================== -->
+<div class="page">
+
+  <!-- Q1: Cover -->
+  <div class="quadrant cover">
+    <div>
+      <svg class="cover-star" viewBox="0 0 100 100">
+        <polygon class="star" points="50,5 61,28 86,28 67,46 76,71 50,57 24,71 33,46 14,28 39,28"/>
+        <circle cx="50" cy="50" r="3" fill="#F8E2A8"/>
+      </svg>
+      <div class="cover-title">Corée ↔ Maroc<br>2026</div>
+      <div class="cover-sub">
+        Carte de poche · 휴대 카드 · Pocket reference<br>
+        <span style="color: #BF9000;">Stagiaires en gestion des archives</span>
+      </div>
+    </div>
+
+    <div>
+      <div class="cover-flags">🇲🇦 · 🇰🇷 · 🇬🇧</div>
+      <div class="cover-divider"></div>
+      <div class="cover-meta">
+        15 stagiaires · 7 jours · 2 lois<br>
+        @카일의_AI_기록관리<br>
+        National Archives of Korea<br>
+        — Soli Deo Gloria —
+      </div>
+    </div>
+  </div>
+
+  <!-- Q2: 한국 기록관리 한눈에 -->
+  <div class="quadrant">
+    <div class="card-num">01</div>
+    <div class="page-mark">Recto · 앞면</div>
+    <div style="margin-top: 8mm;">
+      <div class="card-title-fr">La Corée en 5 chiffres</div>
+      <div class="card-title-ko">한국 기록관리 5가지 숫자</div>
+    </div>
+
+    <div class="content-block accent-navy">
+      <div class="label-num">2007</div>
+      <div class="body-fr">Révision intégrale de la loi sur les archives publiques (mise en vigueur immédiate avec décrets d'application)</div>
+      <div class="body-ko">공공기록물법 전부개정 — 시행령 동시 통과로 즉시 시행</div>
+    </div>
+
+    <div class="content-block accent-gold">
+      <div class="label-num">30 ans</div>
+      <div class="body-fr">Délai de communication libre des archives publiques (Art. 35.4) — identique au Maroc (Art. 16 de la loi 69-99)</div>
+      <div class="body-ko">공공기록물 자유열람 시한 — 모로코 법 69-99 Art. 16과 동일</div>
+    </div>
+
+    <div class="content-block accent-red">
+      <div class="label-num">3 niveaux</div>
+      <div class="body-fr">RMS (organisme producteur) → Archive intermédiaire → CAMS (préservation définitive)</div>
+      <div class="body-ko">RMS(처리과) → 기록관 → CAMS(영구)</div>
+    </div>
+
+    <div class="content-block accent-green">
+      <div class="label-num">7 motifs</div>
+      <div class="body-fr">Restrictions de divulgation (loi sur l'accès à l'information, Art. 19) avec délais d'expiration</div>
+      <div class="body-ko">비공개 7대 사유 (정보공개법 19조) — 기한 만료 시 자동 공개</div>
+    </div>
+
+    <div class="content-block accent-navy">
+      <div class="label-num">19 ans</div>
+      <div class="body-fr">D'expérience opérationnelle accumulée depuis 2007 — l'atout que la Corée partage</div>
+      <div class="body-ko">2007 이후 누적 운영 경험 — 한국이 공유하는 자산</div>
+    </div>
+
+    <div class="footer">
+      <span>Pocket Card · 01/08</span>
+      <span>Corée → Maroc</span>
+    </div>
+  </div>
+
+  <!-- Q3: Loi 69-99 핵심 -->
+  <div class="quadrant">
+    <div class="card-num">02</div>
+    <div class="page-mark">Recto · 앞면</div>
+    <div style="margin-top: 8mm;">
+      <div class="card-title-fr">Loi 69-99 — l'essentiel</div>
+      <div class="card-title-ko">법 69-99 핵심 조항</div>
+    </div>
+
+    <table class="compact-table">
+      <tr><td>Art. 3</td><td>Archives publiques = <strong>imprescriptibles & inaliénables</strong></td></tr>
+      <tr><td>Art. 6</td><td>3 étapes: courantes · intermédiaires · définitives</td></tr>
+      <tr><td>Art. 8 ⭐</td><td>Intermédiaires → <strong>archive électronique</strong> progressive</td></tr>
+      <tr><td>Art. 10</td><td>Tri → permanent vs. élimination (accord ANM)</td></tr>
+      <tr><td>Art. 11</td><td>Définitives → versement à <strong>Archives du Maroc</strong></td></tr>
+      <tr><td>Art. 16</td><td><strong>30 ans</strong> de communication libre</td></tr>
+      <tr><td>Art. 17</td><td><strong>60 ans</strong> (sécurité · privée) · <strong>100 ans</strong> (médical · personnel)</td></tr>
+      <tr><td>Art. 26</td><td>Création d'<strong>Archives du Maroc</strong> (Rabat)</td></tr>
+      <tr><td>Art. 35</td><td>Destruction d'archives → <strong>3 à 6 ans</strong> de prison</td></tr>
+      <tr><td>Art. 37</td><td>Vol/dégradation → <strong>2 à 10 ans</strong></td></tr>
+    </table>
+
+    <div class="highlight-box">
+      « L'obligation d'archive électronique est dans l'<strong>Article 8</strong> — au stade intermédiaire. C'est une approche intéressante: pousse la transformation numérique en amont. »
+    </div>
+
+    <div class="content-block" style="margin-top: 2mm;">
+      <div class="label">Décret · 시행령</div>
+      <div class="body-fr"><strong>2-14-267 (4 nov 2015)</strong> opérationnalise Art. 5, 9, 10, 11, 27, 40. Conditions techniques électroniques (Art. 8 + Art. 11 al.1) restent à compléter.</div>
+    </div>
+
+    <div class="footer">
+      <span>Pocket Card · 02/08</span>
+      <span>Source: ONOUSC PDF</span>
+    </div>
+  </div>
+
+  <!-- Q4: NAK 4단계 발전사 -->
+  <div class="quadrant">
+    <div class="card-num">03</div>
+    <div class="page-mark">Recto · 앞면</div>
+    <div style="margin-top: 8mm;">
+      <div class="card-title-fr">NAK · 4 phases d'évolution</div>
+      <div class="card-title-ko">국가기록원 4단계 발전사</div>
+    </div>
+
+    <div class="content-block accent-gold">
+      <div class="label">Phase 1 · 1962-1998</div>
+      <div class="body-fr">Service de préservation gouvernemental — sans loi unifiée</div>
+      <div class="body-ko">정부기록보존소 시기 — 통합 법제 부재</div>
+    </div>
+
+    <div class="content-block accent-gold">
+      <div class="label">Phase 2 · 1999-2006</div>
+      <div class="body-fr">Première loi sur les archives publiques — application limitée</div>
+      <div class="body-ko">첫 공공기록물법 도입 — 집행력 약함</div>
+    </div>
+
+    <div class="content-block accent-red">
+      <div class="label">Phase 3 · 2007-2019 ★</div>
+      <div class="body-fr"><strong>Tournant</strong>: révision intégrale, criminalisation de la destruction, archives électroniques obligatoires, archives présidentielles séparées</div>
+      <div class="body-ko">분수령 — 전부개정, 폐기 범죄화, 전자기록 의무화, 대통령기록 분리</div>
+    </div>
+
+    <div class="content-block accent-navy">
+      <div class="label">Phase 4 · 2020-</div>
+      <div class="body-fr">Numérique total · IA pour classification · cloud · réponse aux contenus génératifs</div>
+      <div class="body-ko">전면 디지털 · AI 자동분류 · 클라우드 · 생성AI 대응</div>
+    </div>
+
+    <div class="highlight-box">
+      <strong>Pour le Maroc</strong>: la Corée a mis 19 ans à atteindre la Phase 4. Vous pouvez faire un <em>leapfrog</em> en 1-2 ans en évitant nos erreurs (silos institutionnels, lock-in technologique).
+    </div>
+
+    <div class="footer">
+      <span>Pocket Card · 03/08</span>
+      <span>NAK timeline</span>
+    </div>
+  </div>
+
+</div>
+
+<!-- ========================================== -->
+<!-- PAGE 2 (뒷면) — 4개 카드 -->
+<!-- ========================================== -->
+<div class="page">
+
+  <!-- Q5: 한-모로코 법령 매핑 -->
+  <div class="quadrant">
+    <div class="card-num">04</div>
+    <div class="page-mark">Verso · 뒷면</div>
+    <div style="margin-top: 8mm;">
+      <div class="card-title-fr">Correspondances juridiques</div>
+      <div class="card-title-ko">한·모 법령 매핑</div>
+    </div>
+
+    <table class="compact-table">
+      <tr><td style="color: #C00000;">Loi 69-99</td><td style="color: #1F3864;"><strong>Loi coréenne</strong></td></tr>
+      <tr><td>Art. 3</td><td>공공기록물법 Art. 3 (정의)</td></tr>
+      <tr><td>Art. 6 (3단계)</td><td>시행령 — 동일 3단계 구조</td></tr>
+      <tr><td>Art. 8 (전자)</td><td>Art. 19·20 + Art. 35</td></tr>
+      <tr><td>Art. 9 (보존)</td><td>시행령 Art. 25-27 (분류기준표)</td></tr>
+      <tr><td>Art. 10 (평가)</td><td>Art. 27 (평가심의회)</td></tr>
+      <tr><td>Art. 11 (이관)</td><td>Art. 19 + Art. 35</td></tr>
+      <tr><td>Art. 16 (30년)</td><td><strong>Art. 35.4 (30년)</strong></td></tr>
+      <tr><td>Art. 17 (시한)</td><td>시행령 Art. 50-53</td></tr>
+      <tr><td>Art. 26 (ANM)</td><td>NAK (행안부 산하)</td></tr>
+      <tr><td>Art. 35 (3-6년)</td><td>Art. 50 (~7년)</td></tr>
+    </table>
+
+    <div class="highlight-box">
+      Les deux lois partagent <strong>2007</strong> comme année charnière, le seuil de <strong>30 ans</strong>, et la même structure à 3 étapes. Les décrets d'application diffèrent: simultanés en Corée, 8 ans plus tard au Maroc (2015).
+    </div>
+
+    <div class="footer">
+      <span>Pocket Card · 04/08</span>
+      <span>Mapping juridique</span>
+    </div>
+  </div>
+
+  <!-- Q6: 모로코 디지털 법제 6종 -->
+  <div class="quadrant">
+    <div class="card-num">05</div>
+    <div class="page-mark">Verso · 뒷면</div>
+    <div style="margin-top: 8mm;">
+      <div class="card-title-fr">L'écosystème juridique marocain</div>
+      <div class="card-title-ko">모로코 디지털 법제 6종</div>
+    </div>
+
+    <div class="content-block accent-red">
+      <div class="label-num">Loi 69-99 · 2007</div>
+      <div class="body-fr">Archives — Dahir 1-07-167 · Décret 2-14-267 (2015) · révision en cours par ANM Mouftakir</div>
+    </div>
+
+    <div class="content-block accent-green">
+      <div class="label-num">Loi 55-19 · 2020</div>
+      <div class="body-fr">Simplification administrative — IDARATI · 2 700 procédures · « silence vaut accord »</div>
+    </div>
+
+    <div class="content-block accent-green">
+      <div class="label-num">Loi 43-20 · 2020</div>
+      <div class="body-fr">Services de confiance électroniques — eIDAS 3 niveaux · DGSSI · en vigueur juillet 2023</div>
+    </div>
+
+    <div class="content-block accent-green">
+      <div class="label-num">Loi 09-08 · 2009</div>
+      <div class="body-fr">Protection des données personnelles — CNDP (2 ans avant la loi coréenne!)</div>
+    </div>
+
+    <div class="content-block accent-green">
+      <div class="label-num">Loi 31-13 · 2018</div>
+      <div class="body-fr">Droit d'accès à l'information — complète l'Art. 16 de la loi 69-99</div>
+    </div>
+
+    <div class="content-block accent-gold">
+      <div class="label-num">Digital X.0 · 2025 projet</div>
+      <div class="body-fr">Loi-cadre — gouvernance données · ID numérique · interopérabilité + IA · cybersécurité</div>
+    </div>
+
+    <div class="footer">
+      <span>Pocket Card · 05/08</span>
+      <span>Cadre légal</span>
+    </div>
+  </div>
+
+  <!-- Q7: ANM 2025 + 카운터파트 -->
+  <div class="quadrant">
+    <div class="card-num">06</div>
+    <div class="page-mark">Verso · 뒷면</div>
+    <div style="margin-top: 8mm;">
+      <div class="card-title-fr">ANM 2025 · agenda</div>
+      <div class="card-title-ko">ANM 2025 추진 의제</div>
+    </div>
+
+    <div class="content-block">
+      <div class="label">Directrice · 원장</div>
+      <div class="body-fr"><strong>Latifa Mouftakir</strong> — entretien lebrief.ma, décembre 2025</div>
+    </div>
+
+    <div class="content-block accent-navy">
+      <div class="label-num">6 priorités · 6대 추진</div>
+      <ol style="font-size: 8.5pt; line-height: 1.5; padding-left: 4mm; margin-top: 1mm; font-family: 'Cormorant Garamond', serif;">
+        <li>Lancement de la numérisation complète</li>
+        <li>Plateforme numérique intégrée (standards internationaux)</li>
+        <li>Révision de la loi 69-99 (droits, propriété intellectuelle, gouvernance)</li>
+        <li>Renforcement du contrôle des archives électroniques</li>
+        <li>Renforcement des archives régionales</li>
+        <li>Diffusion d'une culture archivistique dans les services publics</li>
+      </ol>
+    </div>
+
+    <div class="highlight-box" style="margin-top: 3mm;">
+      <strong>Pour les stagiaires</strong>: vos questions et observations pendant ces 7 jours alimenteront directement l'agenda de révision 2025-2026.
+    </div>
+
+    <div class="content-block" style="margin-top: 2mm;">
+      <div class="label">Maroc Digital 2030</div>
+      <div class="body-fr">EGDI: 113<sup>e</sup> (2022) → 50<sup>e</sup> (2030) · 45k talents/an · 5,6M FTTH · 70% 5G</div>
+    </div>
+
+    <div class="footer">
+      <span>Pocket Card · 06/08</span>
+      <span>ANM agenda 2025-26</span>
+    </div>
+  </div>
+
+  <!-- Q8: 컨택 + Loi 69-99 Compagnon -->
+  <div class="quadrant">
+    <div class="card-num">07</div>
+    <div class="page-mark">Verso · 뒷면</div>
+    <div style="margin-top: 8mm;">
+      <div class="card-title-fr">Restons en contact</div>
+      <div class="card-title-ko">계속 연결합시다</div>
+    </div>
+
+    <div class="content-block accent-navy">
+      <div class="label">Kyle · 카일</div>
+      <div class="body-fr">National Archives of Korea<br>Centre de formation en gestion archivistique</div>
+      <div class="body-en">@카일의_AI_기록관리 (SNS)</div>
+    </div>
+
+    <div class="content-block accent-gold" style="margin-top: 3mm;">
+      <div class="label">Outils · 도구</div>
+      <div class="body-fr"><strong>Loi 69-99 Compagnon</strong> — assistant juridique trilingue (32 articles verbatim · sources ONOUSC + WIPO Lex)</div>
+      <div class="body-ko">법 69-99 RAG 챗봇 — 32 verbatim 조항 · 3중 언어 응답</div>
+    </div>
+
+    <div style="display: flex; gap: 3mm; margin-top: 3mm; align-items: center;">
+      <div class="qr-placeholder">
+        QR<br>SNS<br><span style="font-size: 6pt;">@카일의<br>_AI_기록관리</span>
+      </div>
+      <div class="qr-placeholder">
+        QR<br>Compagnon<br><span style="font-size: 6pt;">URL à venir</span>
+      </div>
+    </div>
+
+    <div class="highlight-box" style="margin-top: 4mm;">
+      <strong>Année prochaine</strong>: NAK-ANM Bridge 2026 — coopération bilatérale en politique · technologie · formation · académique.
+    </div>
+
+    <div class="footer">
+      <span>Pocket Card · 07/08</span>
+      <span>Soli Deo Gloria</span>
+    </div>
+  </div>
+
+</div>
+
+<!-- ========================================== -->
+<!-- PAGE 3 (선택 사항: 추가 4개 카드) -->
+<!-- 안전 발화 · 기억 카드 · 시간표 · 빈 메모 -->
+<!-- ========================================== -->
+<div class="page">
+
+  <!-- Q9: 안전 발화 카드 (FR) -->
+  <div class="quadrant">
+    <div class="card-num">A</div>
+    <div class="page-mark">Annexe · 부록</div>
+    <div style="margin-top: 8mm;">
+      <div class="card-title-fr">Phrases clés en français</div>
+      <div class="card-title-ko">현장 즉답용 프랑스어 표현</div>
+    </div>
+
+    <div class="content-block">
+      <div class="label">Quand on demande la durée</div>
+      <div class="body-fr">« Le délai général est de <strong>30 ans</strong>, mais l'Article 17 prévoit 60 ou 100 ans selon la sensibilité. »</div>
+    </div>
+
+    <div class="content-block">
+      <div class="label">Quand on parle d'électronique</div>
+      <div class="body-fr">« L'obligation d'archive électronique est principalement dans l'<strong>Article 8</strong> — au stade intermédiaire. »</div>
+    </div>
+
+    <div class="content-block">
+      <div class="label">Quand on parle des décrets</div>
+      <div class="body-fr">« Le <strong>Décret 2-14-267 (2015)</strong> opérationnalise les Articles 5, 9, 10, 11, 27 et 40. Les conditions techniques électroniques restent à préciser. »</div>
+    </div>
+
+    <div class="content-block">
+      <div class="label">Quand on demande la comparaison Corée</div>
+      <div class="body-fr">« Nos deux pays partagent 2007 comme tournant. La Corée a publié les décrets simultanément, le Maroc 8 ans plus tard. Cette différence devient un <em>atout</em> pour faire un leapfrog. »</div>
+    </div>
+
+    <div class="content-block">
+      <div class="label">Quand on parle d'ANM</div>
+      <div class="body-fr">« L'agenda 2025-2026 de la Directrice Mouftakir prévoit 6 priorités, dont la révision de la loi 69-99. »</div>
+    </div>
+
+    <div class="footer">
+      <span>Pocket Card · A/08</span>
+      <span>Phrases sûres</span>
+    </div>
+  </div>
+
+  <!-- Q10: 한국에서 한 일 -->
+  <div class="quadrant">
+    <div class="card-num">B</div>
+    <div class="page-mark">Annexe · 부록</div>
+    <div style="margin-top: 8mm;">
+      <div class="card-title-fr">Mes 7 jours en Corée</div>
+      <div class="card-title-ko">한국 체류 7일 메모</div>
+    </div>
+
+    <div class="body-fr" style="font-size: 8.5pt; margin-bottom: 3mm;">
+      Notez 3 idées par jour à rapporter au Maroc:
+    </div>
+
+    <table class="compact-table" style="font-size: 7.5pt;">
+      <tr><td>Day 1</td><td style="border-bottom: 0.4pt dashed #999;">&nbsp;</td></tr>
+      <tr><td></td><td style="border-bottom: 0.4pt dashed #999;">&nbsp;</td></tr>
+      <tr><td></td><td style="border-bottom: 0.4pt dashed #999;">&nbsp;</td></tr>
+      <tr><td>Day 2</td><td style="border-bottom: 0.4pt dashed #999;">&nbsp;</td></tr>
+      <tr><td></td><td style="border-bottom: 0.4pt dashed #999;">&nbsp;</td></tr>
+      <tr><td></td><td style="border-bottom: 0.4pt dashed #999;">&nbsp;</td></tr>
+      <tr><td>Day 3</td><td style="border-bottom: 0.4pt dashed #999;">&nbsp;</td></tr>
+      <tr><td></td><td style="border-bottom: 0.4pt dashed #999;">&nbsp;</td></tr>
+      <tr><td></td><td style="border-bottom: 0.4pt dashed #999;">&nbsp;</td></tr>
+      <tr><td>Day 4</td><td style="border-bottom: 0.4pt dashed #999;">&nbsp;</td></tr>
+      <tr><td></td><td style="border-bottom: 0.4pt dashed #999;">&nbsp;</td></tr>
+      <tr><td></td><td style="border-bottom: 0.4pt dashed #999;">&nbsp;</td></tr>
+      <tr><td>Day 5</td><td style="border-bottom: 0.4pt dashed #999;">&nbsp;</td></tr>
+      <tr><td></td><td style="border-bottom: 0.4pt dashed #999;">&nbsp;</td></tr>
+      <tr><td></td><td style="border-bottom: 0.4pt dashed #999;">&nbsp;</td></tr>
+      <tr><td>Day 6</td><td style="border-bottom: 0.4pt dashed #999;">&nbsp;</td></tr>
+      <tr><td></td><td style="border-bottom: 0.4pt dashed #999;">&nbsp;</td></tr>
+      <tr><td></td><td style="border-bottom: 0.4pt dashed #999;">&nbsp;</td></tr>
+      <tr><td>Day 7</td><td style="border-bottom: 0.4pt dashed #999;">&nbsp;</td></tr>
+      <tr><td></td><td style="border-bottom: 0.4pt dashed #999;">&nbsp;</td></tr>
+    </table>
+
+    <div class="footer">
+      <span>Pocket Card · B/08</span>
+      <span>Mes notes</span>
+    </div>
+  </div>
+
+  <!-- Q11: 5개 큰 질문 -->
+  <div class="quadrant">
+    <div class="card-num">C</div>
+    <div class="page-mark">Annexe · 부록</div>
+    <div style="margin-top: 8mm;">
+      <div class="card-title-fr">5 grandes questions</div>
+      <div class="card-title-ko">모로코로 가져갈 5가지 질문</div>
+    </div>
+
+    <div class="body-fr" style="font-size: 8.5pt; margin-bottom: 3mm; font-style: italic; color: #4A4A4A;">
+      À discuter avec votre équipe au retour:
+    </div>
+
+    <div class="content-block accent-red">
+      <div class="body-fr"><strong>1.</strong> Quelles conditions techniques pour l'Article 8 (archive électronique)? Quel modèle suivre — coréen NEO/PDF-A ou autre?</div>
+    </div>
+
+    <div class="content-block accent-navy">
+      <div class="body-fr"><strong>2.</strong> Comment articuler la loi 69-99 avec la loi 55-19 (silence vaut accord) sur les délais de réponse aux demandes d'archives?</div>
+    </div>
+
+    <div class="content-block accent-gold">
+      <div class="body-fr"><strong>3.</strong> Quelle place pour l'IA dans la classification et la recherche d'archives — sachant que la Corée a 19 ans d'expérience?</div>
+    </div>
+
+    <div class="content-block accent-green">
+      <div class="body-fr"><strong>4.</strong> Faut-il un système intégré ANM-administrations comme le RMS-CAMS coréen, ou une fédération de systèmes?</div>
+    </div>
+
+    <div class="content-block accent-red">
+      <div class="body-fr"><strong>5.</strong> Comment former 1 000+ archivistes en 5 ans pour soutenir Maroc Digital 2030?</div>
+    </div>
+
+    <div class="footer">
+      <span>Pocket Card · C/08</span>
+      <span>Questions à rapporter</span>
+    </div>
+  </div>
+
+  <!-- Q12: 후기·메모 -->
+  <div class="quadrant">
+    <div class="card-num">D</div>
+    <div class="page-mark">Annexe · 부록</div>
+    <div style="margin-top: 8mm;">
+      <div class="card-title-fr">Mes notes libres</div>
+      <div class="card-title-ko">자유 메모</div>
+    </div>
+
+    <div style="margin-top: 3mm;">
+      <div style="border-bottom: 0.5pt dashed #999; height: 7mm;"></div>
+      <div style="border-bottom: 0.5pt dashed #999; height: 7mm;"></div>
+      <div style="border-bottom: 0.5pt dashed #999; height: 7mm;"></div>
+      <div style="border-bottom: 0.5pt dashed #999; height: 7mm;"></div>
+      <div style="border-bottom: 0.5pt dashed #999; height: 7mm;"></div>
+      <div style="border-bottom: 0.5pt dashed #999; height: 7mm;"></div>
+      <div style="border-bottom: 0.5pt dashed #999; height: 7mm;"></div>
+      <div style="border-bottom: 0.5pt dashed #999; height: 7mm;"></div>
+      <div style="border-bottom: 0.5pt dashed #999; height: 7mm;"></div>
+      <div style="border-bottom: 0.5pt dashed #999; height: 7mm;"></div>
+      <div style="border-bottom: 0.5pt dashed #999; height: 7mm;"></div>
+      <div style="border-bottom: 0.5pt dashed #999; height: 7mm;"></div>
+    </div>
+
+    <div class="highlight-box" style="margin-top: 3mm;">
+      « <strong>Ramener</strong> n'est pas seulement des informations. C'est aussi des relations. Échangez vos contacts avec au moins 3 collègues coréens. »
+    </div>
+
+    <div class="footer">
+      <span>Pocket Card · D/08</span>
+      <span>Notes libres</span>
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>

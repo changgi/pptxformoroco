@@ -1,0 +1,14 @@
+{
+  "name": "pptxformoroco",
+  "version": "1.0.0",
+  "description": "모로코 기록관리 연수 패키지 — Loi 69-99 RAG 앱, 3개 언어 용어집, 보고서·플레이북 빌더, 연수 편성 스킬",
+  "author": { "name": "송창기", "url": "https://github.com/changgi" },
+  "homepage": "https://github.com/changgi/pptxformoroco",
+  "license": "MIT",
+  "skills": [
+    "./skills/loi69-99-rag",
+    "./skills/morocco-training-kit",
+    "./skills/trilingual-glossary"
+  ],
+  "keywords": ["morocco", "archives", "law-69-99", "training", "rag", "glossary"]
+}

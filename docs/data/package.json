@@ -1,0 +1,3721 @@
+{
+ "meta": {
+  "title": "모로코 기록관리 전문가 연수 패키지",
+  "law": "Loi n° 69-99 relative aux archives",
+  "dahir": "Dahir n° 1-07-167 du 19 kaada 1428 (30 nov. 2007)",
+  "bulletin": "B.O. n° 5588 du 20 décembre 2007",
+  "decret": "Décret n° 2-14-267 du 4 novembre 2015",
+  "source": "ONOUSC 공식 PDF · WIPO Lex 교차 검증",
+  "article_count": 32,
+  "glossary_count": 510,
+  "respondents": 15
+ },
+ "articles": [
+  {
+   "num": "Art. 1",
+   "title_fr": "Définition des archives",
+   "title_ko": "기록물의 정의",
+   "fr": "Les archives sont l'ensemble des documents, quels que soient leur date, leur forme et leur support matériel, produits ou reçus par toute personne physique ou morale et par tout service ou organisme public ou privé, dans l'exercice de leur activité.\n\nLa constitution et la conservation de ces documents sont organisées dans l'intérêt public tant pour les besoins de la gestion et de la justification des droits des personnes physiques ou morales, publiques ou privées que pour la recherche scientifique et la sauvegarde du patrimoine national.\n\nLes fonds d'archives constitués par les personnes et les organismes visés au présent article doivent être conservés dans le respect de leur intégrité et structure interne.",
+   "category": "general",
+   "category_ko": "총칙·정의",
+   "important": false,
+   "decret": ""
+  },
+  {
+   "num": "Art. 2",
+   "title_fr": "Responsabilité des fonctionnaires",
+   "title_ko": "공무원 책임",
+   "fr": "Tout fonctionnaire ou employé relevant des personnes physiques ou morales visées à l'article 3 ci-après est responsable des documents produits ou reçus dans l'exercice de sa fonction.",
+   "category": "general",
+   "category_ko": "총칙·정의",
+   "important": false,
+   "decret": ""
+  },
+  {
+   "num": "Art. 3",
+   "title_fr": "Archives publiques — définition",
+   "title_ko": "공공기록물 정의",
+   "fr": "Les archives publiques sont :\n- les documents qui procèdent de l'activité de l'Etat, des collectivités locales, des établissements et des entreprises publics, dans l'exercice de leurs activités ;\n- les documents qui procèdent de l'activité des organismes privés chargés de la gestion d'un service public pour la partie de leurs archives découlant de l'exercice de ce service public ;\n- les minutes et répertoires des notaires et adouls, les registres de l'état civil et de l'enregistrement.\n\nLes archives publiques sont imprescriptibles et inaliénables.\n\nToute personne privée, physique ou morale détentrice d'archives publiques à quelque titre que ce soit, est tenue de les restituer, pour conservation, à l'organisme qui les a produit ou aux « Archives du Maroc » prévu à l'article 26 ci-dessous.",
+   "category": "public_archives",
+   "category_ko": "공공기록물",
+   "important": true,
+   "decret": ""
+  },
+  {
+   "num": "Art. 4",
+   "title_fr": "Cessation d'activité",
+   "title_ko": "기관 폐지 시 이관",
+   "fr": "Lorsqu'il est mis fin à l'exercice d'une administration, organisme ou établissement visé à l'article 3 de la présente loi, ses archives doivent être versées à « Archives du Maroc » à moins que ses attributions n'aient été confiées à un organisme successeur.",
+   "category": "public_archives",
+   "category_ko": "공공기록물",
+   "important": false,
+   "decret": ""
+  },
+  {
+   "num": "Art. 5",
+   "title_fr": "Programme de gestion des archives",
+   "title_ko": "기록물 관리 프로그램",
+   "fr": "Les personnes, organismes et établissements visés à l'article 3 de la présente loi sont tenus, en collaboration avec « Archives du Maroc » et conformément à ses missions, d'élaborer et de mettre en application un programme de gestion de leurs archives courantes et des archives intermédiaires, visées aux articles 6, 7 et 8 ci-dessous, ce programme désigne les structures, les moyens et les procédures qui permettent la gestion de ces documents depuis leur création jusqu'à leur archivage définitif dans un service d'archives public ou leur élimination.",
+   "category": "public_archives",
+   "category_ko": "공공기록물",
+   "important": true,
+   "decret": "Décret 2-14-267 (2015-11-04) — Art. 5 mise en application"
+  },
+  {
+   "num": "Art. 6",
+   "title_fr": "Trois étapes des archives",
+   "title_ko": "3단계 기록물 관리",
+   "fr": "Les archives publiques sont des archives courantes, intermédiaires ou définitives.",
+   "category": "lifecycle",
+   "category_ko": "생애주기(3단계)",
+   "important": true,
+   "decret": ""
+  },
+  {
+   "num": "Art. 7",
+   "title_fr": "Archives courantes",
+   "title_ko": "현용기록물",
+   "fr": "Les archives courantes sont les documents visés à l'article 3 ci-dessus qui sont couramment utilisés pour une période déterminée, dans le cadre de l'exercice de leurs activités, par les personnes, les organismes et les établissements visés audit article 3.\n\nLa conservation des archives courantes incombe aux organismes qui les ont produits ou reçus.",
+   "category": "lifecycle",
+   "category_ko": "생애주기(3단계)",
+   "important": false,
+   "decret": ""
+  },
+  {
+   "num": "Art. 8",
+   "title_fr": "Archives intermédiaires",
+   "title_ko": "준현용기록물",
+   "fr": "Les archives intermédiaires sont les documents qui ont cessé d'être considérés comme archives courantes, qui peuvent être utilisés occasionnellement par les organismes qui les ont constitués alors que leur sort final n'est pas encore fixé.\n\nLa conservation et la gestion des archives intermédiaires doivent être assurées par les organismes qui les ont constituées dans des locaux aménagés à cette fin et qui doivent en assurer la protection et les conserver progressivement sous forme d'archive électronique.",
+   "category": "lifecycle",
+   "category_ko": "생애주기(3단계)",
+   "important": true,
+   "decret": ""
+  },
+  {
+   "num": "Art. 9",
+   "title_fr": "Calendrier de conservation",
+   "title_ko": "보존 일정표",
+   "fr": "Les personnes, établissements et organismes visés à l'article 3 de la présente loi sont tenus d'établir et de tenir à jour un calendrier de conservation qui détermine les délais de conservation des archives courantes et intermédiaires et leur sort final.\n\nLes modalités de conservation des archives courantes et intermédiaires ainsi que celles de l'élaboration et de l'approbation du calendrier de conservation de ces dernières sont définies par voie réglementaire.",
+   "category": "lifecycle",
+   "category_ko": "생애주기(3단계)",
+   "important": false,
+   "decret": "Décret 2-14-267 (2015-11-04) — Art. 9 mise en application"
+  },
+  {
+   "num": "Art. 10",
+   "title_fr": "Tri et élimination",
+   "title_ko": "평가·폐기",
+   "fr": "A l'expiration des délais de conservation prévus par le calendrier visé à l'article 9 ci-dessus, ces archives font l'objet d'un tri pour déterminer les documents destinés à être conservés de manière définitive et ceux dépourvus de tout intérêt scientifique, statistique ou historique destinés à être détruits.\n\nLes documents qui, après tri, sont destinés à la conservation, sont considérés comme des archives. Une liste des documents destinés à l'élimination ainsi que les conditions de leur élimination sont fixées d'un commun accord entre l'organisme qui les a produit ou reçu et « Archives du Maroc ».\n\nLes procédures de tri, d'élimination et de versement des archives à « Archives du Maroc » sont fixées par voie réglementaire.",
+   "category": "lifecycle",
+   "category_ko": "생애주기(3단계)",
+   "important": true,
+   "decret": "Décret 2-14-267 (2015-11-04) — Art. 10 mise en application"
+  },
+  {
+   "num": "Art. 11",
+   "title_fr": "Versement des archives définitives",
+   "title_ko": "영구기록물 이관",
+   "fr": "Les archives définitives doivent être versées à « Archives du Maroc ». Les organismes ayant constitué ces archives doivent en assurer progressivement la conservation sous forme d'archive électronique.\n\nLes cas où « Archives du Maroc » laisse le soin de la conservation des archives définitives produites ou reçues par certaines administrations, organismes ou établissements aux services compétents de ces administrations, organismes ou établissements ainsi que les conditions de coopération entre « Archives du Maroc » et ces administrations, organismes ou établissements sont fixé par voie réglementaire.",
+   "category": "lifecycle",
+   "category_ko": "생애주기(3단계)",
+   "important": true,
+   "decret": "Décret 2-14-267 (2015-11-04) — Art. 11 mise en application (partielle)"
+  },
+  {
+   "num": "Art. 12",
+   "title_fr": "Missions des services d'archives",
+   "title_ko": "기록관 임무",
+   "fr": "Les services d'« Archives du Maroc » et les autres services d'archives publics sont tenus de collecter, d'inventorier, de classer et de mettre à la disposition du public les archives définitives.\n\nIls sont également, tenus de les conserver et de les préserver.",
+   "category": "lifecycle",
+   "category_ko": "생애주기(3단계)",
+   "important": false,
+   "decret": ""
+  },
+  {
+   "num": "Art. 13",
+   "title_fr": "Secret professionnel",
+   "title_ko": "직무상 비밀",
+   "fr": "Tout fonctionnaire ou employé chargé de la collecte ou de la conservation d'archives est tenu du secret professionnel en ce qui concerne tout document qui ne peut être légalement mis à la disposition du public.",
+   "category": "communication",
+   "category_ko": "열람·공개",
+   "important": false,
+   "decret": ""
+  },
+  {
+   "num": "Art. 14",
+   "title_fr": "Disponibilité pour les versants",
+   "title_ko": "이관기관 접근권",
+   "fr": "Nonobstant les dispositions des articles 16 et 17 ci-dessous, les documents versés à « Archives du Maroc » et aux autres services d'archives publics demeurent à la disposition des personnes, administrations, organismes et établissements qui en ont effectué le versement.",
+   "category": "communication",
+   "category_ko": "열람·공개",
+   "important": false,
+   "decret": ""
+  },
+  {
+   "num": "Art. 15",
+   "title_fr": "Communication immédiate",
+   "title_ko": "즉시 열람 가능 문서",
+   "fr": "Les documents qui, de par leur nature, ont vocation à être communiqués au public ou ceux qu'une loi spéciale rend communicables dans les conditions qu'elle fixe peuvent être consultés, sans délai, par toute personne qui en fait la demande.",
+   "category": "communication",
+   "category_ko": "열람·공개",
+   "important": false,
+   "decret": ""
+  },
+  {
+   "num": "Art. 16",
+   "title_fr": "Délai général de 30 ans",
+   "title_ko": "30년 일반 공개 시한",
+   "fr": "Sous réserve des dispositions de l'article 15 ci-dessus, les archives publiques sont librement communicables au public à l'expiration d'un délai de trente ans à compter de la date de leur création, à l'exception des cas prévus à l'article 17 ci-après.",
+   "category": "communication",
+   "category_ko": "열람·공개",
+   "important": true,
+   "decret": ""
+  },
+  {
+   "num": "Art. 17",
+   "title_fr": "Délais spéciaux (60/100 ans)",
+   "title_ko": "특별 기한 (60/100년)",
+   "fr": "Le délai de trente ans au terme duquel les archives publiques sont librement communicables est porté à :\n\n1 - Cent ans :\na) à compter de la date de naissance de l'intéressé pour les documents comportant des renseignements individuels à caractère médical et pour les dossiers de personnel ;\nb) pour les minutes et répertoires des notaires et des adouls, les registres de l'état civil et de l'enregistrement.\n\n2 - Soixante ans :\na) à compter de la date de l'acte pour les documents dont la communication porterait atteinte :\n- au secret de la défense nationale ;\n- à la continuité de la politique extérieure du Maroc ;\n- à la sûreté de l'Etat, à la sécurité publique ou la sécurité des personnes ;\n- aux procédures juridictionnelles et aux opérations préliminaires à de telles procédures ;\n- à l'intimité de la vie privée.\nb) à compter de la date de recensement ou de l'enquête pour les documents contenant des renseignements individuels ayant trait à la vie personnelle et familiale et, d'une manière générale, aux faits et comportements d'ordre privé, collectés dans le cadre des enquêtes statistiques des services publics.",
+   "category": "communication",
+   "category_ko": "열람·공개",
+   "important": true,
+   "decret": ""
+  },
+  {
+   "num": "Art. 18",
+   "title_fr": "Dérogation scientifique",
+   "title_ko": "학술 연구 특별 허가",
+   "fr": "Par dérogation aux dispositions des articles 16 et 17 de la présente loi, « Archives du Maroc » peuvent autoriser, à des fins de recherches scientifiques et après accord de l'administration d'origine, la consultation d'archives publiques sans toutefois porter atteinte au secret de la défense nationale, de sûreté de l'Etat ou de la vie privée.",
+   "category": "communication",
+   "category_ko": "열람·공개",
+   "important": false,
+   "decret": ""
+  },
+  {
+   "num": "Art. 19",
+   "title_fr": "Reproductions",
+   "title_ko": "사본 발급",
+   "fr": "Sous réserve des textes législatifs et réglementaires régissant la propriété industrielle ou les droits d'auteurs et les droits voisins, toute personne autorisée à consulter les archives publiques peut en faire établir à ses frais des reproductions ou extraits.",
+   "category": "communication",
+   "category_ko": "열람·공개",
+   "important": false,
+   "decret": ""
+  },
+  {
+   "num": "Art. 20",
+   "title_fr": "Copies certifiées",
+   "title_ko": "인증 사본",
+   "fr": "Sous réserve des dispositions des articles 16 et 17 de la présente loi, « Archives du Maroc » est habilité à délivrer des copies et extraits certifiés conformes des documents d'archives qu'il conserve.\n\nLes demandeurs desdits documents doivent prendre à leur charge les frais de ces copies et extraits et de leur certification.",
+   "category": "communication",
+   "category_ko": "열람·공개",
+   "important": false,
+   "decret": ""
+  },
+  {
+   "num": "Art. 21",
+   "title_fr": "Modalités par voie réglementaire",
+   "title_ko": "시행령 위임",
+   "fr": "Les modalités de communication des archives publiques aux usagers et de délivrance des copies et extraits certifiés conformes sont fixées par voie réglementaire.",
+   "category": "communication",
+   "category_ko": "열람·공개",
+   "important": false,
+   "decret": "Décret 2-14-267 (2015-11-04) — partiellement"
+  },
+  {
+   "num": "Art. 22",
+   "title_fr": "Exception militaire",
+   "title_ko": "군사기록 예외",
+   "fr": "Les dispositions de ce présent chapitre ne s'appliquent pas aux archives publiques relatives à l'histoire militaire qui demeurent régies, quant à leur identification, classement, conservation et communication, par les dispositions du dahir n° 1-99-266 du 28 moharrem 1424 (3 mai 2000) portant création de la commission marocaine d'histoire militaire.",
+   "category": "communication",
+   "category_ko": "열람·공개",
+   "important": false,
+   "decret": ""
+  },
+  {
+   "num": "Art. 23",
+   "title_fr": "Archives privées — définition",
+   "title_ko": "민간기록물 정의",
+   "fr": "Les archives privées sont l'ensemble des documents définis à l'article premier ci-dessus qui n'entrent pas dans le champ d'application de l'article 3 de la présente loi.",
+   "category": "private_archives",
+   "category_ko": "민간기록물",
+   "important": false,
+   "decret": ""
+  },
+  {
+   "num": "Art. 24",
+   "title_fr": "Acquisition d'archives privées",
+   "title_ko": "민간기록물 취득",
+   "fr": "Afin de sauvegarder le patrimoine archivistique national, « Archives du Maroc » est habilité à acquérir par voie d'achat et à recevoir à titre de don, de legs, ou de dépôt révocable, des archives privées dont il assure la conservation, le traitement et la communication.\n\nToute acquisition d'archives privées par voie d'achat, ou leur réception à titre de don, de legs ou de dépôt révocable est effectuée par « Archives du Maroc » au nom et pour le compte de l'Etat.\n\nLes conditions et les modalités d'acquisition et de communication desdites archives sont fixées d'un commun accord entre les parties concernées et « Archives du Maroc ».",
+   "category": "private_archives",
+   "category_ko": "민간기록물",
+   "important": true,
+   "decret": ""
+  },
+  {
+   "num": "Art. 25",
+   "title_fr": "Archives historiques classées",
+   "title_ko": "역사기록 지정",
+   "fr": "Les archives privées présentant pour des raisons historiques un intérêt public peuvent être classées comme archives historiques par « Archives du Maroc » dans les conditions et formes prévues par la loi n° 22-80 relative à la conservation des monuments historiques et des sites, des inscriptions des objets d'art et d'antiquité telle que modifiée et complétée par la loi n° 19-05 notamment les dispositions relatives aux effets du classement à la cession des archives classées, au droit de préemption et à l'exportation illégale ainsi que les sanctions applicables aux infractions auxdites dispositions.",
+   "category": "private_archives",
+   "category_ko": "민간기록물",
+   "important": false,
+   "decret": ""
+  },
+  {
+   "num": "Art. 26",
+   "title_fr": "Création d'« Archives du Maroc »",
+   "title_ko": "ANM 설립",
+   "fr": "Il est créé un établissement public dénommé : « Archives du Maroc », doté de la personnalité morale et de l'autonomie financière.\n\nL'établissement est soumis à la tutelle de l'Etat, laquelle a pour objet d'assurer le respect par les organes compétents de l'établissement des dispositions de la présente loi, en particulier celles relatives aux missions qui lui sont imparties et de veiller, en ce qui le concerne, à l'application des textes législatifs et réglementaires relatifs aux établissements publics.\n\nL'établissement est également soumis au contrôle financier de l'Etat applicable aux entreprises publiques et autres organismes conformément à la législation en vigueur.\n\nSon siège est fixé à Rabat.",
+   "category": "anm",
+   "category_ko": "Archives du Maroc",
+   "important": true,
+   "decret": ""
+  },
+  {
+   "num": "Art. 27",
+   "title_fr": "Missions d'« Archives du Maroc »",
+   "title_ko": "ANM 임무",
+   "fr": "« Archives du Maroc » est chargé principalement de sauvegarder le patrimoine archivistique national, d'assurer la constitution, la conservation, l'organisation et la communication des archives publiques à des fins administratives, scientifiques, sociales ou culturelles.\n\nA cet effet, « Archives du Maroc » exerce les missions suivantes :\n\n1 - Promouvoir et coordonner le programme de gestion des archives courantes et intermédiaires des personnes physiques et morales visées à l'article 3 de la présente loi et donner des directives en la matière.\n\n2 - Sauvegarder et promouvoir la mise en valeur du patrimoine archivistique national.\n\n3 - établir la normalisation des pratiques de collecte, de tri, d'élimination, de classement, de description, de conservation préventive, de restauration et de substitution des supports d'archives ;\n\n4 - promouvoir le domaine des archives par la recherche scientifique, la formation professionnelle et la coopération internationale.\n\n« Archives du Maroc » est chargé de collecter, traiter, conserver et communiquer les sources archivistiques se rapportant au Maroc et qui se trouvent à l'étranger.",
+   "category": "anm",
+   "category_ko": "Archives du Maroc",
+   "important": true,
+   "decret": "Décret 2-14-267 (2015-11-04) — Art. 27 mise en application"
+  },
+  {
+   "num": "Art. 28",
+   "title_fr": "Conseil d'administration",
+   "title_ko": "이사회",
+   "fr": "« Archives du Maroc » est administré par un conseil d'administration et géré par un directeur.\n\nLe conseil d'administration de l'établissement se compose outre son président, des représentants de l'Etat et de personnalités nommées par le Premier ministre, choisies dans le secteur public ou privé pour leur compétence, en matière de conservation des archives pour une période de cinq ans renouvelable une seule fois.",
+   "category": "anm",
+   "category_ko": "Archives du Maroc",
+   "important": false,
+   "decret": ""
+  },
+  {
+   "num": "Art. 35",
+   "title_fr": "Sanction pénale — destruction",
+   "title_ko": "형사 처벌 — 훼손",
+   "fr": "Toute personne qui, aura même sans intention frauduleuse, détruit, détourné ou soustrait des archives publiques dont elle est détentrice à raison de ses fonctions, sera punie d'un emprisonnement de trois à six ans.",
+   "category": "penal",
+   "category_ko": "벌칙",
+   "important": true,
+   "decret": ""
+  },
+  {
+   "num": "Art. 37",
+   "title_fr": "Vol et destruction",
+   "title_ko": "절도·파괴",
+   "fr": "Le vol, la destruction ou la dégradation d'un document d'archives publiques ou d'un document d'archives privées conservé par un service public d'archives est puni d'un emprisonnement de deux à dix ans.",
+   "category": "penal",
+   "category_ko": "벌칙",
+   "important": true,
+   "decret": ""
+  },
+  {
+   "num": "Art. 40",
+   "title_fr": "Transfert depuis BNRM",
+   "title_ko": "국립도서관 이관",
+   "fr": "Les fonds d'archives conservés à la bibliothèque nationale du Royaume du Maroc sont transférés, après inventaire, aux archives du Maroc, conformément aux conditions et formes fixées par voie réglementaire.",
+   "category": "transition",
+   "category_ko": "경과 규정",
+   "important": false,
+   "decret": "Décret 2-14-267 (2015-11-04) — Art. 40 mise en application"
+  },
+  {
+   "num": "Art. 41",
+   "title_fr": "Subrogation BNRM",
+   "title_ko": "BNRM 권리·의무 승계",
+   "fr": "« Archives du Maroc » est subrogé dans les droits et obligations de la bibliothèque nationale du Royaume pour tous les marchés d'étude, de travaux, de fournitures et de transport ainsi que tous autres contrats et conventions notamment financiers conclus avant la date d'entrée en vigueur de la présente loi et relatifs aux activités de la bibliothèque nationale du Royaume dans le secteur des archives.",
+   "category": "transition",
+   "category_ko": "경과 규정",
+   "important": false,
+   "decret": ""
+  }
+ ],
+ "categories": [
+  {
+   "id": "general",
+   "name": "총칙·정의"
+  },
+  {
+   "id": "public_archives",
+   "name": "공공기록물"
+  },
+  {
+   "id": "lifecycle",
+   "name": "생애주기(3단계)"
+  },
+  {
+   "id": "private_archives",
+   "name": "민간기록물"
+  },
+  {
+   "id": "communication",
+   "name": "열람·공개"
+  },
+  {
+   "id": "anm",
+   "name": "Archives du Maroc"
+  },
+  {
+   "id": "penal",
+   "name": "벌칙"
+  },
+  {
+   "id": "transition",
+   "name": "경과 규정"
+  }
+ ],
+ "glossary": [
+  {
+   "id": "lifecycle",
+   "name": "기록관리 일반·생애주기",
+   "terms": [
+    {
+     "en": "Records management",
+     "ko": "기록관리",
+     "fr": "Gestion des archives / Records management",
+     "note": "포괄 용어"
+    },
+    {
+     "en": "Archives",
+     "ko": "기록물 / 아카이브",
+     "fr": "Archives",
+     "note": "장기 보존 가치"
+    },
+    {
+     "en": "Archive (verb)",
+     "ko": "아카이빙 (동사)",
+     "fr": "Archiver",
+     "note": "행위로서의 보존"
+    },
+    {
+     "en": "Record",
+     "ko": "기록",
+     "fr": "Document / Archive",
+     "note": "단일 단위"
+    },
+    {
+     "en": "Document",
+     "ko": "문서",
+     "fr": "Document",
+     "note": "기록의 매체적 표현"
+    },
+    {
+     "en": "Information asset",
+     "ko": "정보자산",
+     "fr": "Actif informationnel",
+     "note": "Maghreb 행정 용어"
+    },
+    {
+     "en": "Records center",
+     "ko": "기록관",
+     "fr": "Centre de pré-archivage",
+     "note": "준현용 단계 기관"
+    },
+    {
+     "en": "National Archives",
+     "ko": "국가기록원",
+     "fr": "Archives nationales",
+     "note": "한국 NAK / 모로코 ANM"
+    },
+    {
+     "en": "Public records",
+     "ko": "공공기록물",
+     "fr": "Archives publiques",
+     "note": "공공기관 생산"
+    },
+    {
+     "en": "Private records",
+     "ko": "민간기록",
+     "fr": "Archives privées",
+     "note": "비공공"
+    },
+    {
+     "en": "Personal papers",
+     "ko": "개인기록",
+     "fr": "Archives personnelles / Papiers personnels",
+     "note": "개인 출처"
+    },
+    {
+     "en": "Family papers",
+     "ko": "가문기록",
+     "fr": "Archives familiales",
+     "note": "가족 출처"
+    },
+    {
+     "en": "Corporate records",
+     "ko": "법인기록",
+     "fr": "Archives d'entreprise",
+     "note": "기업 출처"
+    },
+    {
+     "en": "Manuscript",
+     "ko": "수고본",
+     "fr": "Manuscrit",
+     "note": "필사 단계"
+    },
+    {
+     "en": "Artifact / Object",
+     "ko": "유물 / 박물",
+     "fr": "Objet / Artefact",
+     "note": "3차원 자료"
+    },
+    {
+     "en": "Lifecycle",
+     "ko": "생애주기",
+     "fr": "Cycle de vie",
+     "note": "생산→이관→폐기/보존"
+    },
+    {
+     "en": "Records continuum",
+     "ko": "기록 연속체",
+     "fr": "Continuum archivistique",
+     "note": "호주 모델"
+    },
+    {
+     "en": "Current records",
+     "ko": "현용 기록",
+     "fr": "Archives courantes",
+     "note": "업무 활용 단계 (#13)"
+    },
+    {
+     "en": "Semi-current records",
+     "ko": "준현용 기록",
+     "fr": "Archives intermédiaires",
+     "note": "#13 사용"
+    },
+    {
+     "en": "Historical records",
+     "ko": "역사기록",
+     "fr": "Archives historiques",
+     "note": "#11 사용"
+    },
+    {
+     "en": "Permanent records",
+     "ko": "영구기록",
+     "fr": "Archives définitives",
+     "note": "최종 보존"
+    },
+    {
+     "en": "Temporary records",
+     "ko": "한시 기록",
+     "fr": "Archives temporaires",
+     "note": "보유기간 한정"
+    },
+    {
+     "en": "Vital records",
+     "ko": "중요 기록",
+     "fr": "Documents essentiels / Documents vitaux",
+     "note": "비상시 보호"
+    },
+    {
+     "en": "Active phase",
+     "ko": "활용기",
+     "fr": "Phase active",
+     "note": "현용 단계"
+    },
+    {
+     "en": "Inactive phase",
+     "ko": "비활용기",
+     "fr": "Phase inactive",
+     "note": "준현용 이후"
+    },
+    {
+     "en": "Provenance",
+     "ko": "출처",
+     "fr": "Provenance",
+     "note": "기록학 제1원칙"
+    },
+    {
+     "en": "Respect des fonds",
+     "ko": "출처주의",
+     "fr": "Respect des fonds",
+     "note": "프랑스어 원어 사용"
+    },
+    {
+     "en": "Original order",
+     "ko": "원질서",
+     "fr": "Ordre originel / Respect de l'ordre primitif",
+     "note": "기록학 제2원칙"
+    },
+    {
+     "en": "Fonds",
+     "ko": "퐁 / 전종",
+     "fr": "Fonds",
+     "note": "동일 출처 묶음"
+    },
+    {
+     "en": "Sub-fonds",
+     "ko": "하위 퐁",
+     "fr": "Sous-fonds",
+     "note": "퐁 내부 분기"
+    },
+    {
+     "en": "Series",
+     "ko": "기록 계열",
+     "fr": "Série",
+     "note": "동질적 기록 묶음"
+    },
+    {
+     "en": "Sub-series",
+     "ko": "하위 계열",
+     "fr": "Sous-série",
+     "note": "계열 내부 분기"
+    },
+    {
+     "en": "File",
+     "ko": "기록철",
+     "fr": "Dossier",
+     "note": "단위 묶음"
+    },
+    {
+     "en": "Item",
+     "ko": "낱건",
+     "fr": "Pièce / Article",
+     "note": "최소 단위"
+    },
+    {
+     "en": "Collection",
+     "ko": "수집물",
+     "fr": "Collection",
+     "note": "수집 기준 묶음"
+    },
+    {
+     "en": "Records creation",
+     "ko": "기록 생산",
+     "fr": "Création de documents",
+     "note": "생산 단계"
+    },
+    {
+     "en": "Records capture",
+     "ko": "기록 포착",
+     "fr": "Capture des documents",
+     "note": "시스템 등록"
+    },
+    {
+     "en": "Registration",
+     "ko": "등록",
+     "fr": "Enregistrement",
+     "note": "수발 처리"
+    },
+    {
+     "en": "Filing",
+     "ko": "편철",
+     "fr": "Classement / Archivage matériel",
+     "note": "물리 정리"
+    },
+    {
+     "en": "Accession",
+     "ko": "수집·등록",
+     "fr": "Acquisition / Entrée",
+     "note": "기관 접수 시점"
+    },
+    {
+     "en": "Accession number",
+     "ko": "수집 등록 번호",
+     "fr": "Numéro d'entrée",
+     "note": "고유 식별자"
+    },
+    {
+     "en": "Donation",
+     "ko": "기증",
+     "fr": "Don",
+     "note": "취득 방식"
+    },
+    {
+     "en": "Bequest",
+     "ko": "유증",
+     "fr": "Legs",
+     "note": "사후 기증"
+    },
+    {
+     "en": "Deposit",
+     "ko": "기탁",
+     "fr": "Dépôt",
+     "note": "소유권 유보"
+    },
+    {
+     "en": "Loan",
+     "ko": "대여",
+     "fr": "Prêt",
+     "note": "전시·연구용"
+    },
+    {
+     "en": "Acquisition policy",
+     "ko": "수집 정책",
+     "fr": "Politique d'acquisition",
+     "note": "기관 전략"
+    },
+    {
+     "en": "Transfer",
+     "ko": "이관",
+     "fr": "Versement",
+     "note": "기관→NAK"
+    },
+    {
+     "en": "Transfer list",
+     "ko": "이관 목록",
+     "fr": "Bordereau de versement",
+     "note": "Maghreb 표준 양식"
+    },
+    {
+     "en": "Disposal / Disposition",
+     "ko": "처분",
+     "fr": "Élimination / Versement / Sort final",
+     "note": "포괄 처분"
+    },
+    {
+     "en": "Destruction",
+     "ko": "폐기",
+     "fr": "Destruction / Élimination",
+     "note": "물리적 소거"
+    },
+    {
+     "en": "Disposal authority",
+     "ko": "처분 권한",
+     "fr": "Autorité de tri / Tableau de tri",
+     "note": "법적 근거"
+    },
+    {
+     "en": "Retention schedule",
+     "ko": "보존기간표",
+     "fr": "Calendrier de conservation / Référentiel de conservation",
+     "note": "필수 정책 요소"
+    },
+    {
+     "en": "Retention period",
+     "ko": "보존기간",
+     "fr": "Durée de conservation / DUA (Durée d'utilité administrative)",
+     "note": "Maghreb DUA"
+    },
+    {
+     "en": "DUA",
+     "ko": "행정 보존 기간",
+     "fr": "Durée d'utilité administrative",
+     "note": "프랑스 행정 표준어"
+    },
+    {
+     "en": "Permanent retention",
+     "ko": "영구보존",
+     "fr": "Conservation définitive",
+     "note": "최장 단계"
+    },
+    {
+     "en": "Statute of limitations",
+     "ko": "소멸시효",
+     "fr": "Prescription",
+     "note": "법령 보존 기준"
+    },
+    {
+     "en": "Appraisal",
+     "ko": "평가",
+     "fr": "Évaluation / Tri",
+     "note": "보존가치 판단"
+    },
+    {
+     "en": "Macro appraisal",
+     "ko": "거시 평가",
+     "fr": "Évaluation macroscopique",
+     "note": "기능 기반 평가"
+    },
+    {
+     "en": "Sampling",
+     "ko": "표본 선별",
+     "fr": "Échantillonnage",
+     "note": "통계적 선별"
+    },
+    {
+     "en": "Weeding",
+     "ko": "솎아내기",
+     "fr": "Désherbage / Élagage",
+     "note": "중복·불필요 제거"
+    },
+    {
+     "en": "Disposition decision",
+     "ko": "처분 결정",
+     "fr": "Décision de sort final",
+     "note": "최종 결정"
+    }
+   ]
+  },
+  {
+   "id": "classification",
+   "name": "분류·평가·처분",
+   "terms": [
+    {
+     "en": "Classification",
+     "ko": "분류",
+     "fr": "Classement",
+     "note": "BRM 기반"
+    },
+    {
+     "en": "Classification scheme",
+     "ko": "분류체계",
+     "fr": "Plan de classement",
+     "note": "조직 단위"
+    },
+    {
+     "en": "Function-based classification",
+     "ko": "기능 기반 분류",
+     "fr": "Classement fonctionnel",
+     "note": "한국 BRM 채택"
+    },
+    {
+     "en": "Subject-based classification",
+     "ko": "주제 기반 분류",
+     "fr": "Classement thématique",
+     "note": "한국 폐기 모델"
+    },
+    {
+     "en": "Hierarchical classification",
+     "ko": "계층 분류",
+     "fr": "Classement hiérarchique",
+     "note": "트리 구조"
+    },
+    {
+     "en": "BRM",
+     "ko": "기능별 분류기준표",
+     "fr": "Référentiel des activités (BRM)",
+     "note": "한국 표준"
+    },
+    {
+     "en": "Records series",
+     "ko": "기록물 단위유형",
+     "fr": "Série documentaire",
+     "note": "동질 묶음"
+    },
+    {
+     "en": "File plan",
+     "ko": "파일 플랜",
+     "fr": "Plan d'archivage",
+     "note": "디지털 파일링 구조"
+    },
+    {
+     "en": "Taxonomy",
+     "ko": "택소노미",
+     "fr": "Taxonomie",
+     "note": "위계 분류어휘"
+    },
+    {
+     "en": "Thesaurus",
+     "ko": "시소러스",
+     "fr": "Thésaurus",
+     "note": "통제어휘 도구"
+    },
+    {
+     "en": "Controlled vocabulary",
+     "ko": "통제어휘",
+     "fr": "Vocabulaire contrôlé",
+     "note": "용어 표준화"
+    },
+    {
+     "en": "Authority record",
+     "ko": "전거 레코드",
+     "fr": "Notice d'autorité",
+     "note": "ISAAR(CPF)"
+    },
+    {
+     "en": "Authority control",
+     "ko": "전거통제",
+     "fr": "Contrôle d'autorité",
+     "note": "고유명 정규화"
+    },
+    {
+     "en": "Indexing",
+     "ko": "색인 작성",
+     "fr": "Indexation",
+     "note": "검색 가능화"
+    },
+    {
+     "en": "Subject indexing",
+     "ko": "주제 색인",
+     "fr": "Indexation matière",
+     "note": "주제어 부여"
+    },
+    {
+     "en": "Keywords",
+     "ko": "키워드 / 표제어",
+     "fr": "Mots-clés / Mots-matière",
+     "note": "검색용"
+    },
+    {
+     "en": "Cross-reference",
+     "ko": "상호참조",
+     "fr": "Renvoi",
+     "note": "관련 항목 연결"
+    },
+    {
+     "en": "Appraisal criteria",
+     "ko": "평가 기준",
+     "fr": "Critères d'évaluation",
+     "note": "보존 결정 근거"
+    },
+    {
+     "en": "Evidential value",
+     "ko": "증거 가치",
+     "fr": "Valeur probante",
+     "note": "법적 효력"
+    },
+    {
+     "en": "Informational value",
+     "ko": "정보 가치",
+     "fr": "Valeur informative / Valeur historique",
+     "note": "연구 활용"
+    },
+    {
+     "en": "Administrative value",
+     "ko": "행정 가치",
+     "fr": "Valeur administrative",
+     "note": "업무 활용"
+    },
+    {
+     "en": "Legal value",
+     "ko": "법적 가치",
+     "fr": "Valeur juridique",
+     "note": "권리 입증"
+    },
+    {
+     "en": "Fiscal value",
+     "ko": "재정 가치",
+     "fr": "Valeur fiscale",
+     "note": "회계 입증"
+    },
+    {
+     "en": "Intrinsic value",
+     "ko": "본질 가치",
+     "fr": "Valeur intrinsèque",
+     "note": "원본 그 자체의 가치"
+    },
+    {
+     "en": "Continuing value",
+     "ko": "지속 가치",
+     "fr": "Valeur continue",
+     "note": "장기 효용"
+    },
+    {
+     "en": "Sentencing",
+     "ko": "보존 판정",
+     "fr": "Sort final / Décision de conservation",
+     "note": "보존/폐기 판단"
+    },
+    {
+     "en": "Reappraisal",
+     "ko": "재평가",
+     "fr": "Réévaluation",
+     "note": "주기적 재검토"
+    },
+    {
+     "en": "Macro-appraisal model",
+     "ko": "거시평가 모델",
+     "fr": "Modèle d'évaluation macroscopique",
+     "note": "캐나다 모델"
+    },
+    {
+     "en": "Taxonomic appraisal",
+     "ko": "분류기반 평가",
+     "fr": "Évaluation par classification",
+     "note": "분류와 연동"
+    },
+    {
+     "en": "Metadata",
+     "ko": "메타데이터",
+     "fr": "Métadonnées",
+     "note": "기록 기술 정보"
+    },
+    {
+     "en": "Descriptive metadata",
+     "ko": "기술 메타데이터",
+     "fr": "Métadonnées descriptives",
+     "note": "내용 기술"
+    },
+    {
+     "en": "Administrative metadata",
+     "ko": "관리 메타데이터",
+     "fr": "Métadonnées administratives",
+     "note": "권한·접근"
+    },
+    {
+     "en": "Structural metadata",
+     "ko": "구조 메타데이터",
+     "fr": "Métadonnées structurelles",
+     "note": "관계·구성"
+    },
+    {
+     "en": "Preservation metadata",
+     "ko": "보존 메타데이터",
+     "fr": "Métadonnées de préservation",
+     "note": "PREMIS"
+    },
+    {
+     "en": "Technical metadata",
+     "ko": "기술적 메타데이터",
+     "fr": "Métadonnées techniques",
+     "note": "포맷·인코딩"
+    },
+    {
+     "en": "Rights metadata",
+     "ko": "권리 메타데이터",
+     "fr": "Métadonnées de droits",
+     "note": "저작권·열람"
+    },
+    {
+     "en": "Use metadata",
+     "ko": "이용 메타데이터",
+     "fr": "Métadonnées d'usage",
+     "note": "열람 이력"
+    },
+    {
+     "en": "Provenance metadata",
+     "ko": "출처 메타데이터",
+     "fr": "Métadonnées de provenance",
+     "note": "기원 추적"
+    },
+    {
+     "en": "Event metadata",
+     "ko": "이벤트 메타데이터",
+     "fr": "Métadonnées d'événement",
+     "note": "행위 기록"
+    },
+    {
+     "en": "Description",
+     "ko": "기술",
+     "fr": "Description archivistique",
+     "note": "ISAD(G) 기반"
+    },
+    {
+     "en": "Multi-level description",
+     "ko": "다층 기술",
+     "fr": "Description à plusieurs niveaux",
+     "note": "ISAD(G) 원칙"
+    },
+    {
+     "en": "Finding aid",
+     "ko": "검색도구",
+     "fr": "Instrument de recherche",
+     "note": "이용자용 안내"
+    },
+    {
+     "en": "Inventory",
+     "ko": "목록",
+     "fr": "Inventaire",
+     "note": "기록 목록"
+    },
+    {
+     "en": "Guide",
+     "ko": "안내서",
+     "fr": "Guide / Guide des fonds",
+     "note": "포괄 안내"
+    },
+    {
+     "en": "Catalogue",
+     "ko": "카탈로그",
+     "fr": "Catalogue",
+     "note": "체계 정리"
+    },
+    {
+     "en": "Index",
+     "ko": "색인",
+     "fr": "Index",
+     "note": "검색 보조"
+    },
+    {
+     "en": "Calendar",
+     "ko": "달력식 목록",
+     "fr": "Calendrier",
+     "note": "연대순 정리"
+    },
+    {
+     "en": "Disposition schedule",
+     "ko": "처분 일정",
+     "fr": "Tableau de gestion / Calendrier d'élimination",
+     "note": "Maghreb 표준"
+    },
+    {
+     "en": "Permanent disposition",
+     "ko": "영구 처분",
+     "fr": "Conservation définitive",
+     "note": "영구보존 판정"
+    },
+    {
+     "en": "Temporary disposition",
+     "ko": "한시 처분",
+     "fr": "Conservation temporaire",
+     "note": "기간 후 폐기"
+    },
+    {
+     "en": "Selection",
+     "ko": "선별",
+     "fr": "Sélection",
+     "note": "보존 대상 선택"
+    },
+    {
+     "en": "Pre-archival appraisal",
+     "ko": "준현용 평가",
+     "fr": "Évaluation pré-archivistique",
+     "note": "이관 전 평가"
+    },
+    {
+     "en": "Bulk disposal",
+     "ko": "일괄 폐기",
+     "fr": "Élimination en masse",
+     "note": "대량 처분"
+    },
+    {
+     "en": "Disposal certificate",
+     "ko": "폐기 증서",
+     "fr": "Certificat / Procès-verbal d'élimination",
+     "note": "Maghreb 의무 양식"
+    },
+    {
+     "en": "Authorisation for destruction",
+     "ko": "폐기 승인",
+     "fr": "Visa d'élimination",
+     "note": "권한자 승인"
+    },
+    {
+     "en": "Records survey",
+     "ko": "기록 조사",
+     "fr": "Récolement / Inventaire archivistique",
+     "note": "현황 조사"
+    },
+    {
+     "en": "Records audit",
+     "ko": "기록 감사",
+     "fr": "Audit des archives / Audit documentaire",
+     "note": "준수도 점검"
+    },
+    {
+     "en": "Records inventory",
+     "ko": "기록 인벤토리",
+     "fr": "Inventaire physique",
+     "note": "물리 점검"
+    },
+    {
+     "en": "Acquisition strategy",
+     "ko": "수집 전략",
+     "fr": "Stratégie d'acquisition",
+     "note": "장기 계획"
+    },
+    {
+     "en": "Documentation strategy",
+     "ko": "기록화 전략",
+     "fr": "Stratégie de documentation",
+     "note": "사회적 기록화"
+    },
+    {
+     "en": "Records survey form",
+     "ko": "기록조사표",
+     "fr": "Fiche de récolement",
+     "note": "양식"
+    }
+   ]
+  },
+  {
+   "id": "digital",
+   "name": "디지털·시스템·아키텍처",
+   "terms": [
+    {
+     "en": "RMS",
+     "ko": "기록관리시스템",
+     "fr": "Système de gestion des archives (SGA)",
+     "note": "처리과 단위"
+    },
+    {
+     "en": "ERMS",
+     "ko": "전자기록관리시스템",
+     "fr": "Système électronique de gestion des archives",
+     "note": "디지털 RMS"
+    },
+    {
+     "en": "EAS / SAE",
+     "ko": "전자기록관리시스템(영구)",
+     "fr": "Système d'archivage électronique (SAE)",
+     "note": "#8·#11 핵심"
+    },
+    {
+     "en": "CAMS",
+     "ko": "영구기록관리시스템",
+     "fr": "Système central de gestion des archives",
+     "note": "한국 NAK CAMS"
+    },
+    {
+     "en": "EDMS",
+     "ko": "전자문서관리시스템",
+     "fr": "Système de gestion électronique des documents (GED)",
+     "note": "Maghreb GED"
+    },
+    {
+     "en": "GED",
+     "ko": "전자문서관리(GED)",
+     "fr": "Gestion électronique des documents",
+     "note": "프랑스어 표준 약어"
+    },
+    {
+     "en": "DAM",
+     "ko": "디지털자산관리",
+     "fr": "Gestion des actifs numériques",
+     "note": "미디어 자산"
+    },
+    {
+     "en": "DMS",
+     "ko": "문서관리시스템",
+     "fr": "Système de gestion documentaire",
+     "note": "포괄적"
+    },
+    {
+     "en": "Repository",
+     "ko": "리포지토리",
+     "fr": "Dépôt / Référentiel",
+     "note": "디지털 저장소"
+    },
+    {
+     "en": "Trusted digital repository",
+     "ko": "신뢰 디지털 저장소",
+     "fr": "Dépôt numérique de confiance",
+     "note": "TRAC 인증"
+    },
+    {
+     "en": "Dark archive",
+     "ko": "다크 아카이브",
+     "fr": "Archives en accès restreint",
+     "note": "접근 차단 백업"
+    },
+    {
+     "en": "Light archive",
+     "ko": "라이트 아카이브",
+     "fr": "Archives en accès ouvert",
+     "note": "공개 접근"
+    },
+    {
+     "en": "OAIS",
+     "ko": "OAIS 참조 모델",
+     "fr": "Modèle OAIS",
+     "note": "ISO 14721"
+    },
+    {
+     "en": "SIP",
+     "ko": "제출 정보 패키지",
+     "fr": "Paquet d'informations à verser (SIP)",
+     "note": "OAIS"
+    },
+    {
+     "en": "AIP",
+     "ko": "보존 정보 패키지",
+     "fr": "Paquet d'informations à archiver (AIP)",
+     "note": "OAIS"
+    },
+    {
+     "en": "DIP",
+     "ko": "배포 정보 패키지",
+     "fr": "Paquet d'informations à diffuser (DIP)",
+     "note": "OAIS"
+    },
+    {
+     "en": "Ingest",
+     "ko": "수집 (인제스트)",
+     "fr": "Entrée / Versement (OAIS)",
+     "note": "OAIS 기능"
+    },
+    {
+     "en": "Archival storage",
+     "ko": "보존 저장소",
+     "fr": "Stockage de conservation",
+     "note": "OAIS"
+    },
+    {
+     "en": "Data management",
+     "ko": "데이터 관리",
+     "fr": "Gestion des données",
+     "note": "OAIS 기능"
+    },
+    {
+     "en": "Preservation planning",
+     "ko": "보존 계획",
+     "fr": "Planification de la préservation",
+     "note": "OAIS"
+    },
+    {
+     "en": "Access (OAIS)",
+     "ko": "이용 (OAIS)",
+     "fr": "Accès (OAIS)",
+     "note": "OAIS 기능"
+    },
+    {
+     "en": "Administration (OAIS)",
+     "ko": "관리 (OAIS)",
+     "fr": "Administration (OAIS)",
+     "note": "OAIS 기능"
+    },
+    {
+     "en": "Digitization",
+     "ko": "디지털화",
+     "fr": "Numérisation",
+     "note": "200만 건 대상"
+    },
+    {
+     "en": "Mass digitization",
+     "ko": "대량 디지털화",
+     "fr": "Numérisation de masse",
+     "note": "산업 규모"
+    },
+    {
+     "en": "Scanning",
+     "ko": "스캐닝",
+     "fr": "Numérisation par scanner",
+     "note": "기술적 작업"
+    },
+    {
+     "en": "Resolution",
+     "ko": "해상도",
+     "fr": "Résolution",
+     "note": "DPI / PPI"
+    },
+    {
+     "en": "Color depth",
+     "ko": "색 심도",
+     "fr": "Profondeur de couleur",
+     "note": "비트 수"
+    },
+    {
+     "en": "OCR",
+     "ko": "광학문자인식",
+     "fr": "Reconnaissance optique de caractères (ROC)",
+     "note": "Maghreb ROC 약어"
+    },
+    {
+     "en": "ICR",
+     "ko": "지능형 문자 인식",
+     "fr": "Reconnaissance intelligente de caractères",
+     "note": "손글씨"
+    },
+    {
+     "en": "HTR",
+     "ko": "필기 텍스트 인식",
+     "fr": "Reconnaissance d'écriture manuscrite",
+     "note": "고문서 AI"
+    },
+    {
+     "en": "Image capture",
+     "ko": "이미지 캡처",
+     "fr": "Capture d'image",
+     "note": "디지털화 첫 단계"
+    },
+    {
+     "en": "Quality control (QC)",
+     "ko": "품질 관리",
+     "fr": "Contrôle qualité",
+     "note": "디지털화 QA"
+    },
+    {
+     "en": "Master file",
+     "ko": "마스터 파일",
+     "fr": "Fichier maître",
+     "note": "원본 디지털"
+    },
+    {
+     "en": "Access copy",
+     "ko": "이용 사본",
+     "fr": "Copie de consultation",
+     "note": "열람용"
+    },
+    {
+     "en": "Surrogate",
+     "ko": "디지털 대체본",
+     "fr": "Substitut numérique",
+     "note": "원본 대체"
+    },
+    {
+     "en": "Preservation copy",
+     "ko": "보존용 사본",
+     "fr": "Copie de conservation",
+     "note": "장기보존"
+    },
+    {
+     "en": "Digital preservation",
+     "ko": "디지털 보존",
+     "fr": "Préservation numérique",
+     "note": "OAIS 기반"
+    },
+    {
+     "en": "Long-term preservation",
+     "ko": "장기보존",
+     "fr": "Conservation à long terme",
+     "note": "포맷 대응"
+    },
+    {
+     "en": "Bit preservation",
+     "ko": "비트 보존",
+     "fr": "Préservation au niveau du bit",
+     "note": "비트열 무결"
+    },
+    {
+     "en": "Logical preservation",
+     "ko": "논리 보존",
+     "fr": "Préservation logique",
+     "note": "의미 유지"
+    },
+    {
+     "en": "Format migration",
+     "ko": "포맷 마이그레이션",
+     "fr": "Migration de format",
+     "note": "5-10년 주기"
+    },
+    {
+     "en": "Format obsolescence",
+     "ko": "포맷 노후화",
+     "fr": "Obsolescence des formats",
+     "note": "#8 언급"
+    },
+    {
+     "en": "Emulation",
+     "ko": "에뮬레이션",
+     "fr": "Émulation",
+     "note": "환경 재현"
+    },
+    {
+     "en": "Refreshing",
+     "ko": "리프레싱 (매체 갱신)",
+     "fr": "Rafraîchissement / Recopie",
+     "note": "매체 교체"
+    },
+    {
+     "en": "Bit rot",
+     "ko": "비트 부패",
+     "fr": "Pourriture binaire",
+     "note": "물리적 데이터 손실"
+    },
+    {
+     "en": "Born-digital records",
+     "ko": "원본 디지털 기록",
+     "fr": "Documents nativement numériques",
+     "note": "#8 언급"
+    },
+    {
+     "en": "Digitized records",
+     "ko": "디지털화 기록",
+     "fr": "Documents numérisés",
+     "note": "변환 후 기록"
+    },
+    {
+     "en": "Hybrid records",
+     "ko": "하이브리드 기록",
+     "fr": "Archives hybrides",
+     "note": "디지털+물리"
+    },
+    {
+     "en": "PDF/A",
+     "ko": "PDF/A",
+     "fr": "PDF/A",
+     "note": "장기보존 PDF"
+    },
+    {
+     "en": "TIFF",
+     "ko": "TIFF",
+     "fr": "TIFF",
+     "note": "비압축 이미지"
+    },
+    {
+     "en": "JPEG 2000",
+     "ko": "JPEG 2000",
+     "fr": "JPEG 2000",
+     "note": "압축 이미지"
+    },
+    {
+     "en": "PNG",
+     "ko": "PNG",
+     "fr": "PNG",
+     "note": "무손실 이미지"
+    },
+    {
+     "en": "BWF",
+     "ko": "BWF",
+     "fr": "BWF (Broadcast Wave Format)",
+     "note": "오디오 보존"
+    },
+    {
+     "en": "WAV",
+     "ko": "WAV",
+     "fr": "WAV",
+     "note": "오디오 비압축"
+    },
+    {
+     "en": "MXF",
+     "ko": "MXF",
+     "fr": "MXF (Material Exchange Format)",
+     "note": "비디오 보존"
+    },
+    {
+     "en": "FFV1",
+     "ko": "FFV1",
+     "fr": "FFV1",
+     "note": "비디오 무손실"
+    },
+    {
+     "en": "XML",
+     "ko": "XML",
+     "fr": "XML",
+     "note": "구조화 데이터"
+    },
+    {
+     "en": "JSON",
+     "ko": "JSON",
+     "fr": "JSON",
+     "note": "데이터 교환"
+    },
+    {
+     "en": "CSV",
+     "ko": "CSV",
+     "fr": "CSV",
+     "note": "표 데이터"
+    },
+    {
+     "en": "EAD",
+     "ko": "EAD (기록물 기술 인코딩)",
+     "fr": "EAD (Description archivistique encodée)",
+     "note": "ISAD(G) XML"
+    },
+    {
+     "en": "METS",
+     "ko": "METS (메타데이터 인코딩)",
+     "fr": "METS",
+     "note": "메타데이터 표준"
+    },
+    {
+     "en": "PREMIS",
+     "ko": "PREMIS (보존 메타데이터)",
+     "fr": "PREMIS",
+     "note": "디지털 보존 메타"
+    },
+    {
+     "en": "Storage tier",
+     "ko": "저장소 계층",
+     "fr": "Niveau de stockage",
+     "note": "Hot/Warm/Cold"
+    },
+    {
+     "en": "Cold storage",
+     "ko": "콜드 스토리지",
+     "fr": "Stockage à froid",
+     "note": "장기·저빈도"
+    },
+    {
+     "en": "LTO tape",
+     "ko": "LTO 테이프",
+     "fr": "Bande LTO",
+     "note": "백업 매체"
+    },
+    {
+     "en": "RAID",
+     "ko": "RAID 저장",
+     "fr": "Stockage RAID",
+     "note": "이중화"
+    },
+    {
+     "en": "Cloud storage",
+     "ko": "클라우드 스토리지",
+     "fr": "Stockage en nuage",
+     "note": "외부 호스팅"
+    },
+    {
+     "en": "Hybrid cloud",
+     "ko": "하이브리드 클라우드",
+     "fr": "Cloud hybride",
+     "note": "내·외부 결합"
+    },
+    {
+     "en": "Redundancy",
+     "ko": "이중화",
+     "fr": "Redondance",
+     "note": "데이터 보호"
+    },
+    {
+     "en": "Backup",
+     "ko": "백업",
+     "fr": "Sauvegarde",
+     "note": "복구용 사본"
+    },
+    {
+     "en": "Disaster recovery",
+     "ko": "재난 복구",
+     "fr": "Reprise après sinistre / Plan de continuité",
+     "note": "BCP/DRP"
+    },
+    {
+     "en": "Interoperability",
+     "ko": "상호운용성",
+     "fr": "Interopérabilité",
+     "note": "#8 언급"
+    },
+    {
+     "en": "API",
+     "ko": "API (응용프로그램 인터페이스)",
+     "fr": "Interface de programmation (API)",
+     "note": "시스템 연결"
+    },
+    {
+     "en": "Web service",
+     "ko": "웹 서비스",
+     "fr": "Service web",
+     "note": "API 형태"
+    }
+   ]
+  },
+  {
+   "id": "authenticity",
+   "name": "진본성·보안·전자서명",
+   "terms": [
+    {
+     "en": "Authenticity",
+     "ko": "진본성",
+     "fr": "Authenticité",
+     "note": "4대 원칙"
+    },
+    {
+     "en": "Reliability",
+     "ko": "신뢰성",
+     "fr": "Fiabilité",
+     "note": "4대 원칙"
+    },
+    {
+     "en": "Integrity",
+     "ko": "무결성",
+     "fr": "Intégrité",
+     "note": "4대 원칙"
+    },
+    {
+     "en": "Usability",
+     "ko": "이용가능성",
+     "fr": "Utilisabilité / Exploitabilité",
+     "note": "4대 원칙"
+    },
+    {
+     "en": "Accuracy",
+     "ko": "정확성",
+     "fr": "Exactitude",
+     "note": "추가 원칙"
+    },
+    {
+     "en": "Completeness",
+     "ko": "완전성",
+     "fr": "Complétude",
+     "note": "추가 원칙"
+    },
+    {
+     "en": "Trustworthiness",
+     "ko": "신뢰가능성",
+     "fr": "Fiabilité globale",
+     "note": "포괄 개념"
+    },
+    {
+     "en": "Chain of custody",
+     "ko": "관리 연속성",
+     "fr": "Chaîne de conservation / Chaîne de garde",
+     "note": "이관·열람"
+    },
+    {
+     "en": "Custodial history",
+     "ko": "보관 이력",
+     "fr": "Historique de la conservation",
+     "note": "ISAD(G) 항목"
+    },
+    {
+     "en": "Archival bond",
+     "ko": "기록간 연결",
+     "fr": "Lien archivistique",
+     "note": "InterPARES 개념"
+    },
+    {
+     "en": "Provenance chain",
+     "ko": "출처 사슬",
+     "fr": "Chaîne de provenance",
+     "note": "유래 추적"
+    },
+    {
+     "en": "Digital signature",
+     "ko": "전자서명",
+     "fr": "Signature électronique",
+     "note": "RFC 3161"
+    },
+    {
+     "en": "Electronic signature",
+     "ko": "전자서명 (광의)",
+     "fr": "Signature électronique",
+     "note": "eIDAS 광의"
+    },
+    {
+     "en": "Qualified electronic signature",
+     "ko": "공인 전자서명",
+     "fr": "Signature électronique qualifiée",
+     "note": "EU eIDAS"
+    },
+    {
+     "en": "Advanced electronic signature",
+     "ko": "고급 전자서명",
+     "fr": "Signature électronique avancée",
+     "note": "EU eIDAS"
+    },
+    {
+     "en": "Digital seal",
+     "ko": "전자 인장",
+     "fr": "Cachet électronique",
+     "note": "기관 서명"
+    },
+    {
+     "en": "Timestamp",
+     "ko": "타임스탬프",
+     "fr": "Horodatage",
+     "note": "법적 효력"
+    },
+    {
+     "en": "Qualified timestamp",
+     "ko": "공인 타임스탬프",
+     "fr": "Horodatage qualifié",
+     "note": "eIDAS"
+    },
+    {
+     "en": "Hash value",
+     "ko": "해시값",
+     "fr": "Empreinte / Hachage",
+     "note": "무결성 검증"
+    },
+    {
+     "en": "Hash function",
+     "ko": "해시 함수",
+     "fr": "Fonction de hachage",
+     "note": "SHA-256 등"
+    },
+    {
+     "en": "Checksum",
+     "ko": "체크섬",
+     "fr": "Somme de contrôle",
+     "note": "무결성 비교"
+    },
+    {
+     "en": "Fixity check",
+     "ko": "고정성 검증",
+     "fr": "Contrôle de fixité",
+     "note": "장기보존 검증"
+    },
+    {
+     "en": "PKI",
+     "ko": "공개키기반구조",
+     "fr": "Infrastructure à clés publiques (ICP)",
+     "note": "Maghreb ICP"
+    },
+    {
+     "en": "Certificate",
+     "ko": "인증서",
+     "fr": "Certificat",
+     "note": "신원 증명"
+    },
+    {
+     "en": "Certification authority (CA)",
+     "ko": "인증기관",
+     "fr": "Autorité de certification (AC)",
+     "note": "발급 기관"
+    },
+    {
+     "en": "Root certificate",
+     "ko": "루트 인증서",
+     "fr": "Certificat racine",
+     "note": "신뢰 사슬 정점"
+    },
+    {
+     "en": "Trust anchor",
+     "ko": "신뢰 앵커",
+     "fr": "Ancre de confiance",
+     "note": "검증 기준점"
+    },
+    {
+     "en": "Public key",
+     "ko": "공개키",
+     "fr": "Clé publique",
+     "note": "비대칭 암호"
+    },
+    {
+     "en": "Private key",
+     "ko": "개인키",
+     "fr": "Clé privée",
+     "note": "비대칭 암호"
+    },
+    {
+     "en": "Encryption",
+     "ko": "암호화",
+     "fr": "Chiffrement",
+     "note": "기밀성"
+    },
+    {
+     "en": "Decryption",
+     "ko": "복호화",
+     "fr": "Déchiffrement",
+     "note": "암호 해독"
+    },
+    {
+     "en": "Symmetric encryption",
+     "ko": "대칭 암호화",
+     "fr": "Chiffrement symétrique",
+     "note": "AES 등"
+    },
+    {
+     "en": "Asymmetric encryption",
+     "ko": "비대칭 암호화",
+     "fr": "Chiffrement asymétrique",
+     "note": "RSA 등"
+    },
+    {
+     "en": "Access control",
+     "ko": "접근 통제",
+     "fr": "Contrôle d'accès",
+     "note": "권한 관리"
+    },
+    {
+     "en": "Role-based access control (RBAC)",
+     "ko": "역할 기반 접근 통제",
+     "fr": "Contrôle d'accès basé sur les rôles",
+     "note": "권한 모델"
+    },
+    {
+     "en": "Authentication",
+     "ko": "인증",
+     "fr": "Authentification",
+     "note": "신원 확인"
+    },
+    {
+     "en": "Multi-factor authentication",
+     "ko": "다중요소 인증",
+     "fr": "Authentification à plusieurs facteurs",
+     "note": "MFA"
+    },
+    {
+     "en": "Authorization",
+     "ko": "권한부여",
+     "fr": "Autorisation",
+     "note": "권한 결정"
+    },
+    {
+     "en": "Audit trail",
+     "ko": "감사 추적",
+     "fr": "Piste d'audit / Journal d'audit",
+     "note": "행위 로그"
+    },
+    {
+     "en": "Audit log",
+     "ko": "감사 로그",
+     "fr": "Journal d'événements",
+     "note": "이벤트 기록"
+    },
+    {
+     "en": "Tamper evidence",
+     "ko": "변조 흔적",
+     "fr": "Preuve de manipulation",
+     "note": "감지 가능성"
+    },
+    {
+     "en": "Tamper resistance",
+     "ko": "변조 저항",
+     "fr": "Résistance à la manipulation",
+     "note": "방지 설계"
+    },
+    {
+     "en": "Watermark",
+     "ko": "워터마크",
+     "fr": "Filigrane numérique",
+     "note": "전자 표지"
+    },
+    {
+     "en": "Digital watermark",
+     "ko": "디지털 워터마크",
+     "fr": "Filigrane numérique invisible",
+     "note": "은닉 표지"
+    },
+    {
+     "en": "Forgery",
+     "ko": "위조",
+     "fr": "Falsification / Faux",
+     "note": "전체 위조"
+    },
+    {
+     "en": "Alteration",
+     "ko": "변조",
+     "fr": "Altération",
+     "note": "부분 변경"
+    },
+    {
+     "en": "Tampering",
+     "ko": "조작",
+     "fr": "Manipulation / Altération frauduleuse",
+     "note": "악의적 변경"
+    },
+    {
+     "en": "Data breach",
+     "ko": "정보 유출",
+     "fr": "Violation de données / Fuite",
+     "note": "보안 사고"
+    },
+    {
+     "en": "Ransomware",
+     "ko": "랜섬웨어",
+     "fr": "Rançongiciel",
+     "note": "Maghreb ANSSI 표준어"
+    },
+    {
+     "en": "Confidentiality",
+     "ko": "기밀성",
+     "fr": "Confidentialité",
+     "note": "보안 3축"
+    }
+   ]
+  },
+  {
+   "id": "access",
+   "name": "열람·공개·개인정보",
+   "terms": [
+    {
+     "en": "Access",
+     "ko": "열람 / 접근",
+     "fr": "Accès",
+     "note": "포괄 용어"
+    },
+    {
+     "en": "Disclosure",
+     "ko": "공개",
+     "fr": "Communication / Divulgation",
+     "note": "공개 결정"
+    },
+    {
+     "en": "Communicability",
+     "ko": "열람가능성",
+     "fr": "Communicabilité",
+     "note": "프랑스 행정 표준어"
+    },
+    {
+     "en": "Public access",
+     "ko": "공공 열람",
+     "fr": "Accès public",
+     "note": "일반 공개"
+    },
+    {
+     "en": "Restricted access",
+     "ko": "제한 열람",
+     "fr": "Accès restreint / Communication restreinte",
+     "note": "조건부"
+    },
+    {
+     "en": "Closed access",
+     "ko": "비공개 열람",
+     "fr": "Accès fermé",
+     "note": "차단"
+    },
+    {
+     "en": "Embargo",
+     "ko": "공개 유예",
+     "fr": "Embargo / Délai de communicabilité",
+     "note": "Maghreb 공통"
+    },
+    {
+     "en": "Disclosure delay",
+     "ko": "공개 기간 유예",
+     "fr": "Délai de communicabilité",
+     "note": "프랑스 표준"
+    },
+    {
+     "en": "Reclassification",
+     "ko": "재분류",
+     "fr": "Reclassement",
+     "note": "30년 후"
+    },
+    {
+     "en": "Declassification",
+     "ko": "비밀해제",
+     "fr": "Déclassement / Déclassification",
+     "note": "기밀 해제"
+    },
+    {
+     "en": "Sunset clause",
+     "ko": "일몰 조항",
+     "fr": "Clause de caducité",
+     "note": "자동 공개"
+    },
+    {
+     "en": "Non-disclosure",
+     "ko": "비공개",
+     "fr": "Non-communicabilité",
+     "note": "공공기록물법 19조"
+    },
+    {
+     "en": "Seven grounds for non-disclosure",
+     "ko": "비공개 7가지 사유",
+     "fr": "Sept motifs de non-communicabilité",
+     "note": "한국 19조 1항"
+    },
+    {
+     "en": "National security",
+     "ko": "국가안보",
+     "fr": "Sécurité nationale",
+     "note": "사유 1"
+    },
+    {
+     "en": "Foreign relations",
+     "ko": "외교관계",
+     "fr": "Relations extérieures",
+     "note": "사유 2"
+    },
+    {
+     "en": "Judicial proceedings",
+     "ko": "재판 진행",
+     "fr": "Procédure judiciaire",
+     "note": "사유 3"
+    },
+    {
+     "en": "Criminal investigation",
+     "ko": "범죄 수사",
+     "fr": "Enquête criminelle",
+     "note": "사유 4"
+    },
+    {
+     "en": "Personal information protection",
+     "ko": "개인정보 보호",
+     "fr": "Protection des données personnelles",
+     "note": "사유 5"
+    },
+    {
+     "en": "Trade secrets",
+     "ko": "영업비밀",
+     "fr": "Secret commercial / Secret des affaires",
+     "note": "사유 6"
+    },
+    {
+     "en": "Internal deliberations",
+     "ko": "내부 검토",
+     "fr": "Délibérations internes",
+     "note": "사유 7"
+    },
+    {
+     "en": "Partial disclosure",
+     "ko": "부분공개",
+     "fr": "Communication partielle",
+     "note": "기본 옵션"
+    },
+    {
+     "en": "Redaction",
+     "ko": "비실명 처리 / 마스킹",
+     "fr": "Caviardage / Occultation",
+     "note": "Maghreb 표준 용어"
+    },
+    {
+     "en": "Excision",
+     "ko": "삭제",
+     "fr": "Expurgation",
+     "note": "부분 제거"
+    },
+    {
+     "en": "Sanitization",
+     "ko": "정화 / 비식별 처리",
+     "fr": "Anonymisation / Assainissement",
+     "note": "보안 처리"
+    },
+    {
+     "en": "Personal information",
+     "ko": "개인정보",
+     "fr": "Données à caractère personnel",
+     "note": "개보법"
+    },
+    {
+     "en": "Sensitive personal information",
+     "ko": "민감정보",
+     "fr": "Données sensibles",
+     "note": "특별 보호"
+    },
+    {
+     "en": "Personally identifiable information (PII)",
+     "ko": "개인식별정보",
+     "fr": "Données d'identification personnelle",
+     "note": "PII"
+    },
+    {
+     "en": "Personal data subject",
+     "ko": "정보주체",
+     "fr": "Personne concernée",
+     "note": "GDPR 용어"
+    },
+    {
+     "en": "Data controller",
+     "ko": "개인정보처리자",
+     "fr": "Responsable du traitement",
+     "note": "GDPR/한국 개보법"
+    },
+    {
+     "en": "Data processor",
+     "ko": "수탁 처리자",
+     "fr": "Sous-traitant",
+     "note": "GDPR"
+    },
+    {
+     "en": "Right to be forgotten",
+     "ko": "잊혀질 권리",
+     "fr": "Droit à l'oubli",
+     "note": "GDPR Art.17"
+    },
+    {
+     "en": "Right of access",
+     "ko": "열람권",
+     "fr": "Droit d'accès",
+     "note": "정보주체 권리"
+    },
+    {
+     "en": "Right of rectification",
+     "ko": "정정요구권",
+     "fr": "Droit de rectification",
+     "note": "정보주체 권리"
+    },
+    {
+     "en": "Anonymization",
+     "ko": "익명 처리",
+     "fr": "Anonymisation",
+     "note": "공개 전 처리"
+    },
+    {
+     "en": "Pseudonymization",
+     "ko": "가명 처리",
+     "fr": "Pseudonymisation",
+     "note": "GDPR Art.4(5)"
+    },
+    {
+     "en": "De-identification",
+     "ko": "비식별화",
+     "fr": "Déidentification",
+     "note": "포괄 용어"
+    },
+    {
+     "en": "Re-identification risk",
+     "ko": "재식별 위험",
+     "fr": "Risque de réidentification",
+     "note": "k-익명성"
+    },
+    {
+     "en": "Transparency",
+     "ko": "투명성",
+     "fr": "Transparence",
+     "note": "#5 언급"
+    },
+    {
+     "en": "Privacy",
+     "ko": "사생활 보호",
+     "fr": "Vie privée",
+     "note": "#5 언급"
+    },
+    {
+     "en": "Freedom of information (FOI)",
+     "ko": "정보공개",
+     "fr": "Accès à l'information",
+     "note": "정보공개법"
+    },
+    {
+     "en": "Records Disclosure Review Committee",
+     "ko": "기록물공개심의회",
+     "fr": "Commission de communication des archives",
+     "note": "한국 외부 감독"
+    }
+   ]
+  },
+  {
+   "id": "conservation",
+   "name": "복원·보존과학·시청각",
+   "terms": [
+    {
+     "en": "Conservation",
+     "ko": "보존 (광의)",
+     "fr": "Conservation",
+     "note": "예방+처치"
+    },
+    {
+     "en": "Preservation",
+     "ko": "보존 (광의)",
+     "fr": "Préservation",
+     "note": "장기 유지"
+    },
+    {
+     "en": "Restoration",
+     "ko": "복원",
+     "fr": "Restauration",
+     "note": "#1 핵심"
+    },
+    {
+     "en": "Conservation treatment",
+     "ko": "보존 처리",
+     "fr": "Traitement de conservation",
+     "note": "기술적 처치"
+    },
+    {
+     "en": "Preventive conservation",
+     "ko": "예방 보존",
+     "fr": "Conservation préventive",
+     "note": "환경 관리"
+    },
+    {
+     "en": "Remedial conservation",
+     "ko": "처치 보존",
+     "fr": "Conservation curative",
+     "note": "손상 후 처치"
+    },
+    {
+     "en": "Interventive conservation",
+     "ko": "개입 보존",
+     "fr": "Conservation interventive",
+     "note": "직접 처치"
+    },
+    {
+     "en": "Reversibility",
+     "ko": "가역성",
+     "fr": "Réversibilité",
+     "note": "복원 윤리 원칙"
+    },
+    {
+     "en": "Minimum intervention",
+     "ko": "최소 개입",
+     "fr": "Intervention minimale",
+     "note": "복원 윤리"
+    },
+    {
+     "en": "Documentation of treatment",
+     "ko": "처치 기록",
+     "fr": "Documentation des traitements",
+     "note": "복원 의무"
+    },
+    {
+     "en": "Environmental control",
+     "ko": "환경 통제",
+     "fr": "Contrôle environnemental",
+     "note": "온습도·빛"
+    },
+    {
+     "en": "Temperature control",
+     "ko": "온도 통제",
+     "fr": "Contrôle de la température",
+     "note": "20℃ 표준"
+    },
+    {
+     "en": "Relative humidity (RH)",
+     "ko": "상대습도",
+     "fr": "Humidité relative (HR)",
+     "note": "50% 표준"
+    },
+    {
+     "en": "Light control",
+     "ko": "조도 통제",
+     "fr": "Contrôle de l'éclairage",
+     "note": "Lux 단위"
+    },
+    {
+     "en": "UV filtering",
+     "ko": "자외선 차단",
+     "fr": "Filtrage UV",
+     "note": "자료 보호"
+    },
+    {
+     "en": "Air quality",
+     "ko": "공기질",
+     "fr": "Qualité de l'air",
+     "note": "오염물 차단"
+    },
+    {
+     "en": "Pollutant",
+     "ko": "오염물질",
+     "fr": "Polluant",
+     "note": "공기 위해"
+    },
+    {
+     "en": "Microclimate",
+     "ko": "미세 기후",
+     "fr": "Microclimat",
+     "note": "전시 케이스 등"
+    },
+    {
+     "en": "Climate-controlled storage",
+     "ko": "항온항습 보관",
+     "fr": "Stockage climatisé",
+     "note": "전용 서고"
+    },
+    {
+     "en": "HVAC",
+     "ko": "공조 설비",
+     "fr": "CVC (Chauffage-Ventilation-Climatisation)",
+     "note": "Maghreb CVC 약어"
+    },
+    {
+     "en": "Acid-free paper",
+     "ko": "중성지",
+     "fr": "Papier non acide / Papier neutre",
+     "note": "보존상자 재질"
+    },
+    {
+     "en": "Buffered paper",
+     "ko": "완충지",
+     "fr": "Papier tamponné",
+     "note": "산성 중화"
+    },
+    {
+     "en": "Archival box",
+     "ko": "보존상자",
+     "fr": "Boîte d'archives",
+     "note": "표준 용기"
+    },
+    {
+     "en": "Polyester sleeve",
+     "ko": "폴리에스터 슬리브",
+     "fr": "Pochette polyester",
+     "note": "마일라"
+    },
+    {
+     "en": "Mylar",
+     "ko": "마일라",
+     "fr": "Mylar",
+     "note": "보호 필름"
+    },
+    {
+     "en": "Encapsulation",
+     "ko": "캡슐 봉입",
+     "fr": "Encapsulation",
+     "note": "필름 양면 봉합"
+    },
+    {
+     "en": "Mat board",
+     "ko": "매트 보드",
+     "fr": "Carton de protection",
+     "note": "전시·보관"
+    },
+    {
+     "en": "Stack / Shelving",
+     "ko": "서가",
+     "fr": "Rayonnage",
+     "note": "보관 시설"
+    },
+    {
+     "en": "Compact shelving",
+     "ko": "이동 서가",
+     "fr": "Rayonnage mobile / Compactus",
+     "note": "공간 효율"
+    },
+    {
+     "en": "Storage facility",
+     "ko": "보존 시설",
+     "fr": "Magasin d'archives",
+     "note": "기록보존소"
+    },
+    {
+     "en": "Japanese paper lining",
+     "ko": "일본지 배접",
+     "fr": "Doublage au papier japonais",
+     "note": "찢김 복원"
+    },
+    {
+     "en": "Tear repair",
+     "ko": "찢김 복원",
+     "fr": "Réparation de déchirures",
+     "note": "기본 처치"
+    },
+    {
+     "en": "Deacidification",
+     "ko": "탈산처리",
+     "fr": "Désacidification",
+     "note": "산성지"
+    },
+    {
+     "en": "Aqueous deacidification",
+     "ko": "수성 탈산",
+     "fr": "Désacidification aqueuse",
+     "note": "수용성"
+    },
+    {
+     "en": "Mass deacidification",
+     "ko": "대량 탈산",
+     "fr": "Désacidification de masse",
+     "note": "챔버 처리"
+    },
+    {
+     "en": "Washing",
+     "ko": "수세",
+     "fr": "Lavage",
+     "note": "수성 세정"
+    },
+    {
+     "en": "Bleaching",
+     "ko": "표백",
+     "fr": "Blanchiment",
+     "note": "변색 제거"
+    },
+    {
+     "en": "Enzymatic treatment",
+     "ko": "효소 처리",
+     "fr": "Traitement enzymatique",
+     "note": "녹말·접착제"
+    },
+    {
+     "en": "Sizing",
+     "ko": "사이징",
+     "fr": "Encollage",
+     "note": "강도 회복"
+    },
+    {
+     "en": "Inpainting / Infill",
+     "ko": "결손 보충",
+     "fr": "Comblement / Réintégration",
+     "note": "결손 부분 채움"
+    },
+    {
+     "en": "Rebinding",
+     "ko": "재장정",
+     "fr": "Reliure / Reconditionnement",
+     "note": "표지 교체"
+    },
+    {
+     "en": "Binding",
+     "ko": "장정",
+     "fr": "Reliure",
+     "note": "제본"
+    },
+    {
+     "en": "Foxing",
+     "ko": "갈변 점",
+     "fr": "Rousseurs / Piqûres",
+     "note": "산화 점"
+    },
+    {
+     "en": "Discoloration",
+     "ko": "변색",
+     "fr": "Décoloration",
+     "note": "색 변화"
+    },
+    {
+     "en": "Embrittlement",
+     "ko": "취화",
+     "fr": "Fragilisation",
+     "note": "물성 약화"
+    },
+    {
+     "en": "Brittle paper",
+     "ko": "취약 종이",
+     "fr": "Papier fragile",
+     "note": "산성지 노화"
+    },
+    {
+     "en": "Mold",
+     "ko": "곰팡이",
+     "fr": "Moisissure",
+     "note": "생물 위해"
+    },
+    {
+     "en": "Mold prevention",
+     "ko": "곰팡이 방제",
+     "fr": "Prévention des moisissures",
+     "note": "온습도 관리"
+    },
+    {
+     "en": "Insect pest",
+     "ko": "해충",
+     "fr": "Insecte ravageur",
+     "note": "물어 먹음"
+    },
+    {
+     "en": "Integrated pest management (IPM)",
+     "ko": "통합 해충 관리",
+     "fr": "Lutte intégrée contre les ravageurs",
+     "note": "Maghreb 도입"
+    },
+    {
+     "en": "Freezing treatment",
+     "ko": "동결 처리",
+     "fr": "Traitement par congélation",
+     "note": "살균·살충"
+    },
+    {
+     "en": "Fumigation",
+     "ko": "훈증 처리",
+     "fr": "Fumigation",
+     "note": "기체 살균"
+    },
+    {
+     "en": "Audio-visual records",
+     "ko": "시청각 기록",
+     "fr": "Archives audiovisuelles",
+     "note": "#1 언급"
+    },
+    {
+     "en": "Magnetic tape",
+     "ko": "자기 테이프",
+     "fr": "Bande magnétique",
+     "note": "VHS·U-matic 등"
+    },
+    {
+     "en": "VHS",
+     "ko": "VHS",
+     "fr": "VHS",
+     "note": "비디오 카세트"
+    },
+    {
+     "en": "U-matic",
+     "ko": "U-매틱",
+     "fr": "U-matic",
+     "note": "방송용 비디오"
+    },
+    {
+     "en": "Betacam",
+     "ko": "베타캠",
+     "fr": "Betacam",
+     "note": "방송 표준"
+    },
+    {
+     "en": "DAT",
+     "ko": "DAT",
+     "fr": "DAT",
+     "note": "디지털 오디오"
+    },
+    {
+     "en": "Optical disc",
+     "ko": "광디스크",
+     "fr": "Disque optique",
+     "note": "CD·DVD·BD"
+    },
+    {
+     "en": "Sticky shed syndrome",
+     "ko": "테이프 점착 증후군",
+     "fr": "Syndrome du collage",
+     "note": "자기테이프 열화"
+    },
+    {
+     "en": "Vinegar syndrome",
+     "ko": "초산 증후군",
+     "fr": "Syndrome du vinaigre",
+     "note": "필름 열화"
+    },
+    {
+     "en": "Magnetic tape migration",
+     "ko": "자기테이프 마이그레이션",
+     "fr": "Migration des bandes magnétiques",
+     "note": "디지털화 필수"
+    }
+   ]
+  },
+  {
+   "id": "legal",
+   "name": "법제·표준·국제",
+   "terms": [
+    {
+     "en": "Standard",
+     "ko": "표준",
+     "fr": "Norme",
+     "note": "공식 표준"
+    },
+    {
+     "en": "Norm",
+     "ko": "규범",
+     "fr": "Norme / Référentiel",
+     "note": "프랑스 행정 용어"
+    },
+    {
+     "en": "Guideline",
+     "ko": "지침",
+     "fr": "Ligne directrice",
+     "note": "권장 사항"
+    },
+    {
+     "en": "Best practices",
+     "ko": "모범 사례",
+     "fr": "Bonnes pratiques",
+     "note": "#4·#15 언급"
+    },
+    {
+     "en": "Specification",
+     "ko": "사양",
+     "fr": "Spécification",
+     "note": "기술 명세"
+    },
+    {
+     "en": "Conformity assessment",
+     "ko": "적합성 평가",
+     "fr": "Évaluation de la conformité",
+     "note": "표준 적합"
+    },
+    {
+     "en": "Certification",
+     "ko": "인증",
+     "fr": "Certification",
+     "note": "공식 승인"
+    },
+    {
+     "en": "Accreditation",
+     "ko": "인정",
+     "fr": "Accréditation",
+     "note": "기관 자격"
+    },
+    {
+     "en": "ISO 15489",
+     "ko": "ISO 15489 (기록경영)",
+     "fr": "ISO 15489 (Records management)",
+     "note": "기록관리 국제 표준"
+    },
+    {
+     "en": "ISO 15489-1",
+     "ko": "ISO 15489-1 (개념)",
+     "fr": "ISO 15489-1 (Concepts)",
+     "note": "Part 1"
+    },
+    {
+     "en": "ISO 15489-2",
+     "ko": "ISO 15489-2 (지침)",
+     "fr": "ISO 15489-2 (Lignes directrices)",
+     "note": "Part 2"
+    },
+    {
+     "en": "ISO 16175",
+     "ko": "ISO 16175 (전자기록)",
+     "fr": "ISO 16175 (Documents électroniques)",
+     "note": "디지털 시스템"
+    },
+    {
+     "en": "ISO 23081",
+     "ko": "ISO 23081 (메타데이터)",
+     "fr": "ISO 23081 (Métadonnées)",
+     "note": "RM 메타데이터"
+    },
+    {
+     "en": "ISO 14721",
+     "ko": "ISO 14721 (OAIS)",
+     "fr": "ISO 14721 (OAIS)",
+     "note": "OAIS 표준"
+    },
+    {
+     "en": "ISO 16363",
+     "ko": "ISO 16363 (신뢰 저장소)",
+     "fr": "ISO 16363 (Dépôts numériques de confiance)",
+     "note": "TRAC 후속"
+    },
+    {
+     "en": "ISO 30300",
+     "ko": "ISO 30300 (기록경영 MSR)",
+     "fr": "ISO 30300 (MSR)",
+     "note": "기록경영 시스템"
+    },
+    {
+     "en": "ISAD(G)",
+     "ko": "ISAD(G) 기록기술 일반 표준",
+     "fr": "ISAD(G) Norme générale de description archivistique",
+     "note": "ICA"
+    },
+    {
+     "en": "ISAAR(CPF)",
+     "ko": "ISAAR(CPF) 전거 표준",
+     "fr": "ISAAR(CPF) Norme internationale d'autorité",
+     "note": "ICA 전거"
+    },
+    {
+     "en": "ISDIAH",
+     "ko": "ISDIAH (기관 기술)",
+     "fr": "ISDIAH",
+     "note": "기록기관 기술"
+    },
+    {
+     "en": "ISDF",
+     "ko": "ISDF (기능 기술)",
+     "fr": "ISDF (Description des fonctions)",
+     "note": "기능 기술"
+    },
+    {
+     "en": "RiC",
+     "ko": "RiC (기록을 맥락에)",
+     "fr": "Records in Contexts (RiC)",
+     "note": "ICA 신모델"
+    },
+    {
+     "en": "RiC-CM",
+     "ko": "RiC 개념모델",
+     "fr": "RiC-CM Modèle conceptuel",
+     "note": "RiC 일부"
+    },
+    {
+     "en": "RiC-O",
+     "ko": "RiC 온톨로지",
+     "fr": "RiC-O Ontologie",
+     "note": "그래프 표준"
+    },
+    {
+     "en": "MoReq",
+     "ko": "MoReq (전자기록 요구사항)",
+     "fr": "MoReq",
+     "note": "EU 표준"
+    },
+    {
+     "en": "MoReq2010",
+     "ko": "MoReq2010",
+     "fr": "MoReq2010",
+     "note": "최신 버전"
+    },
+    {
+     "en": "eIDAS",
+     "ko": "eIDAS (전자식별·신뢰서비스)",
+     "fr": "eIDAS",
+     "note": "EU 규정"
+    },
+    {
+     "en": "GDPR",
+     "ko": "GDPR (일반개인정보보호규정)",
+     "fr": "RGPD",
+     "note": "Maghreb RGPD 표기"
+    },
+    {
+     "en": "RGPD",
+     "ko": "RGPD (불어 GDPR)",
+     "fr": "RGPD",
+     "note": "프랑스어 약어"
+    },
+    {
+     "en": "Public Records Management Act",
+     "ko": "공공기록물 관리에 관한 법률",
+     "fr": "Loi sur la gestion des archives publiques (Corée)",
+     "note": "공공기록물법"
+    },
+    {
+     "en": "Presidential Records Act",
+     "ko": "대통령기록물 관리에 관한 법률",
+     "fr": "Loi sur les archives présidentielles",
+     "note": "한국 별도 입법"
+    },
+    {
+     "en": "Personal Information Protection Act",
+     "ko": "개인정보 보호법",
+     "fr": "Loi sur la protection des données personnelles",
+     "note": "한국 개보법"
+    },
+    {
+     "en": "Information Disclosure Act",
+     "ko": "정보공개법",
+     "fr": "Loi sur l'accès à l'information publique",
+     "note": "공공기관 정보공개"
+    },
+    {
+     "en": "Public Records Act Enforcement Decree",
+     "ko": "공공기록물법 시행령",
+     "fr": "Décret d'application de la loi sur les archives",
+     "note": "시행령"
+    },
+    {
+     "en": "NAK Standard (NAK-S)",
+     "ko": "국가기록원 표준 (NAK-S)",
+     "fr": "Norme NAK-S (Archives nationales de Corée)",
+     "note": "국가기록원 자체 표준"
+    },
+    {
+     "en": "NEO format",
+     "ko": "NEO 표준 포맷",
+     "fr": "Format NEO",
+     "note": "한국 XML 기반 보존 포맷"
+    },
+    {
+     "en": "Law 69.99",
+     "ko": "법 69.99 (모로코 기록법)",
+     "fr": "Loi n° 69-99 relative aux archives",
+     "note": "모로코 기록법"
+    },
+    {
+     "en": "Decree 2-13",
+     "ko": "시행령 2-13",
+     "fr": "Décret n° 2-13",
+     "note": "법 69.99 시행"
+    },
+    {
+     "en": "Moroccan archival regulation",
+     "ko": "모로코 기록 규정",
+     "fr": "Réglementation archivistique marocaine",
+     "note": "포괄 용어"
+    },
+    {
+     "en": "Loi sur la protection des données (08-09)",
+     "ko": "모로코 개인정보보호법 08-09",
+     "fr": "Loi 08-09 sur la protection des données",
+     "note": "모로코 개보법"
+    },
+    {
+     "en": "ICA",
+     "ko": "국제기록관리협의회",
+     "fr": "Conseil international des archives (CIA)",
+     "note": "International Council on Archives"
+    },
+    {
+     "en": "CIA",
+     "ko": "ICA의 불어 약칭",
+     "fr": "CIA",
+     "note": "프랑스어 약어"
+    },
+    {
+     "en": "EASTICA",
+     "ko": "동아시아 지역 분회",
+     "fr": "EASTICA",
+     "note": "ICA 동아시아"
+    },
+    {
+     "en": "ARBICA",
+     "ko": "아랍 지역 분회",
+     "fr": "ARBICA",
+     "note": "모로코 포함"
+    },
+    {
+     "en": "UNESCO Memory of the World",
+     "ko": "유네스코 세계기록유산",
+     "fr": "Mémoire du monde (UNESCO)",
+     "note": "MoW"
+    },
+    {
+     "en": "MoW",
+     "ko": "세계기록유산",
+     "fr": "Mémoire du monde",
+     "note": "UNESCO"
+    },
+    {
+     "en": "IFLA",
+     "ko": "국제도서관연맹",
+     "fr": "IFLA",
+     "note": "도서관 협회"
+    },
+    {
+     "en": "DLM Forum",
+     "ko": "EU 기록관리 포럼",
+     "fr": "DLM Forum",
+     "note": "MoReq 운영"
+    },
+    {
+     "en": "PARBICA",
+     "ko": "태평양 지역 분회",
+     "fr": "PARBICA",
+     "note": "ICA 지역"
+    },
+    {
+     "en": "Legal mandate",
+     "ko": "법적 권한",
+     "fr": "Mandat légal",
+     "note": "법적 근거"
+    },
+    {
+     "en": "Statute",
+     "ko": "법령",
+     "fr": "Loi / Statut",
+     "note": "공식 입법"
+    },
+    {
+     "en": "Regulation",
+     "ko": "규정",
+     "fr": "Règlement",
+     "note": "하위 규범"
+    },
+    {
+     "en": "Decree",
+     "ko": "시행령",
+     "fr": "Décret",
+     "note": "Maghreb 표준"
+    },
+    {
+     "en": "Circular",
+     "ko": "통지·회람",
+     "fr": "Circulaire",
+     "note": "행정 지침"
+    },
+    {
+     "en": "Compliance",
+     "ko": "준수",
+     "fr": "Conformité",
+     "note": "법령 준수"
+    },
+    {
+     "en": "Enforcement",
+     "ko": "집행",
+     "fr": "Application / Mise en œuvre",
+     "note": "강제 적용"
+    },
+    {
+     "en": "Sanction",
+     "ko": "제재",
+     "fr": "Sanction",
+     "note": "위반 대응"
+    },
+    {
+     "en": "Penalty",
+     "ko": "벌칙",
+     "fr": "Pénalité / Sanction pénale",
+     "note": "처벌 조항"
+    },
+    {
+     "en": "Criminal liability",
+     "ko": "형사 책임",
+     "fr": "Responsabilité pénale",
+     "note": "한국 폐기 처벌"
+    },
+    {
+     "en": "Administrative liability",
+     "ko": "행정 책임",
+     "fr": "Responsabilité administrative",
+     "note": "행정 처분"
+    },
+    {
+     "en": "Civil liability",
+     "ko": "민사 책임",
+     "fr": "Responsabilité civile",
+     "note": "손해배상"
+    },
+    {
+     "en": "Statutory retention",
+     "ko": "법정 보존",
+     "fr": "Conservation légale",
+     "note": "법정 의무"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "name": "AI·신기술",
+   "terms": [
+    {
+     "en": "Artificial intelligence (AI)",
+     "ko": "인공지능",
+     "fr": "Intelligence artificielle (IA)",
+     "note": "Maghreb IA 사용"
+    },
+    {
+     "en": "Machine learning",
+     "ko": "기계학습",
+     "fr": "Apprentissage automatique",
+     "note": "ML"
+    },
+    {
+     "en": "Deep learning",
+     "ko": "심층학습",
+     "fr": "Apprentissage profond",
+     "note": "DL"
+    },
+    {
+     "en": "Neural network",
+     "ko": "신경망",
+     "fr": "Réseau de neurones",
+     "note": "기본 구조"
+    },
+    {
+     "en": "Supervised learning",
+     "ko": "지도학습",
+     "fr": "Apprentissage supervisé",
+     "note": "라벨 데이터"
+    },
+    {
+     "en": "Unsupervised learning",
+     "ko": "비지도학습",
+     "fr": "Apprentissage non supervisé",
+     "note": "클러스터링"
+    },
+    {
+     "en": "Reinforcement learning",
+     "ko": "강화학습",
+     "fr": "Apprentissage par renforcement",
+     "note": "보상 기반"
+    },
+    {
+     "en": "Training data",
+     "ko": "학습 데이터",
+     "fr": "Données d'apprentissage / d'entraînement",
+     "note": "ML 입력"
+    },
+    {
+     "en": "Model",
+     "ko": "모델",
+     "fr": "Modèle",
+     "note": "학습 결과물"
+    },
+    {
+     "en": "Inference",
+     "ko": "추론",
+     "fr": "Inférence",
+     "note": "모델 실행"
+    },
+    {
+     "en": "Fine-tuning",
+     "ko": "미세조정",
+     "fr": "Affinage / Adaptation fine",
+     "note": "도메인 적응"
+    },
+    {
+     "en": "Natural language processing (NLP)",
+     "ko": "자연어 처리",
+     "fr": "Traitement automatique du langage naturel (TALN)",
+     "note": "Maghreb TALN"
+    },
+    {
+     "en": "Large language model (LLM)",
+     "ko": "대규모 언어 모델",
+     "fr": "Grand modèle de langage",
+     "note": "GPT·Claude 등"
+    },
+    {
+     "en": "Generative AI",
+     "ko": "생성형 AI",
+     "fr": "IA générative",
+     "note": "텍스트·이미지 생성"
+    },
+    {
+     "en": "Prompt engineering",
+     "ko": "프롬프트 엔지니어링",
+     "fr": "Ingénierie des prompts",
+     "note": "지시문 설계"
+    },
+    {
+     "en": "Hallucination",
+     "ko": "환각",
+     "fr": "Hallucination",
+     "note": "AI 사실 조작"
+    },
+    {
+     "en": "Embedding",
+     "ko": "임베딩",
+     "fr": "Plongement vectoriel",
+     "note": "벡터 표현"
+    },
+    {
+     "en": "Vector database",
+     "ko": "벡터 데이터베이스",
+     "fr": "Base de données vectorielle",
+     "note": "유사도 검색"
+    },
+    {
+     "en": "Semantic search",
+     "ko": "의미 기반 검색",
+     "fr": "Recherche sémantique",
+     "note": "키워드 초월"
+    },
+    {
+     "en": "Retrieval-augmented generation (RAG)",
+     "ko": "검색 증강 생성",
+     "fr": "Génération augmentée par récupération",
+     "note": "기록이 AI 기반"
+    },
+    {
+     "en": "Knowledge graph",
+     "ko": "지식 그래프",
+     "fr": "Graphe de connaissances",
+     "note": "IARNA 기반"
+    },
+    {
+     "en": "Knowledge base",
+     "ko": "지식베이스",
+     "fr": "Base de connaissances",
+     "note": "구조화 정보"
+    },
+    {
+     "en": "Ontology",
+     "ko": "온톨로지",
+     "fr": "Ontologie",
+     "note": "개념 체계"
+    },
+    {
+     "en": "Named entity recognition (NER)",
+     "ko": "개체명 인식",
+     "fr": "Reconnaissance d'entités nommées",
+     "note": "인물·장소·기관"
+    },
+    {
+     "en": "Entity linking",
+     "ko": "개체 연결",
+     "fr": "Liaison d'entités",
+     "note": "권위 레코드 연결"
+    },
+    {
+     "en": "Relation extraction",
+     "ko": "관계 추출",
+     "fr": "Extraction de relations",
+     "note": "엔티티 간 연결"
+    },
+    {
+     "en": "Linked data",
+     "ko": "링크드 데이터",
+     "fr": "Données liées",
+     "note": "LOD"
+    },
+    {
+     "en": "LOD (Linked Open Data)",
+     "ko": "공개 링크드 데이터",
+     "fr": "Données ouvertes liées",
+     "note": "공개 데이터"
+    },
+    {
+     "en": "SPARQL",
+     "ko": "SPARQL 쿼리",
+     "fr": "SPARQL",
+     "note": "RDF 쿼리 언어"
+    },
+    {
+     "en": "RDF",
+     "ko": "RDF (자원 기술 프레임워크)",
+     "fr": "RDF (Resource Description Framework)",
+     "note": "그래프 표준"
+    },
+    {
+     "en": "Automatic classification",
+     "ko": "자동 분류",
+     "fr": "Classification automatique",
+     "note": "ML 기반 BRM"
+    },
+    {
+     "en": "Auto-categorization",
+     "ko": "자동 범주화",
+     "fr": "Catégorisation automatique",
+     "note": "유사어"
+    },
+    {
+     "en": "AI-assisted appraisal",
+     "ko": "AI 지원 평가",
+     "fr": "Évaluation assistée par IA",
+     "note": "보존가치 자동 판단"
+    },
+    {
+     "en": "AI provenance",
+     "ko": "AI 출처 (산출 기록)",
+     "fr": "Provenance de l'IA / Traçabilité IA",
+     "note": "AI 산출 추적"
+    },
+    {
+     "en": "Model card",
+     "ko": "모델 카드",
+     "fr": "Carte de modèle",
+     "note": "모델 메타데이터"
+    },
+    {
+     "en": "Algorithmic transparency",
+     "ko": "알고리즘 투명성",
+     "fr": "Transparence algorithmique",
+     "note": "AI 책임성"
+    },
+    {
+     "en": "AI governance",
+     "ko": "AI 거버넌스",
+     "fr": "Gouvernance de l'IA",
+     "note": "정책 관리"
+    },
+    {
+     "en": "AI ethics",
+     "ko": "AI 윤리",
+     "fr": "Éthique de l'IA",
+     "note": "윤리 가이드"
+    },
+    {
+     "en": "Algorithmic bias",
+     "ko": "알고리즘 편향",
+     "fr": "Biais algorithmique",
+     "note": "공정성 문제"
+    },
+    {
+     "en": "Human-in-the-loop",
+     "ko": "사람 참여 루프",
+     "fr": "Humain dans la boucle",
+     "note": "검증 단계"
+    },
+    {
+     "en": "MCP (Model Context Protocol)",
+     "ko": "모델 컨텍스트 프로토콜",
+     "fr": "Protocole MCP",
+     "note": "IARNA 구성"
+    },
+    {
+     "en": "Multimodal AI",
+     "ko": "멀티모달 AI",
+     "fr": "IA multimodale",
+     "note": "텍스트+이미지"
+    },
+    {
+     "en": "Computer vision",
+     "ko": "컴퓨터 비전",
+     "fr": "Vision par ordinateur",
+     "note": "이미지 분석"
+    },
+    {
+     "en": "Image recognition",
+     "ko": "이미지 인식",
+     "fr": "Reconnaissance d'images",
+     "note": "비전 응용"
+    },
+    {
+     "en": "Deepfake",
+     "ko": "딥페이크",
+     "fr": "Hypertrucage / Deepfake",
+     "note": "Maghreb 신조어"
+    },
+    {
+     "en": "Synthetic data",
+     "ko": "합성 데이터",
+     "fr": "Données synthétiques",
+     "note": "AI 생성 학습 데이터"
+    }
+   ]
+  },
+  {
+   "id": "morocco",
+   "name": "모로코·아랍권 실무",
+   "terms": [
+    {
+     "en": "ANM",
+     "ko": "모로코 국가기록원",
+     "fr": "Archives nationales du Royaume du Maroc",
+     "note": "Maroc"
+    },
+    {
+     "en": "ADD",
+     "ko": "모로코 디지털개발청",
+     "fr": "Agence de Développement du Digital",
+     "note": "Maroc DDA"
+    },
+    {
+     "en": "BNRM",
+     "ko": "모로코 국립도서관",
+     "fr": "Bibliothèque nationale du Royaume du Maroc",
+     "note": "Rabat"
+    },
+    {
+     "en": "CCDH",
+     "ko": "모로코 인권자문위원회",
+     "fr": "Conseil consultatif des droits de l'Homme",
+     "note": "기록 접근 관련"
+    },
+    {
+     "en": "Moroccan dirham (MAD)",
+     "ko": "모로코 디르함",
+     "fr": "Dirham marocain",
+     "note": "통화 단위"
+    },
+    {
+     "en": "Ministry of Culture (Morocco)",
+     "ko": "모로코 문화부",
+     "fr": "Ministère de la Culture (Maroc)",
+     "note": "ANM 주관부"
+    },
+    {
+     "en": "Maghreb",
+     "ko": "마그레브",
+     "fr": "Maghreb",
+     "note": "북아프리카 권역"
+    },
+    {
+     "en": "MENA region",
+     "ko": "중동·북아프리카 지역",
+     "fr": "Région MENA",
+     "note": "지역 협력"
+    },
+    {
+     "en": "Wilaya",
+     "ko": "주 (행정단위)",
+     "fr": "Wilaya",
+     "note": "광역 행정구역"
+    },
+    {
+     "en": "Préfecture",
+     "ko": "도청 (행정단위)",
+     "fr": "Préfecture",
+     "note": "도시 단위"
+    },
+    {
+     "en": "Commune",
+     "ko": "코뮌",
+     "fr": "Commune",
+     "note": "기초 자치단체"
+    },
+    {
+     "en": "Région",
+     "ko": "광역지방",
+     "fr": "Région",
+     "note": "12개 지역 (2015 개혁)"
+    },
+    {
+     "en": "Arabic script",
+     "ko": "아랍 문자",
+     "fr": "Écriture arabe",
+     "note": "RTL 표기"
+    },
+    {
+     "en": "Right-to-left (RTL)",
+     "ko": "오른쪽-왼쪽 표기",
+     "fr": "Écriture de droite à gauche",
+     "note": "디지털 처리"
+    },
+    {
+     "en": "Classical Arabic",
+     "ko": "고전 아랍어",
+     "fr": "Arabe classique",
+     "note": "고문서"
+    },
+    {
+     "en": "Modern Standard Arabic (MSA)",
+     "ko": "현대 표준 아랍어",
+     "fr": "Arabe standard moderne",
+     "note": "공식 문서"
+    },
+    {
+     "en": "Darija",
+     "ko": "모로코 아랍어 (다리자)",
+     "fr": "Darija (arabe marocain)",
+     "note": "구어"
+    },
+    {
+     "en": "Amazigh / Tamazight",
+     "ko": "아마지그 (베르베르어)",
+     "fr": "Amazighe / Tamazight",
+     "note": "공식어"
+    },
+    {
+     "en": "Tifinagh",
+     "ko": "티피나그 문자",
+     "fr": "Tifinagh",
+     "note": "베르베르어 표기"
+    },
+    {
+     "en": "Maghrebi script",
+     "ko": "마그레비 서체",
+     "fr": "Écriture maghrébine",
+     "note": "북아프리카 전통"
+    },
+    {
+     "en": "Hijri calendar",
+     "ko": "히즈리력",
+     "fr": "Calendrier hégirien",
+     "note": "이슬람 음력"
+    },
+    {
+     "en": "Gregorian calendar",
+     "ko": "그레고리력",
+     "fr": "Calendrier grégorien",
+     "note": "양력"
+    },
+    {
+     "en": "Dual dating",
+     "ko": "이중 연대 표기",
+     "fr": "Datation double",
+     "note": "히즈리/그레고리 병기"
+    },
+    {
+     "en": "Protectorate period",
+     "ko": "보호령 시기",
+     "fr": "Période du Protectorat",
+     "note": "1912-1956"
+    },
+    {
+     "en": "French Protectorate",
+     "ko": "프랑스 보호령",
+     "fr": "Protectorat français",
+     "note": "남부"
+    },
+    {
+     "en": "Spanish Protectorate",
+     "ko": "스페인 보호령",
+     "fr": "Protectorat espagnol",
+     "note": "북부"
+    },
+    {
+     "en": "Tangier International Zone",
+     "ko": "탕헤르 국제지대",
+     "fr": "Zone internationale de Tanger",
+     "note": "1923-1956"
+    },
+    {
+     "en": "Pre-Protectorate (Makhzen)",
+     "ko": "보호령 이전 (마크젠)",
+     "fr": "Pré-Protectorat (Makhzen)",
+     "note": "전통 왕정"
+    },
+    {
+     "en": "Independence period",
+     "ko": "독립 시기",
+     "fr": "Période de l'indépendance",
+     "note": "1956~"
+    },
+    {
+     "en": "Years of Lead",
+     "ko": "암흑의 해",
+     "fr": "Années de plomb",
+     "note": "1960-90 인권 시기"
+    },
+    {
+     "en": "KARDA",
+     "ko": "KARDA (한국 아카이브 관계 발견)",
+     "fr": "KARDA (Découverte de relations archivistiques)",
+     "note": "카일 프로젝트"
+    },
+    {
+     "en": "IARNA",
+     "ko": "IARNA (지식그래프 플랫폼)",
+     "fr": "IARNA (Plateforme de graphe de connaissances)",
+     "note": "카일 프로젝트"
+    },
+    {
+     "en": "기록이 AI",
+     "ko": "기록이 AI (법령 RAG)",
+     "fr": "Girokyi AI (RAG juridique)",
+     "note": "카일 프로젝트"
+    },
+    {
+     "en": "BankForensics",
+     "ko": "BankForensics (진본성 검증)",
+     "fr": "BankForensics (Vérification d'authenticité)",
+     "note": "카일 프로젝트"
+    },
+    {
+     "en": "Capacity building",
+     "ko": "역량 강화",
+     "fr": "Renforcement des capacités",
+     "note": "ICA 표준 표현"
+    },
+    {
+     "en": "Training program",
+     "ko": "연수 프로그램",
+     "fr": "Programme de formation",
+     "note": "본 연수"
+    },
+    {
+     "en": "Trainee",
+     "ko": "연수생",
+     "fr": "Stagiaire",
+     "note": "참가자"
+    },
+    {
+     "en": "Lecturer / Instructor",
+     "ko": "강사",
+     "fr": "Formateur / Conférencier",
+     "note": "강의자"
+    },
+    {
+     "en": "Workshop",
+     "ko": "워크숍",
+     "fr": "Atelier",
+     "note": "실습 단위"
+    },
+    {
+     "en": "Hands-on session",
+     "ko": "실습 세션",
+     "fr": "Séance pratique",
+     "note": "직접 체험"
+    },
+    {
+     "en": "Field trip",
+     "ko": "현장 견학",
+     "fr": "Visite de terrain",
+     "note": "Day 4 대전"
+    },
+    {
+     "en": "Site visit",
+     "ko": "기관 방문",
+     "fr": "Visite de site",
+     "note": "유관 방문"
+    },
+    {
+     "en": "Roundtable",
+     "ko": "라운드테이블",
+     "fr": "Table ronde",
+     "note": "Day 7"
+    },
+    {
+     "en": "Plenary session",
+     "ko": "전체 세션",
+     "fr": "Séance plénière",
+     "note": "전원 참여"
+    },
+    {
+     "en": "Breakout session",
+     "ko": "분과 세션",
+     "fr": "Atelier en petits groupes",
+     "note": "소그룹"
+    },
+    {
+     "en": "Memorandum of understanding (MOU)",
+     "ko": "양해각서",
+     "fr": "Mémorandum d'entente",
+     "note": "기관 협약"
+    },
+    {
+     "en": "Bilateral cooperation",
+     "ko": "양자 협력",
+     "fr": "Coopération bilatérale",
+     "note": "양국 간"
+    },
+    {
+     "en": "Multilateral cooperation",
+     "ko": "다자 협력",
+     "fr": "Coopération multilatérale",
+     "note": "국제 협력"
+    },
+    {
+     "en": "Twinning project",
+     "ko": "쌍둥이 프로젝트",
+     "fr": "Jumelage",
+     "note": "EU 협력 양식"
+    },
+    {
+     "en": "ODA",
+     "ko": "공적개발원조",
+     "fr": "APD (Aide publique au développement)",
+     "note": "Maghreb APD"
+    },
+    {
+     "en": "KOICA",
+     "ko": "한국국제협력단",
+     "fr": "KOICA (Agence coréenne de coopération)",
+     "note": "한국 ODA"
+    },
+    {
+     "en": "AFD",
+     "ko": "프랑스개발청",
+     "fr": "Agence française de développement",
+     "note": "프랑스 ODA"
+    },
+    {
+     "en": "Technical assistance",
+     "ko": "기술 협력",
+     "fr": "Assistance technique",
+     "note": "역량 이전"
+    },
+    {
+     "en": "Knowledge transfer",
+     "ko": "지식 이전",
+     "fr": "Transfert de connaissances",
+     "note": "역량 강화"
+    }
+   ]
+  }
+ ],
+ "interviews": {
+  "note": "익명화 — 성명·소속·생년 미포함. 사전 설문 응답의 한국어 요약만 수록.",
+  "respondents": [
+   {
+    "no": 1,
+    "language": "FR",
+    "q1": "① 기록관리 체인(chaîne archivistique)에 대한 새로운 지식 학습 및 모로코 현지 복원 연수 성과 강화 ② 다양한 유형의 기록물 실무 사례 습득 ③ 디지털 기록물의 처리·복원·보존·열람",
+    "q2": "① 오래된 시청각 기록물(audio-visual)의 보존 방법 ② 문서 기록물을 양호한 상태로 보존하기 위한 가장 적절한 실무",
+    "themes": [
+     "시청각 보존",
+     "물리 보존"
+    ]
+   },
+   {
+    "no": 2,
+    "language": "EN",
+    "q1": "① NAK의 기록관리 방식에 대한 지식 확대 ② 경험 교류 ③ NAK의 가치(values)에서 영감 얻기",
+    "q2": "질문 없음 (개회 시점)",
+    "themes": []
+   },
+   {
+    "no": 3,
+    "language": "EN",
+    "q1": "① 문서 분류(classement) 방법 학습 ② 기록물 복원·수리",
+    "q2": "① 기록관리 강의 자료 DB 보유 여부 ② 기록관리 IT 학습 플랫폼 존재 여부",
+    "themes": [
+     "교육 자원",
+     "온라인 학습"
+    ]
+   },
+   {
+    "no": 4,
+    "language": "FR",
+    "q1": "본인 업무가 재무 통제(contrôle financier)이므로, 본 연수를 통해 기록관리 기법과 도구에 대한 지식을 얻는 것이 목표",
+    "q2": "① 재무 기록의 보안·기밀성을 어떻게 보장하는가 ② 한국 기록관리에서 가장 자주 발생하는 도전과제는 무엇인가 ③ 모로코에 적용 가능한 한국의 모범 사례는 무엇인가",
+    "themes": [
+     "보안·기밀성",
+     "벤치마킹",
+     "국가별 비교"
+    ]
+   },
+   {
+    "no": 5,
+    "language": "FR",
+    "q1": "예산·회계 부서 입장에서, 본 연수는 기록물의 관리·보존 프로세스에 대한 심화 전문성을 얻기 위한 전략적 기회",
+    "q2": "① 한국은 공공열람(투명성)과 개인정보 보호 사이의 균형을 어떻게 맞추는가 ② 한국의 주요 문서관리 방법론 ③ 기록관리에 기술과 AI를 어떻게 활용하는가",
+    "themes": [
+     "공공열람 vs. 개인정보",
+     "AI·기술 활용",
+     "방법론"
+    ]
+   },
+   {
+    "no": 6,
+    "language": "EN",
+    "q1": "① 일상 업무에서 활용 가능한 기록관리 기초 학습 ② 다양한 유형의 문서를 다루어 품질과 조직화를 확보하는 방법 습득",
+    "q2": "① 다른 연수 프로그램 참여 가능성 ② 온라인 강좌 수강 가능 여부 ③ 학습 자료·강의를 모은 DB 존재 여부",
+    "themes": [
+     "연수 확장",
+     "온라인 학습",
+     "교육 자원"
+    ]
+   },
+   {
+    "no": 7,
+    "language": "EN",
+    "q1": "기록관리 업무(특히 보존·복원 및 디지털 기록관리)에 대한 심화 지식. 모로코에서 올해 착수한 핵심 프로젝트(약 200만 건 디지털화, 정보시스템 구축, 기록관리법 69.99 개정)에 기여하기 위함",
+    "q2": "① NAK가 거쳐온 주요 단계는 무엇인가, 역대 행정부가 내린 주요 정책 결정은 무엇인가 ② 폐기된 아이디어는 무엇이고, 어떤 정책이 더 결실을 맺었는가",
+    "themes": [
+     "NAK 발전사",
+     "정책 의사결정",
+     "교훈"
+    ]
+   },
+   {
+    "no": 8,
+    "language": "EN",
+    "q1": "① 한국의 기록관리 경험과 모범사례 학습 ② 타국 연수생들과의 경험 교류 ③ 향후 기록관리 분야 국제협력 강화",
+    "q2": "① 급격한 기술 변화와 파일 포맷 노후화 속에서 한국은 디지털 원본기록의 장기보존과 진본성을 어떻게 보장하는가 ② NAK가 도입한 SAE(Système d'archivage Électronique, 전자기록관리시스템)의 디지털 보존·상호운용성·장기열람에 대한 상세 설명 ③ 디지털과 물리(실물) 기록물을 같은 시스템 안에서 어떻게 통합 관리하는가",
+    "themes": [
+     "디지털 장기보존",
+     "진본성",
+     "SAE/RMS",
+     "상호운용성",
+     "하이브리드 기록관리"
+    ]
+   },
+   {
+    "no": 9,
+    "language": "EN",
+    "q1": "① 기록관리 분야 경험 공유 ② 특히 복원 분야 지식·기술 발전 ③ 기록관리 전문가들과의 만남 ④ 디지털화·복원 실습 워크숍 확대",
+    "q2": "NAK는 예산을 어떻게 관리하는가",
+    "themes": [
+     "예산·재정"
+    ]
+   },
+   {
+    "no": 10,
+    "language": "EN",
+    "q1": "① 기록관리(특히 복원) 지식·기술 개발 ② 분야 경험 공유 ③ 기록관리 전문가들과의 만남 ④ 디지털화·복원 실습 워크숍 확대",
+    "q2": "NAK는 연간 예산을 어떻게 관리하는가",
+    "themes": [
+     "예산·재정"
+    ]
+   },
+   {
+    "no": 11,
+    "language": "EN/FR",
+    "q1": "역사기록물 관리의 새로운 방법론 이해",
+    "q2": "① 디지털 기록물의 주요 실무 ② 디지털 기록물 열람 조건 ③ 전자기록관리시스템(SAE) 구축 방법 ④ 모로코 국가기록원을 위한 통합 기록관리시스템 설계 방법론",
+    "themes": [
+     "디지털 기록 실무",
+     "열람 조건",
+     "SAE/RMS",
+     "통합시스템 설계"
+    ]
+   },
+   {
+    "no": 12,
+    "language": "EN",
+    "q1": "① 전문 역량 강화 ② 한국 전문가들과의 심층 교류·협력 증진",
+    "q2": "한국이 기록관리·처리 과정에서 직면하는 주요 도전과제는 무엇인가",
+    "themes": [
+     "도전과제"
+    ]
+   },
+   {
+    "no": 13,
+    "language": "EN",
+    "q1": "① 기록물 복원 실무 지식 개발 ② 현용·준현용 기록관리(current & intermediate) 지식 개발 ③ 기록물 디지털화 지식 개발",
+    "q2": "기록관리 정책(records management policy)을 어떻게 수립하는가",
+    "themes": [
+     "정책 수립",
+     "거버넌스"
+    ]
+   },
+   {
+    "no": 14,
+    "language": "EN",
+    "q1": "기록관리와 복원 역량을 향상시켜 모로코 기록관리 실무를 발전시키는 것",
+    "q2": "NAK의 기록관리시스템은 NAK 내부 전문가들이 개발하는가, 아니면 기록관리 전문 민간업체가 수행하는가",
+    "themes": [
+     "시스템 개발",
+     "민간위탁 vs. 내부개발"
+    ]
+   },
+   {
+    "no": 15,
+    "language": "EN",
+    "q1": "① 구체적 협력 분야 발굴 ② 한국의 경험과 모범사례를 모로코 디지털개발청(ADD)이 주도하는 디지털 전환 이니셔티브에 맞게 적용하는 방안 모색 ③ 본 연수 성과를 바탕으로, 신뢰할 수 있는 디지털 환경에서 디지털 기록의 거버넌스·관리·보존을 다루는 ADD의 구조화 프로젝트에 기여",
+    "q2": "① 한국은 어떻게 자국의 기록관리 모델을 선택했는가 ② 모로코에서 행정기관별로 기록관리 체계를 두는 것이 더 나은가 ③ NAK가 이 프로세스를 구현할 때 직면한 어려움은 무엇인가",
+    "themes": [
+     "모델 선택",
+     "분산 vs. 집중",
+     "도입 애로"
+    ]
+   }
+  ],
+  "themes": {
+   "교육 자원": 2,
+   "온라인 학습": 2,
+   "SAE/RMS": 2,
+   "예산·재정": 2,
+   "시청각 보존": 1,
+   "물리 보존": 1,
+   "보안·기밀성": 1,
+   "벤치마킹": 1,
+   "국가별 비교": 1,
+   "공공열람 vs. 개인정보": 1,
+   "AI·기술 활용": 1,
+   "방법론": 1,
+   "연수 확장": 1,
+   "NAK 발전사": 1,
+   "정책 의사결정": 1,
+   "교훈": 1,
+   "디지털 장기보존": 1,
+   "진본성": 1,
+   "상호운용성": 1,
+   "하이브리드 기록관리": 1,
+   "디지털 기록 실무": 1,
+   "열람 조건": 1,
+   "통합시스템 설계": 1,
+   "도전과제": 1,
+   "정책 수립": 1,
+   "거버넌스": 1,
+   "시스템 개발": 1,
+   "민간위탁 vs. 내부개발": 1,
+   "모델 선택": 1,
+   "분산 vs. 집중": 1,
+   "도입 애로": 1
+  }
+ },
+ "deliverables": [
+  {
+   "id": "companion",
+   "title": "Loi 69-99 Compagnon",
+   "kind": "로컬 RAG 앱",
+   "desc": "법 69-99 원문 32개 조항을 브라우저에서 조회하고, Anthropic API로 3개 언어(FR·KO·EN) 답변을 받는 로컬 서버. 출처 패널과 정정 모달 포함.",
+   "run": "compagnon/START.bat · START.command"
+  },
+  {
+   "id": "glossary",
+   "title": "용어집 510선",
+   "kind": "3개 언어 대조",
+   "desc": "9개 주제군, EN·KO·FR 4컬럼. 불어 응답자 어휘와 마그레브 행정 프랑스어 표기를 반영.",
+   "run": "python3 builders/build_glossary_md.py"
+  },
+  {
+   "id": "report",
+   "title": "연수 결과 보고서",
+   "kind": "PPTX·DOCX·MD",
+   "desc": "사전 설문 분석 → 모듈 구성 → 기대효과까지. 같은 데이터에서 PPTX·DOCX·Markdown 세 형식을 뽑는다.",
+   "run": "node builders/build_pptx.js"
+  },
+  {
+   "id": "playbook",
+   "title": "진행 플레이북",
+   "kind": "현장 운영",
+   "desc": "일자별 진행 대본, 인터뷰 시트, 예상 질문 대응. 발표자가 현장에서 바로 쓰는 형태.",
+   "run": "node builders/playbook/build_pdf.js"
+  },
+  {
+   "id": "pocket",
+   "title": "포켓 카드",
+   "kind": "인쇄물",
+   "desc": "연수생에게 건네는 1장 요약 카드 — 일정·핵심 용어·연락 체계.",
+   "run": "node builders/pocket_card/build_pdf.js"
+  },
+  {
+   "id": "bridge",
+   "title": "2026 브리지 문서",
+   "kind": "후속 협력",
+   "desc": "연수 이후 협력 과제(공동 교육·디지털 전환) 제안서 형식.",
+   "run": "node builders/bridge2026/build_bridge_docx.js"
+  }
+ ]
+}
