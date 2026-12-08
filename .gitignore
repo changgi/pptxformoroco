@@ -7,3 +7,4 @@ compagnon/.env
 *.docx
 *.xlsx
 out/
+.vercel
